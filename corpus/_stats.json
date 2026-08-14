@@ -1,0 +1,227 @@
+[
+  {
+    "book": "GURPS 4e - Basic Set - Campaigns",
+    "pdf_pages": 242,
+    "page_offset": 336,
+    "prose": 237,
+    "tables": 28,
+    "skipped_front_matter": 5,
+    "inherited_headers": 4
+  },
+  {
+    "book": "GURPS 4e - Basic Set - Characters",
+    "pdf_pages": 338,
+    "page_offset": -1,
+    "prose": 333,
+    "tables": 240,
+    "skipped_front_matter": 3,
+    "inherited_headers": 18
+  },
+  {
+    "book": "GURPS 4e - Loadouts - Low-Tech Armor",
+    "pdf_pages": 49,
+    "page_offset": 1,
+    "prose": 48,
+    "tables": 62,
+    "skipped_front_matter": 1,
+    "inherited_headers": 1
+  },
+  {
+    "book": "GURPS 4e - Low Tech - Instant Armor",
+    "pdf_pages": 21,
+    "page_offset": 1,
+    "prose": 20,
+    "tables": 35,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Low-Tech Companion 1 - Philosophers and Kings",
+    "pdf_pages": 36,
+    "page_offset": 1,
+    "prose": 35,
+    "tables": 2,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Low-Tech Companion 2 - Weapons and Warriors",
+    "pdf_pages": 40,
+    "page_offset": 1,
+    "prose": 39,
+    "tables": 24,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Low-Tech Companion 3 - Daily Life And Economics",
+    "pdf_pages": 52,
+    "page_offset": 1,
+    "prose": 51,
+    "tables": 10,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Maneuvers 4e",
+    "pdf_pages": 1,
+    "page_offset": 1,
+    "prose": 1,
+    "tables": 0,
+    "skipped_front_matter": 0,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Martial Arts - Fairbairn Close Combat Systems",
+    "pdf_pages": 24,
+    "page_offset": 1,
+    "prose": 23,
+    "tables": 1,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Martial Arts - Gladiators",
+    "pdf_pages": 52,
+    "page_offset": 1,
+    "prose": 51,
+    "tables": 3,
+    "skipped_front_matter": 1,
+    "inherited_headers": 2
+  },
+  {
+    "book": "GURPS 4e - Martial Arts - Technical Grappling",
+    "pdf_pages": 51,
+    "page_offset": 1,
+    "prose": 50,
+    "tables": 4,
+    "skipped_front_matter": 1,
+    "inherited_headers": 1
+  },
+  {
+    "book": "GURPS 4e - Martial Arts - Techniques Cheat Sheet",
+    "pdf_pages": 7,
+    "page_offset": 1,
+    "prose": 7,
+    "tables": 2,
+    "skipped_front_matter": 0,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Martial Arts - Yrth Fighting Styles",
+    "pdf_pages": 38,
+    "page_offset": 1,
+    "prose": 37,
+    "tables": 0,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Martial Arts Errata 4e",
+    "pdf_pages": 1,
+    "page_offset": 1,
+    "prose": 1,
+    "tables": 0,
+    "skipped_front_matter": 0,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Martial Arts",
+    "pdf_pages": 258,
+    "page_offset": 0,
+    "prose": 255,
+    "tables": 17,
+    "skipped_front_matter": 2,
+    "inherited_headers": 13
+  },
+  {
+    "book": "GURPS 4e - Social Engineering - Back to School",
+    "pdf_pages": 43,
+    "page_offset": 1,
+    "prose": 42,
+    "tables": 5,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Social Engineering - Keeping in Contact",
+    "pdf_pages": 41,
+    "page_offset": 1,
+    "prose": 40,
+    "tables": 0,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Social Engineering - Pulling Rank",
+    "pdf_pages": 21,
+    "page_offset": 1,
+    "prose": 20,
+    "tables": 5,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Social Engineering",
+    "pdf_pages": 88,
+    "page_offset": 1,
+    "prose": 86,
+    "tables": 6,
+    "skipped_front_matter": 2,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Thaumatology - Age of Gold",
+    "pdf_pages": 46,
+    "page_offset": 1,
+    "prose": 45,
+    "tables": 0,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Thaumatology - Alchemical Baroque",
+    "pdf_pages": 23,
+    "page_offset": 1,
+    "prose": 22,
+    "tables": 0,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Thaumatology - Ritual Path Magic",
+    "pdf_pages": 56,
+    "page_offset": 1,
+    "prose": 55,
+    "tables": 8,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e - Thaumatology",
+    "pdf_pages": 275,
+    "page_offset": 0,
+    "prose": 269,
+    "tables": 20,
+    "skipped_front_matter": 3,
+    "inherited_headers": 0
+  },
+  {
+    "book": "GURPS 4e Low-Tech",
+    "pdf_pages": 163,
+    "page_offset": -1,
+    "prose": 160,
+    "tables": 70,
+    "skipped_front_matter": 3,
+    "inherited_headers": 36
+  },
+  {
+    "book": "GURPS_4e_Thaumatology_Sorcery_Protection_and_Warning_Spells",
+    "pdf_pages": 15,
+    "page_offset": 1,
+    "prose": 14,
+    "tables": 0,
+    "skipped_front_matter": 1,
+    "inherited_headers": 0
+  }
+]
