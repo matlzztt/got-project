@@ -172,7 +172,28 @@ def _alpha_ratio(line: list[dict]) -> float:
 
 
 def is_header_like(line: list[dict]) -> bool:
-    return len(line) >= 3 and is_tableish(line) and _alpha_ratio(line) >= 0.75
+    """A column-header row, as opposed to a row of textual data.
+
+    Alphabetic-ratio alone is not enough: rows like
+    'Reverse Grip | A | Any MWS | PS-6, -4, or -0' read as mostly letters and
+    were being mistaken for headers, shattering text-heavy tables. Real
+    headers ('TL Weapon Damage Reach Parry') carry no digits at all.
+    """
+    if not is_header_cand(line):
+        return False
+    if any(any(ch.isdigit() for ch in w["text"]) for w in line):
+        return False
+    return _alpha_ratio(line) >= 0.8
+
+
+def is_header_cand(line: list[dict]) -> bool:
+    """Loose test: might this row be a header?
+
+    Used only to nominate candidates, which anchor_penalty then ranks by fit,
+    so a false positive here is harmless. Splitting a region is not forgiving
+    that way, which is why is_header_like stays strict.
+    """
+    return len(line) >= 3 and is_tableish(line) and _alpha_ratio(line) >= 0.7
 
 
 def split_at_headers(lines: list[list[dict]], s: int, e: int) -> list[tuple[int, int]]:
@@ -193,8 +214,7 @@ def find_header(lines: list[list[dict]], start: int, look: int = 5) -> int | Non
     lines, so the header is usually stranded a few lines above the data.
     """
     for j in range(start - 1, max(-1, start - look - 1), -1):
-        line = lines[j]
-        if len(line) >= 3 and is_tableish(line) and _alpha_ratio(line) >= 0.75:
+        if is_header_cand(lines[j]):
             return j
     return None
 
@@ -208,25 +228,66 @@ def header_anchors(region: list[list[dict]]) -> list[float]:
     return []
 
 
-def reconstruct(region: list[list[dict]]) -> list[list[str]]:
-    anchors = header_anchors(region) or column_anchors(region)
-    if len(anchors) < 2:
-        return []
+def make_bounds(anchors: list[float]) -> list[tuple[float, float]]:
     bounds = []
     for i, a in enumerate(anchors):
         lo = 0.0 if i == 0 else (anchors[i - 1] + a) / 2
         hi = 1e6 if i == len(anchors) - 1 else (anchors[i + 1] + a) / 2
         bounds.append((lo, hi))
-    rows = []
-    for line in region:
-        cells = [[] for _ in bounds]
-        for w in line:
-            for i, (lo, hi) in enumerate(bounds):
-                if lo <= w["x0"] < hi:
-                    cells[i].append(w["text"])
-                    break
-        rows.append([" ".join(c) for c in cells])
-    return rows
+    return bounds
+
+
+def assign(line: list[dict], bounds: list[tuple[float, float]]) -> list[list[dict]]:
+    cells: list[list[dict]] = [[] for _ in bounds]
+    for w in line:
+        for i, (lo, hi) in enumerate(bounds):
+            if lo <= w["x0"] < hi:
+                cells[i].append(w)
+                break
+    return cells
+
+
+def anchor_penalty(body: list[list[dict]], anchors: list[float]) -> float:
+    """How badly do these column anchors fit these rows?
+
+    A header borrowed from the wrong table lands two real columns in one cell,
+    leaving a visible gap inside it and an empty column beside it. Both are
+    counted here so the best-fitting header can be chosen rather than assumed.
+    """
+    if len(anchors) < 2:
+        return 1e9
+    bounds = make_bounds(anchors)
+    merged = split = 0
+    filled: set[int] = set()
+    for line in body:
+        cells = assign(line, bounds)
+        prev: list[dict] | None = None
+        for i, cell in enumerate(cells):
+            if not cell:
+                continue
+            filled.add(i)
+            # two real columns crammed into one cell: a wide gap inside it
+            for a, b in zip(cell, cell[1:]):
+                if b["x0"] - a["x1"] > COL_GAP:
+                    merged += 1
+            # one phrase torn across two cells: no gap at the boundary.
+            # Without this, per-word clustering always wins -- it never
+            # merges anything -- and wrapped cells like "chest, upper legs
+            # (front)" get shredded into four columns.
+            if prev is not None and cell[0]["x0"] - prev[-1]["x1"] < COL_GAP:
+                split += 1
+            prev = cell
+    return 2.0 * merged + 2.0 * split + (len(bounds) - len(filled))
+
+
+def reconstruct(region: list[list[dict]], anchors: list[float]) -> list[list[str]]:
+    if len(anchors) < 2:
+        return []
+    bounds = make_bounds(anchors)
+    return [
+        [" ".join(w["text"] for w in cell) for cell in assign(line, bounds)]
+        for line in region
+    ]
 
 
 # --------------------------------------------------------------------------
@@ -301,6 +362,8 @@ def extract_book(path: Path) -> tuple[list[dict], dict]:
             {"x0": w[0], "y0": w[1], "x1": w[2], "text": w[4]}
             for w in page.get_text("words")
         ]
+        # a stat table and its header often land in different zones
+        page_heads = [l for l in lines if is_header_cand(l)]
         prose_lines: list[str] = []
 
         for zi, zblocks in enumerate(page_zones(page)):
@@ -314,24 +377,35 @@ def extract_book(path: Path) -> tuple[list[dict], dict]:
               for s, e in split_at_headers(zlines, rs, re_):
                 if is_header_like(zlines[s]):
                     head, body = zlines[s], zlines[s + 1:e]
-                    last_header = (i, head)
                 else:
-                    body = zlines[s:e]
+                    head, body = None, zlines[s:e]
                     hj = find_header(zlines, s)
                     if hj is not None:
                         covered.add(hj)
                         head = zlines[hj]
-                        last_header = (i, head)
-                    elif last_header and i - last_header[0] <= 2:
-                        # long stat tables print their header only on the first
-                        # page; without inheriting it, continuation pages fall
-                        # back to clustering and over-segment every row
-                        head = last_header[1]
-                        stats["inherited_headers"] += 1
-                    else:
-                        head = None
+
+                # Rank every plausible header by how well it actually fits
+                # these rows. A table can sit in a different zone from its own
+                # header, and an inherited one from another page may have
+                # columns at different x -- silently merging two of them.
+                cands: list[tuple[float, list[dict] | None, list[float]]] = []
+                for cand in [head, *page_heads, last_header[1] if last_header else None]:
+                    if cand is None:
+                        continue
+                    anc = [w["x0"] for w in cand]
+                    cands.append((anchor_penalty(body, anc), cand, anc))
+                clustered = column_anchors(body)
+                if clustered:
+                    cands.append((anchor_penalty(body, clustered) + 1.0, None, clustered))
+
+                if not cands:
+                    continue
+                _, head, anchors = min(cands, key=lambda c: c[0])
+                if head is not None:
+                    last_header = (i, head)
+
                 region = ([head] if head else []) + body
-                rows = reconstruct(region)
+                rows = reconstruct(region, anchors)
                 text = render_table(rows)
                 if len(text) < 40:
                     continue

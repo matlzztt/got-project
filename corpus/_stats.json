@@ -6,32 +6,32 @@
     "prose": 237,
     "tables": 28,
     "skipped_front_matter": 5,
-    "inherited_headers": 4
+    "inherited_headers": 0
   },
   {
     "book": "GURPS 4e - Basic Set - Characters",
     "pdf_pages": 338,
     "page_offset": -1,
     "prose": 333,
-    "tables": 240,
+    "tables": 126,
     "skipped_front_matter": 3,
-    "inherited_headers": 18
+    "inherited_headers": 0
   },
   {
     "book": "GURPS 4e - Loadouts - Low-Tech Armor",
     "pdf_pages": 49,
     "page_offset": 1,
     "prose": 48,
-    "tables": 62,
+    "tables": 52,
     "skipped_front_matter": 1,
-    "inherited_headers": 1
+    "inherited_headers": 0
   },
   {
     "book": "GURPS 4e - Low Tech - Instant Armor",
     "pdf_pages": 21,
     "page_offset": 1,
     "prose": 20,
-    "tables": 35,
+    "tables": 31,
     "skipped_front_matter": 1,
     "inherited_headers": 0
   },
@@ -49,7 +49,7 @@
     "pdf_pages": 40,
     "page_offset": 1,
     "prose": 39,
-    "tables": 24,
+    "tables": 12,
     "skipped_front_matter": 1,
     "inherited_headers": 0
   },
@@ -87,7 +87,7 @@
     "prose": 51,
     "tables": 3,
     "skipped_front_matter": 1,
-    "inherited_headers": 2
+    "inherited_headers": 0
   },
   {
     "book": "GURPS 4e - Martial Arts - Technical Grappling",
@@ -96,14 +96,14 @@
     "prose": 50,
     "tables": 4,
     "skipped_front_matter": 1,
-    "inherited_headers": 1
+    "inherited_headers": 0
   },
   {
     "book": "GURPS 4e - Martial Arts - Techniques Cheat Sheet",
     "pdf_pages": 7,
     "page_offset": 1,
     "prose": 7,
-    "tables": 2,
+    "tables": 11,
     "skipped_front_matter": 0,
     "inherited_headers": 0
   },
@@ -132,14 +132,14 @@
     "prose": 255,
     "tables": 17,
     "skipped_front_matter": 2,
-    "inherited_headers": 13
+    "inherited_headers": 0
   },
   {
     "book": "GURPS 4e - Social Engineering - Back to School",
     "pdf_pages": 43,
     "page_offset": 1,
     "prose": 42,
-    "tables": 5,
+    "tables": 4,
     "skipped_front_matter": 1,
     "inherited_headers": 0
   },
@@ -166,7 +166,7 @@
     "pdf_pages": 88,
     "page_offset": 1,
     "prose": 86,
-    "tables": 6,
+    "tables": 5,
     "skipped_front_matter": 2,
     "inherited_headers": 0
   },
@@ -193,7 +193,7 @@
     "pdf_pages": 56,
     "page_offset": 1,
     "prose": 55,
-    "tables": 8,
+    "tables": 10,
     "skipped_front_matter": 1,
     "inherited_headers": 0
   },
@@ -202,7 +202,7 @@
     "pdf_pages": 275,
     "page_offset": 0,
     "prose": 269,
-    "tables": 20,
+    "tables": 37,
     "skipped_front_matter": 3,
     "inherited_headers": 0
   },
@@ -211,9 +211,9 @@
     "pdf_pages": 163,
     "page_offset": -1,
     "prose": 160,
-    "tables": 70,
+    "tables": 71,
     "skipped_front_matter": 3,
-    "inherited_headers": 36
+    "inherited_headers": 0
   },
   {
     "book": "GURPS_4e_Thaumatology_Sorcery_Protection_and_Warning_Spells",

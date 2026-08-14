@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "gurps-rules": {
-      "command": "C:\\GOTProject\\pdf\\.venv\\Scripts\\python.exe",
-      "args": ["C:\\GOTProject\\gurps_mcp.py"]
-    }
-  }
-}

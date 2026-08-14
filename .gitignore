@@ -1,0 +1,14 @@
+# Source books -- copyrighted, never commit
+pdf/*.pdf
+pdf/Gurps
+
+# Virtualenvs
+.venv/
+pdf/.venv/
+
+# Derived index: rebuilt from corpus/ by build_index.py, and the 12MB
+# embeddings blob is rewritten on every run
+index/
+
+__pycache__/
+*.pyc
