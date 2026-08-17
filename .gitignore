@@ -2,6 +2,10 @@
 pdf/*.pdf
 pdf/Gurps
 
+# Same text, re-laid by build_book.py -- a rendering of the PDFs, so it
+# follows the same rule
+BOOKS.md
+
 # Virtualenvs
 .venv/
 pdf/.venv/
@@ -9,6 +13,17 @@ pdf/.venv/
 # Derived index: rebuilt from corpus/ by build_index.py, and the 12MB
 # embeddings blob is rewritten on every run
 index/
+
+# Handout PDFs are rendered from canon/*.md by build_handouts.py. The
+# Markdown is the source of truth; these are rebuilt on demand.
+# NOTE: this rule also swallows a GCS export saved as canon/Sturm.pdf.
+# That is intended -- the .gcs is the source of truth for the sheet.
+characters/**/canon/*.pdf
+
+# The GCS application itself, vendored into the repo. 62MB binary, freely
+# redistributable, and not ours. gcs.wiki is upstream's own git checkout.
+gcs/gcs.exe
+gcs/gcs.wiki/
 
 __pycache__/
 *.pyc
