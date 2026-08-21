@@ -59,15 +59,25 @@ folder. Six documents and the `.gcs` were rewritten the same day; the sheet is s
 *why* Baghirtash deferred him, and whether this hunt is the test Stürm has privately decided
 it is.
 
-### I1 — None of this folder is in git · P1
-`characters/` is untracked. The five PDFs deleted on 2026-08-16 were unrecoverable by any
-means except the Recycle Bin, which is luck, not a backup. Everything here is hand-written
-and irreplaceable.
-**Do:** commit the folder. The `.gitignore` excludes `pdf/*.pdf` and `BOOKS.md` for
-copyright reasons; neither rule covers `characters/`, so nothing is blocking this.
+### I1 — Not all of this folder is in git · **partly fixed** · P1
+~~`characters/` is untracked.~~ **`sturm/` entered git in commit `ba53109`** (2026-08-17).
+The five PDFs deleted on 2026-08-16 were unrecoverable by any means except the Recycle Bin,
+which is luck, not a backup. Everything here is hand-written and irreplaceable.
+
+**Still untracked as of 2026-08-20**, and this is the live risk:
+`canon/PLAY_LOG.md` · `canon/Yol_NPC_Cheatsheet.md` · `reference/GM_Arrival_Hewett_Reed.md` ·
+the whole of `stories/` (ten pieces of fiction) · the three other character folders ·
+and seven NPC `.gcs` files in `../../gcs/`.
+**Do:** commit them.
+
 **Watch:** `mechanics/Sturm_GURPS_Character_Sheet_v2.pdf` is 14.9 MB. Either accept it,
 strip the embedded art before committing, or add just that one file to `.gitignore` and
 keep the Markdown canon versioned.
+
+**Settled 2026-08-20:** GCS *exports* are deliberately not versioned — `canon/*.pdf`,
+and now `gcs/*.png`, are gitignored, because the `.gcs` is the source of truth and
+`STATUS.md` records that an export can disagree with the file it came from. The folder
+convention is written up in [`../README.md`](../README.md).
 
 ### I2 — The Compendium is a frozen PDF and the canon has moved past it · P1
 `handouts/Sturm_Compendium.pdf` is the settled record for §1–§7, but has no source file
@@ -270,13 +280,13 @@ and Surubash may need to warg Qara on-screen.
 **Do:** two short blocks. Keep them deliberately narrow — each outranks Stürm on one axis
 only.
 
-### E5 — A session log · P2
-There is nowhere to record what actually happens in play, which means the canon can only
-ever drift *forward* from prep and never absorb the table's decisions. Every document in
-`canon/` will be wrong after session one and nothing will capture how.
-**Do:** `canon/PLAY_LOG.md`. One dated section per session: what happened, what got
-contradicted, what the table invented. Cheap, and it is the thing that keeps the rest of
-this folder honest.
+### E5 — A session log · **started 2026-08-20** · P2
+`canon/PLAY_LOG.md` now exists, with Session 1 logged: the failed day-long hunt, the
+weirwood full of unopened dead crows, the bloodied hunting lodge, and Surubash's hand
+coming back on a dog's chain in place of Surubash. Keep appending one dated section per
+session — what happened, what got contradicted, what the table invented. Surubash's fate
+is now an open question at the same level as the four deferred questions at the bottom of
+this file; do not resolve it in any other canon file ahead of the table.
 
 ### E6 — The road home as a physical tracker · P3 *(rewritten 2026-08-17)*
 ~~The wound clock.~~ There is no wound. `The_Yol.md` §1 now sets the schedule that

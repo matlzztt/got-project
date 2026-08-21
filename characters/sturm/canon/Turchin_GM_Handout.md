@@ -212,7 +212,7 @@ generation was already naming children in the tongue of the people consuming the
 
 - **At sixteen** he opened his first kölbos (water-bull) alone and became **Menkhu**
   (line-knower). That is still his grade. **He has not been cut.**
-- **Twenty days ago, at the Bosgel, he asked.** He stood up at Umakhtamar and said he
+- **Twenty days ago, at the Bosgel, he asked.** He stood up at Umakhtamar (Mother-Root; the grove) and said he
   intended it — three years a Menkhu, at nineteen, where the usual road is a decade and
   ordination past thirty.
 - **He was not refused. He was told to wait.** *Baghirtash* (liver-stone), the
@@ -220,6 +220,11 @@ generation was already naming children in the tongue of the people consuming the
   back.** Every priest in the Neck heard it. Nobody has ever been told that before, and
   half the grove reads it as the Mother marking him out and half reads it as the Bashchin
   seeing something wrong. Both halves sent a witness with the column.
+- **He is on the road because he put himself on it.** He walked out of the Neck after the
+  deferral, with priests around him and no stated errand, and went along with a Locke
+  retinue met at Moat Cailin. Outsiders read it as a pilgrimage along the old paths; he has
+  never called it that, and could not tell you what it is. **The one man who could have
+  told him stayed at Umakhtamar (Mother-Root; the grove).**
 - **He goes home to the pit.** Camp breaks day 32; the grove is ten days behind that.
   Everything he still is — a man who may marry, father children, inherit, and walk away —
   expires when he arrives. **That is the clock.** It is not a wound closing. It is a road
@@ -267,6 +272,34 @@ short-lived Oldcastle war-muster version.*
 The Bosgel has happened and the party has been twenty days on the road. Play opens **on a
 forest track east of Oldcastle**, still moving, camp not yet made.
 
+### How they came to be walking to a Locke birthday
+
+*(Added 2026-08-19 from the GM: `../reference/GM_Arrival_Hewett_Reed.md`. It supersedes the
+implication, everywhere in this folder, that the order was **sent for**.)*
+
+**Nobody sent for them.** They came out of the bog the only way anything comes out of the
+bog — up the causeway — and they were seen at **Moat Cailin**. Seven ordained men on the
+causeway is not a thing the North sees, and it did not go unremarked. A **House Locke party
+was at the Moat gathering its retinue to go home to Oldcastle** for Servan's twentieth, and
+the hire was struck there, on the road, by men who had come out looking for nothing of the
+sort. Ashköl (food-water) negotiated it, had perhaps an hour's notice, and has been treating
+it as a career ever since.
+
+**Stürm was not sent either.** He was already walking — out of the Neck with other priests
+around him and no errand anyone has stated, in the twenty days after the Bashyargachin
+(head-of-the-splitters; chief priest) told him *not yet — when you come back.* From outside
+it reads as what the North would call a priest's journey: an old-gods pilgrimage along old
+paths. From inside, nobody has told him what it is for. **When the column turned east he
+went with it.** He was not posted to this hunt; he walked into it, and then decided,
+privately and without authority, that it is his examination.
+
+**And one man in the Locke party noticed him back.** **HEWETT REED** — old, a priest, out
+of the same marshes and many years away from them, serving among northern communities. The
+two are not close and were not close at the Moat. What passed between them is narrower and
+heavier than acquaintance: the same knowledge, and Hewett's private recognition that the boy
+is on a road he walked himself decades ago. He has said nothing about it, to Stürm or to
+anyone. *GM's NPC — placed and deliberately not developed. `The_Yol.md`.*
+
 **Lord Jory Locke has called a hunt for his son Servan's twentieth.** Ten days in camp.
 It is a birthday, not a banner-call — the Andal war is still coming, and this is simply
 what happens first.
@@ -276,9 +309,10 @@ Twenty-one Turchin have come: three Yargachin, four Menkhu, eight Tutchin and si
 and three men — an uneasy alliance rather than a rivalry.
 
 **The office is northern rite, not bog rite.** Nothing will be opened. The old gods have no
-clergy, so a lord who wants his son's twentieth marked properly sends for the nearest
-institution that keeps a weirwood, and the Yarga has sold officiation for generations. The
-rite is a dusk-to-dawn silence at a heart tree, and **Stürm sits the vigil with the heir**.
+clergy, so a lord who wants his son's twentieth marked properly has nowhere in the North to
+send — and the Yarga has sold officiation for generations to the ones who find a way anyway.
+**Lord Jory did not have to look.** Seven of them walked past his men at the Moat. The rite
+is a dusk-to-dawn silence at a heart tree, and **Stürm sits the vigil with the heir**.
 
 > **The doctrinal bomb under the whole visit.** The rite's central act is silence. In
 > Kesmen (cut-lines), to speak is to cut, so silence is the refusal to cut — leaving things
@@ -296,7 +330,9 @@ supposed to have nothing to do with blood.
 
 **Scope note.** House Locke, its household and its reasons are GM territory and are
 deliberately undeveloped in these documents. Stürm's *relationship* to the heir is written;
-the heir is not.
+the heir is not. **The same line now runs through Hewett Reed**, who arrived from the GM on
+2026-08-19: what he is to Stürm is ours, what he is to the Yarga is not, and it is
+unresolved on purpose.
 
 ---
 
@@ -311,7 +347,7 @@ the heir is not.
   makes him safe to be around expires at the grove.**
 - **Nobody knows what the Bashchin meant.** Ask three priests in the column and get three
   answers, all of them about themselves. The one man who could settle it stayed at
-  Umakhtamar and does not write.
+  Umakhtamar (Mother-Root; the grove) and does not write.
 - **The sixth strands him the moment the host leaves the Neck.** Oldcastle is stone. Four
   sacks of turf, and they count only while wet.
 - **Qanyosun (blood-moss) cuts both ways.** He can lead armoured men onto ground that will
@@ -326,6 +362,10 @@ the heir is not.
   weeks from the grove.
 - **Nobody has told the Reed Lord what his Turchin name means.** See `The_Grey_Water.md` §4.
 - **He is not the only one with dreams.** See `Yak.md` §7.
+- **There is an old priest on this road who went away and stayed one.** Hewett Reed left the
+  marshes decades ago and is still what Stürm is deciding whether to become. He has already
+  answered the question Stürm cannot get anyone to state, and nobody has asked him.
+  `The_Yol.md`, `../reference/GM_Arrival_Hewett_Reed.md`. **GM's NPC.**
 
 ### Three questions you have not answered, and should not answer early
 

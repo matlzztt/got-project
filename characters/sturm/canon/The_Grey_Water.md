@@ -266,6 +266,19 @@ document should not be extended to cover them:
   his son's birthday
 - The name and eventual origin of the house the Grey Water becomes
 
+> **And that last one moved on 2026-08-19, not by us.** The GM has put a man called **Hewett
+> Reed** on this road — old, a priest, out of the same marshes, decades away from them
+> (`The_Yol.md`, `../reference/GM_Arrival_Hewett_Reed.md`). That is the **Reed** name, in
+> play, on a crannogman of the bog country, in Stürm's own lifetime. These documents have
+> been careful to call Hollan *the Reed Lord* as a **title** and to leave the house's name
+> and origin blank — and something has now been written next to that blank by the only
+> person entitled to write there.
+>
+> **Do not join them up.** Whether Hewett is of Hollan's line, of the name that becomes
+> Hollan's line, or unrelated to both is the GM's to say. The version worth hoping for is
+> that nobody in the column thinks to ask, and the two men share a road for twenty days
+> without either of them mentioning a surname.
+
 ---
 
 ## §8 — LEVERS ON STÜRM'S SIDE

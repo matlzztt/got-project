@@ -1,0 +1,2336 @@
+{
+	"version": 5,
+	"id": "bikbrvJYVCK5axW8s",
+	"total_points": 150,
+	"points_record": [
+		{
+			"when": "2026-08-19T00:00:00-03:00",
+			"points": 150,
+			"reason": "Built from canon/The_Yol.md and canon/Yak.md"
+		}
+	],
+	"profile": {
+		"name": "Qanbash",
+		"age": "55",
+		"gender": "Male",
+		"player_name": "GM",
+		"title": "Yargachin (priest); senior of the three",
+		"organization": "Yarga (the-splitting)",
+		"religion": "Mother Root",
+		"tech_level": "1"
+	},
+	"settings": {
+		"page": {
+			"paper_size": "letter",
+			"orientation": "portrait",
+			"top_margin": "0.25 in",
+			"left_margin": "0.25 in",
+			"bottom_margin": "0.25 in",
+			"right_margin": "0.25 in"
+		},
+		"block_layout": [
+			"reactions conditional_modifiers",
+			"melee",
+			"ranged",
+			"traits skills",
+			"spells",
+			"equipment",
+			"other_equipment",
+			"notes"
+		],
+		"attributes": [
+			{
+				"id": "st",
+				"type": "integer",
+				"name": "ST",
+				"full_name": "Strength",
+				"base": "10",
+				"cost_per_point": 10,
+				"cost_adj_percent_per_sm": 10
+			},
+			{
+				"id": "dx",
+				"type": "integer",
+				"name": "DX",
+				"full_name": "Dexterity",
+				"base": "10",
+				"cost_per_point": 20
+			},
+			{
+				"id": "iq",
+				"type": "integer",
+				"name": "IQ",
+				"full_name": "Intelligence",
+				"base": "10",
+				"cost_per_point": 20
+			},
+			{
+				"id": "ht",
+				"type": "integer",
+				"name": "HT",
+				"full_name": "Health",
+				"base": "10",
+				"cost_per_point": 10
+			},
+			{
+				"id": "will",
+				"type": "integer",
+				"name": "Will",
+				"base": "$iq",
+				"cost_per_point": 5
+			},
+			{
+				"id": "fright_check",
+				"type": "integer",
+				"name": "Fright Check",
+				"base": "$will",
+				"cost_per_point": 2
+			},
+			{
+				"id": "per",
+				"type": "integer",
+				"name": "Per",
+				"full_name": "Perception",
+				"base": "$iq",
+				"cost_per_point": 5
+			},
+			{
+				"id": "vision",
+				"type": "integer",
+				"name": "Vision",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "hearing",
+				"type": "integer",
+				"name": "Hearing",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "taste_smell",
+				"type": "integer",
+				"name": "Taste & Smell",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "touch",
+				"type": "integer",
+				"name": "Touch",
+				"base": "$per",
+				"cost_per_point": 2
+			},
+			{
+				"id": "basic_speed",
+				"type": "decimal",
+				"name": "Basic Speed",
+				"base": "($dx + $ht) / 4",
+				"cost_per_point": 20
+			},
+			{
+				"id": "basic_move",
+				"type": "integer",
+				"name": "Basic Move",
+				"base": "Math.floor($basic_speed)",
+				"cost_per_point": 5
+			},
+			{
+				"id": "fp",
+				"type": "pool",
+				"name": "FP",
+				"full_name": "Fatigue Points",
+				"base": "$ht",
+				"cost_per_point": 3,
+				"thresholds": [
+					{
+						"state": "Unconscious",
+						"value": "-$fp",
+						"ops": [
+							"halve_move",
+							"halve_dodge",
+							"halve_st"
+						]
+					},
+					{
+						"state": "Collapse",
+						"value": "0",
+						"explanation": "- Roll vs. Will to do anything besides talk or rest; failure causes unconsciousness\n- Each FP you lose below 0 also causes 1 HP of injury\n- Move, Dodge and ST are halved (B426)",
+						"ops": [
+							"halve_move",
+							"halve_dodge",
+							"halve_st"
+						]
+					},
+					{
+						"state": "Tired",
+						"value": "Math.ceil($fp / 3) - 1",
+						"explanation": "Move, Dodge and ST are halved (B426)",
+						"ops": [
+							"halve_move",
+							"halve_dodge",
+							"halve_st"
+						]
+					},
+					{
+						"state": "Tiring",
+						"value": "$fp - 1"
+					},
+					{
+						"state": "Rested",
+						"value": "$fp"
+					}
+				]
+			},
+			{
+				"id": "hp",
+				"type": "pool",
+				"name": "HP",
+				"full_name": "Hit Points",
+				"base": "$st",
+				"cost_per_point": 2,
+				"cost_adj_percent_per_sm": 10,
+				"thresholds": [
+					{
+						"state": "Dead",
+						"value": "Math.round(-$hp * 5)",
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"state": "Dying #4",
+						"value": "Math.round(-$hp * 4)",
+						"explanation": "- Roll vs. HT to avoid death\n- Roll vs. HT-4 every second to avoid falling unconscious\n- Move and Dodge are halved (B419)",
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"state": "Dying #3",
+						"value": "Math.round(-$hp * 3)",
+						"explanation": "- Roll vs. HT to avoid death\n- Roll vs. HT-3 every second to avoid falling unconscious\n- Move and Dodge are halved (B419)",
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"state": "Dying #2",
+						"value": "Math.round(-$hp * 2)",
+						"explanation": "- Roll vs. HT to avoid death\n- Roll vs. HT-2 every second to avoid falling unconscious\n- Move and Dodge are halved (B419)",
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"state": "Dying #1",
+						"value": "-$hp",
+						"explanation": "- Roll vs. HT to avoid death\n- Roll vs. HT-1 every second to avoid falling unconscious\n- Move and Dodge are halved (B419)",
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"state": "Collapse",
+						"value": "0",
+						"explanation": "- Roll vs. HT every second to avoid falling unconscious\n- Move and Dodge are halved (B419)",
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"state": "Reeling",
+						"value": "Math.ceil($hp / 3) - 1",
+						"explanation": "Move and Dodge are halved (B419)",
+						"ops": [
+							"halve_move",
+							"halve_dodge"
+						]
+					},
+					{
+						"state": "Wounded",
+						"value": "$hp - 1"
+					},
+					{
+						"state": "Healthy",
+						"value": "$hp"
+					}
+				]
+			}
+		],
+		"body_type": {
+			"name": "Humanoid",
+			"roll": "3d",
+			"locations": [
+				{
+					"id": "eye",
+					"choice_name": "Eyes",
+					"table_name": "Eyes",
+					"hit_penalty": -9,
+					"description": "An attack that misses by 1 hits the torso instead. Only\nimpaling (imp), piercing (pi-, pi, pi+, pi++), and\ntight-beam burning (burn) attacks can target the eye – and\nonly from the front or sides. Injury over HP÷10 blinds the\neye. Otherwise, treat as skull, but without the extra DR!",
+					"calc": {
+						"roll_range": "-",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "skull",
+					"choice_name": "Skull",
+					"table_name": "Skull",
+					"slots": 2,
+					"hit_penalty": -7,
+					"dr_bonus": 2,
+					"description": "An attack that misses by 1 hits the torso instead. Wounding\nmodifier is x4. Knockdown rolls are at -10. Critical hits\nuse the Critical Head Blow Table (B556). Exception: These\nspecial effects do not apply to toxic (tox) damage.",
+					"calc": {
+						"roll_range": "3-4",
+						"dr": {
+							"all": 2
+						}
+					}
+				},
+				{
+					"id": "face",
+					"choice_name": "Face",
+					"table_name": "Face",
+					"slots": 1,
+					"hit_penalty": -5,
+					"description": "An attack that misses by 1 hits the torso instead. Jaw,\ncheeks, nose, ears, etc. If the target has an open-faced\nhelmet, ignore its DR. Knockdown rolls are at -5. Critical\nhits use the Critical Head Blow Table (B556). Corrosion\n(cor) damage gets a x1½ wounding modifier, and if it\ninflicts a major wound, it also blinds one eye (both eyes on\ndamage over full HP). Random attacks from behind hit the\nskull instead.",
+					"calc": {
+						"roll_range": "5",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "leg",
+					"choice_name": "Leg",
+					"table_name": "Right Leg",
+					"slots": 2,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+					"calc": {
+						"roll_range": "6-7",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "arm",
+					"choice_name": "Arm",
+					"table_name": "Right Arm",
+					"slots": 1,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+					"calc": {
+						"roll_range": "8",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "torso",
+					"choice_name": "Torso",
+					"table_name": "Torso",
+					"slots": 2,
+					"calc": {
+						"roll_range": "9-10",
+						"dr": {
+							"all": 1
+						}
+					}
+				},
+				{
+					"id": "groin",
+					"choice_name": "Groin",
+					"table_name": "Groin",
+					"slots": 1,
+					"hit_penalty": -3,
+					"description": "An attack that misses by 1 hits the torso instead. Human\nmales and the males of similar species suffer double shock\nfrom crushing (cr) damage, and get -5 to knockdown rolls.\nOtherwise, treat as a torso hit.",
+					"calc": {
+						"roll_range": "11",
+						"dr": {
+							"all": 1
+						}
+					}
+				},
+				{
+					"id": "arm",
+					"choice_name": "Arm",
+					"table_name": "Left Arm",
+					"slots": 1,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost. If holding a shield,\ndouble the penalty to hit: -4 for shield arm instead of -2.",
+					"calc": {
+						"roll_range": "12",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "leg",
+					"choice_name": "Leg",
+					"table_name": "Left Leg",
+					"slots": 2,
+					"hit_penalty": -2,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ½ HP from one blow) cripples the limb.\nDamage beyond that threshold is lost.",
+					"calc": {
+						"roll_range": "13-14",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "hand",
+					"choice_name": "Hand",
+					"table_name": "Hand",
+					"slots": 1,
+					"hit_penalty": -4,
+					"description": "If holding a shield, double the penalty to hit: -8 for\nshield hand instead of -4. Reduce the wounding multiplier of\nlarge piercing (pi+), huge piercing (pi++), and impaling\n(imp) damage to x1. Any major wound (loss of over ⅓ HP\nfrom one blow) cripples the extremity. Damage beyond that\nthreshold is lost.",
+					"calc": {
+						"roll_range": "15",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "foot",
+					"choice_name": "Foot",
+					"table_name": "Foot",
+					"slots": 1,
+					"hit_penalty": -4,
+					"description": "Reduce the wounding multiplier of large piercing (pi+), huge\npiercing (pi++), and impaling (imp) damage to x1. Any major\nwound (loss of over ⅓ HP from one blow) cripples the\nextremity. Damage beyond that threshold is lost.",
+					"calc": {
+						"roll_range": "16",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "neck",
+					"choice_name": "Neck",
+					"table_name": "Neck",
+					"slots": 2,
+					"hit_penalty": -5,
+					"description": "An attack that misses by 1 hits the torso instead. Neck and\nthroat. Increase the wounding multiplier of crushing (cr)\nand corrosion (cor) attacks to x1½, and that of cutting\n(cut) damage to x2. At the GM’s option, anyone killed by a\ncutting (cut) blow to the neck is decapitated!",
+					"calc": {
+						"roll_range": "17-18",
+						"dr": {
+							"all": 0
+						}
+					}
+				},
+				{
+					"id": "vitals",
+					"choice_name": "Vitals",
+					"table_name": "Vitals",
+					"hit_penalty": -3,
+					"description": "An attack that misses by 1 hits the torso instead. Heart,\nlungs, kidneys, etc. Increase the wounding modifier for an\nimpaling (imp) or any piercing (pi-, pi, pi+, pi++) attack\nto x3. Increase the wounding modifier for a tight-beam\nburning (burn) attack to x2. Other attacks cannot target the\nvitals.",
+					"calc": {
+						"roll_range": "-",
+						"dr": {
+							"all": 1
+						}
+					}
+				}
+			]
+		},
+		"damage_progression": "basic_set",
+		"default_length_units": "m",
+		"default_weight_units": "kg",
+		"user_description_display": "tooltip",
+		"modifiers_display": "inline",
+		"notes_display": "inline",
+		"skill_level_adj_display": "tooltip",
+		"show_spell_adj": true
+	},
+	"attributes": [
+		{
+			"attr_id": "st",
+			"adj": -1
+		},
+		{
+			"attr_id": "dx",
+			"adj": 0
+		},
+		{
+			"attr_id": "iq",
+			"adj": 4
+		},
+		{
+			"attr_id": "ht",
+			"adj": 0
+		},
+		{
+			"attr_id": "will",
+			"adj": 1
+		},
+		{
+			"attr_id": "fright_check",
+			"adj": 0
+		},
+		{
+			"attr_id": "per",
+			"adj": 0
+		},
+		{
+			"attr_id": "vision",
+			"adj": 0
+		},
+		{
+			"attr_id": "hearing",
+			"adj": 0
+		},
+		{
+			"attr_id": "taste_smell",
+			"adj": 0
+		},
+		{
+			"attr_id": "touch",
+			"adj": 0
+		},
+		{
+			"attr_id": "basic_speed",
+			"adj": 0.0
+		},
+		{
+			"attr_id": "basic_move",
+			"adj": -1
+		},
+		{
+			"attr_id": "fp",
+			"adj": 0
+		},
+		{
+			"attr_id": "hp",
+			"adj": 0
+		}
+	],
+	"traits": [
+		{
+			"id": "tmn8bjQdtiUlimelG",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tJj1zQapNNL2HqJZl"
+			},
+			"name": "@Type@ Rank",
+			"reference": "B29",
+			"local_notes": "Rank 1 = Menkhu (line-knower). Rank 2 = Yargachin (priest). Rank 3 is his: senior of the three ordained men on this road and named heir to Baghirtash (liver-stone), the Bashyargachin (head-of-the-splitters; chief priest). Full value in the Neck; Social Engineering p.16 -1/3 outside it. B29-30",
+			"tags": [
+				"Advantage",
+				"Social"
+			],
+			"replacements": {
+				"Type": "Religious"
+			},
+			"modifiers": [
+				{
+					"id": "m6FVS5CalUDbUS5RK",
+					"name": "Replaces Status",
+					"reference": "B29",
+					"cost_adj": "5",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mWu0_OpTlg4sLB6Vg",
+					"name": "Courtesy",
+					"reference": "B29",
+					"cost_adj": "-4",
+					"affects": "levels_only",
+					"disabled": true
+				}
+			],
+			"points_per_level": 5,
+			"can_level": true,
+			"levels": 3
+		},
+		{
+			"id": "tOfB1AHsUCR3Iewnw",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "ts1a7TAT-BMejPkdq"
+			},
+			"name": "Clerical Investment",
+			"reference": "B43",
+			"local_notes": "Yargachin (priest), özkes (self-severed) since he was twenty-six. Licensed to officiate the Qanyarga (the blood-opening) as well as the Kölyarga (the lesser rite). Purely social; no miracles. B43",
+			"tags": [
+				"Advantage",
+				"Social"
+			],
+			"base_points": 5,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from members of your religion and those who respect your faith",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "tsOuacHP4eBhJf9Hb",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tBHRxPN1t9QCJ_BHa"
+			},
+			"name": "Good Reputation",
+			"reference": "B26,MA54",
+			"local_notes": "+3 from any Turchin (those-whose-work-is-the-aurochs) and anywhere in the Neck. He is the man who says the words when it matters. Small class of people (x1/3), so 3 levels cost 5 points. B26-28",
+			"tags": [
+				"Advantage",
+				"Social"
+			],
+			"modifiers": [
+				{
+					"id": "m9Qb1_uzuHpeEAfer",
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "Almost everyone",
+					"cost_adj": "x1",
+					"disabled": true
+				},
+				{
+					"id": "mLg2HiWrUnmuPfcQA",
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "Almost everyone except @large class of people@",
+					"cost_adj": "x2/3",
+					"disabled": true
+				},
+				{
+					"id": "mCR2r_bfle7dv6suw",
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "@Large class of people@",
+					"cost_adj": "x0.5",
+					"disabled": true
+				},
+				{
+					"id": "mBHRk5Ak29J8MgU_G",
+					"name": "People Affected",
+					"reference": "B27",
+					"local_notes": "the Yarga and the Neck",
+					"cost_adj": "x1/3"
+				},
+				{
+					"id": "mfqwrX_55PoqF90Wm",
+					"name": "Recognized all the time",
+					"reference": "B28",
+					"cost_adj": "x1",
+					"disabled": true
+				},
+				{
+					"id": "m9dPYTGGuW-UqUcpg",
+					"name": "Recognized sometimes",
+					"reference": "B28",
+					"local_notes": "10-",
+					"cost_adj": "x0.5",
+					"disabled": true
+				},
+				{
+					"id": "mfzzPlnHC_QShsYr2",
+					"name": "Recognized occasionally",
+					"reference": "B28",
+					"local_notes": "7-",
+					"cost_adj": "x1/3",
+					"disabled": true
+				}
+			],
+			"points_per_level": 5,
+			"features": [
+				{
+					"type": "reaction_bonus",
+					"situation": "from others aware of your reputation",
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"round_down": true,
+			"can_level": true,
+			"levels": 3
+		},
+		{
+			"id": "tFfHo0lZzwRGSOMRL",
+			"name": "Language: Kesmen",
+			"reference": "B24",
+			"local_notes": "Kesmen (cut-lines), his native tongue, free. No written form - the language has no script. The Turchin are the people; Kesmen is what they speak."
+		},
+		{
+			"id": "tvLMWJlCwyCI-7uly",
+			"name": "Natural Attacks",
+			"reference": "B271",
+			"weapons": [
+				{
+					"id": "wLw9kOSLAb-hyX-gC",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr",
+						"base": "-1"
+					},
+					"usage": "Bite",
+					"reach": "C",
+					"defaults": [
+						{
+							"type": "dx"
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
+						}
+					]
+				},
+				{
+					"id": "w2xiOj2e3xpRUDUwt",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr",
+						"base": "-1"
+					},
+					"usage": "Punch",
+					"reach": "C",
+					"parry": "0",
+					"defaults": [
+						{
+							"type": "dx"
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Boxing"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							}
+						}
+					]
+				},
+				{
+					"id": "w5AebE92xQYV389Ug",
+					"sv": 1,
+					"damage": {
+						"type": "cr",
+						"st": "thr"
+					},
+					"usage": "Kick",
+					"reach": "C,1",
+					"defaults": [
+						{
+							"type": "dx",
+							"modifier": -2
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Brawling"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Kicking"
+							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Karate"
+							},
+							"modifier": -2
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "tmF5rSMQKWt746Be6",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tTa1vuykEvxJ1-VS8"
+			},
+			"name": "Disciplines of Faith (Ritualism)",
+			"reference": "B132",
+			"local_notes": "The first yasakh (that-which-is-forbidden): nothing whole. He may put nothing into his body that has not been opened first by his own hand. B132 The second yasakh (he may not eat the beast he opened, at the Ashkun) binds the officiant at the Qanyarga and is LIVE on him: he is Yargachin (those-whose-work-is-the-splitting; priest) and can perform it. On Stürm it is dormant.",
+			"tags": [
+				"Disadvantage",
+				"Mental"
+			],
+			"base_points": -5
+		},
+		{
+			"id": "thp-0CFA2RRZdkFCm",
+			"name": "Vow (Great)",
+			"local_notes": "The third and fourth yasakh (that-which-is-forbidden): he may not open a body unasked, and he may not refuse a request to open a living body. The yasakh follow the licence to open, not the cut. Anyone who says Yar (\"open\") aloud has compelled him. B160",
+			"base_points": -15
+		},
+		{
+			"id": "tnZVpFoXFzJ7AbtHq",
+			"name": "Vow (Major)",
+			"local_notes": "The sixth yasakh: he may not sleep on hard ground. Turokh (the Earth) is underneath, and where the ground is hard he is not there to lie on. This is what Barash's (there-is-food's) four sacks of Neck turf are for. B160",
+			"base_points": -10
+		},
+		{
+			"id": "tl1AsYMHaNGrrKWrW",
+			"name": "Vow (Minor)",
+			"local_notes": "The fifth yasakh: he may not name the opened, living or dead, ever again. He calls them by the wound, or by what he found inside them. B160",
+			"base_points": -5
+		},
+		{
+			"id": "t9N3dBRPd9eHqJGTV",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tOfsVZedazdGUyUp4"
+			},
+			"name": "Duty (@Duty@)",
+			"reference": "B133",
+			"local_notes": "He is the order's face outside the bog and its heir inside it. Sixty northern rites officiated, every one of them because the Yarga (the-splitting) was asked and the Yarga does not decline paid work.",
+			"tags": [
+				"Disadvantage",
+				"Social"
+			],
+			"replacements": {
+				"Duty": "the Yarga"
+			},
+			"modifiers": [
+				{
+					"id": "MRlIHB4X-2NBreKUY",
+					"name": "Frequency",
+					"children": [
+						{
+							"id": "mJLfzy2n2fV5OufX2",
+							"name": "Quite rarely",
+							"local_notes": "6-",
+							"cost_adj": "-2",
+							"disabled": true
+						},
+						{
+							"id": "mSoKHZ0yxCEbW5r0G",
+							"name": "Fairly often",
+							"local_notes": "9-",
+							"cost_adj": "-5",
+							"disabled": true
+						},
+						{
+							"id": "mIpKXodBBeYmLhK3W",
+							"name": "Quite often",
+							"local_notes": "12-",
+							"cost_adj": "-10"
+						},
+						{
+							"id": "mhwBJs7nmdUJ-F13Z",
+							"name": "Almost all the time",
+							"local_notes": "15- or always on duty",
+							"cost_adj": "-15",
+							"disabled": true
+						}
+					]
+				},
+				{
+					"id": "m5-fwNfuXBQxdVM7L",
+					"name": "Extremely Hazardous",
+					"cost_adj": "-5",
+					"disabled": true
+				},
+				{
+					"id": "mbN9ECoTk6QESLgpj",
+					"name": "Involuntary",
+					"cost_adj": "-5",
+					"disabled": true
+				},
+				{
+					"id": "mEWe7m_7bym7Ff4Ga",
+					"name": "Nonhazardous",
+					"cost_adj": "5",
+					"disabled": true
+				}
+			]
+		},
+		{
+			"id": "t18aII_tWJkIXKMrw",
+			"name": "Intolerance (southerners)",
+			"reference": "B140",
+			"local_notes": "Not hatred - settled contempt. He has performed sixty rites for people he considers to be paying him to watch them not know what they are doing, and it shows in every reaction roll he does not bother to make.",
+			"tags": [
+				"Disadvantage",
+				"Mental"
+			],
+			"base_points": -5
+		},
+		{
+			"id": "ttLMUtqGOMkbtzMxB",
+			"name": "Neutered",
+			"local_notes": "Özkes (self-severed) at twenty-six. Immune to seduction and to most of what a lord's household would think to offer him. LTC1:24",
+			"tags": [
+				"Quirk"
+			],
+			"base_points": -1
+		},
+		{
+			"id": "tWMfrYka6wH8VOXIq",
+			"name": "Says the forms without hearing them",
+			"local_notes": "Sixty times. He can officiate a northern Naming while thinking about the return road, and does. He has never once had the thought that the rite he sells is silence, and that silence is wholeness, and wholeness is saghlik (the end of the world).",
+			"tags": [
+				"Quirk"
+			],
+			"base_points": -1
+		},
+		{
+			"id": "tr9io08JB0d01H4uu",
+			"name": "Carries nothing, ever",
+			"local_notes": "Priests carry nothing; Tutqol (holding-arm) carries it. In a Locke camp where eight Tutchin (those-whose-work-is-holding) are doing the work of thirty-one, this is visible to any huntsman by day two.",
+			"tags": [
+				"Quirk"
+			],
+			"base_points": -1
+		},
+		{
+			"id": "tkdfAtoNGQPVL3hIk",
+			"name": "Names the price to the steward, never the lord",
+			"local_notes": "Correct, ancient, and it means Erren - Stürm's father - is the man he haggles with. Neither of them has mentioned that either.",
+			"tags": [
+				"Quirk"
+			],
+			"base_points": -1
+		},
+		{
+			"id": "tRpqNG9mImVI-US3G",
+			"name": "Speaks of Stürm in the third person while he is standing there",
+			"local_notes": "\"The boy asked in indecent haste.\" Said once, in front of him, and meant as the mildest thing he could have said - his real position is that Baghirtash (liver-stone) should have refused the boy outright, which would have been kindness. Nobody in this column can hear it that way, including him.",
+			"tags": [
+				"Quirk"
+			],
+			"base_points": -1
+		}
+	],
+	"skills": [
+		{
+			"id": "sAGOxPMDhQ3fwVKBn",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "s0OrRdzDLyXnfmwj9"
+			},
+			"name": "Religious Ritual",
+			"reference": "B217",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"specialization": "Turchin",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Theology"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 16,
+			"replacements": {
+				"Specialty": "Turchin"
+			},
+			"local_notes": "Forty years of it. A successful roll gives +2 to reactions from the faithful, and lets him guide another man's trance at +1 (LTC1:16) - he is the officiant Stürm may or may not be allowed to be for himself."
+		},
+		{
+			"id": "seFuIv82LdofZCvBP",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sMIRD7ORV8Bmze6Af"
+			},
+			"name": "Theology",
+			"reference": "B226",
+			"tags": [
+				"Humanities",
+				"Social Sciences"
+			],
+			"specialization": "Turchin",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Religious Ritual"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 12,
+			"replacements": {
+				"Specialty": "Turchin"
+			},
+			"local_notes": "He knows the doctrine better than anyone on the road and has stopped turning it over. That is the difference between him and Stürm."
+		},
+		{
+			"id": "sbAo2JcyIWyZfqGgm",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sgrDrFiOdLC9njqnC"
+			},
+			"name": "Surgery",
+			"reference": "B223",
+			"tags": [
+				"Medical"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "First Aid"
+					},
+					"modifier": -12
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Physician"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Physiology"
+					},
+					"modifier": -8
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Veterinary"
+					},
+					"modifier": -5
+				}
+			],
+			"prereqs": {
+				"type": "prereq_list",
+				"all": false,
+				"prereqs": [
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "first aid"
+						}
+					},
+					{
+						"type": "skill_prereq",
+						"has": true,
+						"name": {
+							"compare": "is",
+							"qualifier": "physician"
+						}
+					}
+				]
+			},
+			"tech_level": "",
+			"points": 12,
+			"local_notes": "Yargachin (priest). Competent, unhurried, thirty years of it - and beaten by his own Menkhu (line-knower) Mentash (line-stone) at 16."
+		},
+		{
+			"id": "sVCHReQMjBpoBgIIr",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "s8j6tcaNxXkF89Xbt"
+			},
+			"name": "Diplomacy",
+			"reference": "B187",
+			"tags": [
+				"Business",
+				"Police",
+				"Social"
+			],
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Politics"
+					},
+					"modifier": -6
+				}
+			],
+			"points": 8,
+			"local_notes": "Through Ashköl (food-water), always, which means what a lord hears is not what he said."
+		},
+		{
+			"id": "sBu9ANcgu7th4ZcI9",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "s6tcQ-jAVh2MoJ_uf"
+			},
+			"name": "Politics",
+			"reference": "B215",
+			"tags": [
+				"Business",
+				"Social"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Diplomacy"
+					},
+					"modifier": -5
+				}
+			],
+			"points": 8,
+			"local_notes": "The grove's politics. He is the heir because he counted correctly for thirty years, not because anyone likes him."
+		},
+		{
+			"id": "s_u_NWwVsW-IYvCzU",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sC3Hao70ucDyPFMyx"
+			},
+			"name": "Esoteric Medicine",
+			"reference": "B192,MA56",
+			"tags": [
+				"Esoteric",
+				"Medical"
+			],
+			"difficulty": "per/h",
+			"defaults": [
+				{
+					"type": "per",
+					"modifier": -6
+				}
+			],
+			"points": 4,
+			"specialization": "Menkhu"
+		},
+		{
+			"id": "sSA4_EsPFtRMylYtL",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sHJ4snJkuJRXIT85e"
+			},
+			"name": "Teaching",
+			"reference": "B224",
+			"tags": [
+				"Scholarly",
+				"Social"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 4,
+			"local_notes": "Ten days of it, on the road, in public, to a boy who may be his replacement."
+		},
+		{
+			"id": "s0zDrcdQymkzZ5jCy",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sn-AqOk3ggCs7fqIQ"
+			},
+			"name": "Administration",
+			"reference": "B174",
+			"tags": [
+				"Business",
+				"Social"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Merchant"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 4
+		},
+		{
+			"id": "s53u5wI6m4c2UIb9O",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "spGG-fpOy0g88rFDO"
+			},
+			"name": "Public Speaking",
+			"reference": "B216",
+			"tags": [
+				"Business",
+				"Scholarly",
+				"Social"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Public Speaking"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Acting"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Performance"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Politics"
+					},
+					"modifier": -5
+				}
+			],
+			"points": 4
+		},
+		{
+			"id": "s6eHtL3x0MG0wSDy7",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Discworld Roleplaying Game/Discworld Roleplaying Game Skills.skl",
+				"id": "suJNdl6mt7H-TLw8R"
+			},
+			"name": "Fortune-Telling",
+			"reference": "DW73",
+			"specialization": "Haruspicy",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 4,
+			"replacements": {
+				"Specialty": "Haruspicy"
+			}
+		},
+		{
+			"id": "sSOjr8j-UOftdVf_l",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sIGnp4W_M8XBodpEH"
+			},
+			"name": "Hidden Lore",
+			"reference": "B199,MA57",
+			"tags": [
+				"Knowledge"
+			],
+			"specialization": "Umakhtamar",
+			"difficulty": "iq/a",
+			"points": 4,
+			"replacements": {
+				"Subject": "Umakhtamar"
+			},
+			"local_notes": "Mother-Root: the grove, the pit, whose mask is whose, and which deferrals have been granted in four hundred years. His answer is none, and he is right."
+		},
+		{
+			"id": "s1OCydUPJJM_0UGH9",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sIegIM7jx4oMnRMm2"
+			},
+			"name": "Detect Lies",
+			"reference": "B187",
+			"tags": [
+				"Police",
+				"Social",
+				"Spy"
+			],
+			"difficulty": "per/h",
+			"defaults": [
+				{
+					"type": "per",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Body Language"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 4
+		},
+		{
+			"id": "snAYHTBmme9VkiQnp",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "s4WxUyOWPwvLxBypO"
+			},
+			"name": "Savoir-Faire",
+			"reference": "B218,MA59",
+			"tags": [
+				"Business",
+				"Knowledge",
+				"Social"
+			],
+			"specialization": "High Society",
+			"difficulty": "iq/e",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Savoir-Faire"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Servant"
+					},
+					"modifier": -2
+				}
+			],
+			"points": 2
+		},
+		{
+			"id": "s5iFcIQ1oaYi_5ESZ",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "shHyf3H441PtZMBlJ"
+			},
+			"name": "Merchant",
+			"reference": "B209",
+			"tags": [
+				"Business",
+				"Social"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Merchant"
+					},
+					"modifier": -2
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Finance"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Market Analysis"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 2,
+			"local_notes": "He takes the payment. He has never thought of it as pay."
+		},
+		{
+			"id": "sQ6C7uZs4tJOC8Df7",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "shun-iitiwyWbrGcF"
+			},
+			"name": "Intimidation",
+			"reference": "B202",
+			"tags": [
+				"Criminal",
+				"Police",
+				"Social",
+				"Street"
+			],
+			"difficulty": "will/a",
+			"defaults": [
+				{
+					"type": "will",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Acting"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 2
+		},
+		{
+			"id": "sT0sgpGUK8jNr_0n7",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sSxGnNPMXyZpZKoFZ"
+			},
+			"name": "Leadership",
+			"reference": "B204",
+			"tags": [
+				"Military",
+				"Social"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 2
+		},
+		{
+			"id": "sSfTPUMpSOIW_dUO3",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sx1CDkGBR830IZrmz"
+			},
+			"name": "Professional Skill",
+			"reference": "B215",
+			"tags": [
+				"Knowledge"
+			],
+			"specialization": "Butcher",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 2,
+			"replacements": {
+				"Mental Skill": "Butcher"
+			}
+		},
+		{
+			"id": "sIgJaQBNnQuhqqEPL",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sVa9gXF-NnYK9vQkh"
+			},
+			"name": "Poisons",
+			"reference": "B214",
+			"tags": [
+				"Criminal",
+				"Medical",
+				"Spy",
+				"Street"
+			],
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Chemistry"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Pharmacy"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Physician"
+					},
+					"modifier": -3
+				}
+			],
+			"tech_level": "",
+			"points": 2
+		},
+		{
+			"id": "sXDxLKpIp2VcSEYSR",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sJCoMrY7lztfm6mBX"
+			},
+			"name": "Naturalist",
+			"reference": "B211",
+			"tags": [
+				"Animal",
+				"Exploration",
+				"Natural Science",
+				"Outdoor",
+				"Plant"
+			],
+			"specialization": "Earthlike",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Biology"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 2
+		},
+		{
+			"id": "saY5tMlwb6s6fU9wZ",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "syX-Ln3AQouipZBJb"
+			},
+			"name": "Survival",
+			"reference": "B223",
+			"tags": [
+				"Exploration",
+				"Outdoor"
+			],
+			"specialization": "Swampland",
+			"difficulty": "per/a",
+			"defaults": [
+				{
+					"type": "per",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "River/Stream"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Arctic"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Desert"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Jungle"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Mountain"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Plains"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Island/Beach"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Survival"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Woodlands"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 2
+		},
+		{
+			"id": "swYAXNQaNTKs2dTC3",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sOp4wssAMtUc1ukJI"
+			},
+			"name": "Body Language",
+			"reference": "B181",
+			"tags": [
+				"Police",
+				"Social",
+				"Spy"
+			],
+			"difficulty": "per/a",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Detect Lies"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Psychology"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 2
+		},
+		{
+			"id": "sPxK9BBQbSpvIXuDc",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sHuT7RWMID47mVbzP"
+			},
+			"name": "Writing",
+			"reference": "B228",
+			"tags": [
+				"Arts",
+				"Entertainment",
+				"Scholarly"
+			],
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 2,
+			"local_notes": "Westerosi script; Kesmen (cut-lines) has none."
+		},
+		{
+			"id": "sVsQVozF584M7mIJf",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sWFtA7Gvclq4aL-Yb"
+			},
+			"name": "Current Affairs",
+			"reference": "B186",
+			"tags": [
+				"Business",
+				"Everyman",
+				"Knowledge",
+				"Social"
+			],
+			"specialization": "the North",
+			"difficulty": "iq/e",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Research"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Current Affairs"
+					},
+					"modifier": -4
+				}
+			],
+			"tech_level": "",
+			"points": 2,
+			"replacements": {
+				"Subject": "the North"
+			}
+		},
+		{
+			"id": "s4i6Gl7-64oeZVSxe",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "slOONrK6jDHvcRoGx"
+			},
+			"name": "Knife",
+			"reference": "B208",
+			"tags": [
+				"Combat",
+				"Melee Combat",
+				"Weapon"
+			],
+			"difficulty": "dx/e",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Force Sword"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Main-Gauche"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Shortsword"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "dx",
+					"modifier": -4
+				}
+			],
+			"points": 2
+		},
+		{
+			"id": "s13piuu0nB0aa0LmQ",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "seWanmmH0f_ZW6o0B"
+			},
+			"name": "Boating",
+			"reference": "B180",
+			"tags": [
+				"Vehicle"
+			],
+			"specialization": "Unpowered",
+			"difficulty": "dx/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "dx",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Boating"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Large Powerboat"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Boating"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Motorboat"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Boating"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Sailboat"
+					},
+					"modifier": -3
+				}
+			],
+			"tech_level": "",
+			"points": 2
+		}
+	],
+	"equipment": [
+		{
+			"id": "ellYb5dwInJQBv7Np",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Low Tech/Low Tech Armor (by material).eqp",
+				"id": "e-p_e3pJtozVU9oDx"
+			},
+			"description": "Cloth, Padded",
+			"reference": "LT103",
+			"local_notes": "DR 1. Hooded hide over wool, bog-brown and undyed. The dress of the order rather than armour - it stops exactly one point of anything.",
+			"tech_level": "0",
+			"base_weight": "1",
+			"modifiers": [
+				{
+					"id": "fkqBFIeMOmY78MMQX",
+					"name": "Head",
+					"local_notes": "Don time: 5 secs.",
+					"cost": "+15",
+					"weight": "+1.8 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"skull"
+							],
+							"amount": 1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"face"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "f5HALqZmdvWKTOMgE",
+					"name": "Skull",
+					"local_notes": "Don time: 3 secs.",
+					"cost": "+10",
+					"weight": "+1.2 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"skull"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "fEilckl7ABvjDXgqB",
+					"name": "Face",
+					"local_notes": "Don time: 2 secs.",
+					"cost": "+5",
+					"weight": "+0.6 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"face"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "foQiKUeMUkc92EGy9",
+					"name": "Neck",
+					"local_notes": "Don time: 1 secs.",
+					"cost": "+2.5",
+					"weight": "+0.3 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"neck"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "fWAoVHxYB3sbYwNIW",
+					"name": "Torso",
+					"local_notes": "Roll 1d; on 1, the vitals are hit.; Don time: 15 secs.",
+					"cost": "+50",
+					"weight": "+6 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"abdomen"
+							],
+							"amount": 1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"groin"
+							],
+							"amount": 1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"torso"
+							],
+							"amount": 1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"vitals"
+							],
+							"amount": 1
+						}
+					]
+				},
+				{
+					"id": "fq4Bgk9uxKYukGRgF",
+					"name": "Chest",
+					"reference": "LT102",
+					"local_notes": "Hit location 9-10. Roll 1d; on 1, the vitals are hit.; Don time: 12 secs.",
+					"cost": "+37.5",
+					"weight": "+4.5 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"torso"
+							],
+							"amount": 1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"vitals"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "fmw7T46ADxhS2gchP",
+					"name": "Abdomen",
+					"reference": "LT102",
+					"local_notes": "Hit location 11. Roll 1d; on 1, the vitals are hit.; Don time: 12 secs.",
+					"cost": "+12.5",
+					"weight": "+1.5 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"abdomen"
+							],
+							"amount": 1
+						},
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"groin"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "fyc-CNyenXkK2Lr-h",
+					"name": "Groin",
+					"local_notes": "Don time: 1 secs.",
+					"cost": "+2.5",
+					"weight": "+0.3 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"groin"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "fbIQ4YApWcrKPKxs4",
+					"name": "Arms",
+					"local_notes": "Don time: 8 secs.",
+					"cost": "+25",
+					"weight": "+3 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"arm"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "fJk_cyC1jFq6cplt9",
+					"name": "Shoulders",
+					"local_notes": "Roll 1d; on 6, the armor is hit.; Don time: 2 secs.",
+					"cost": "+5",
+					"weight": "+0.6 lb",
+					"disabled": true
+				},
+				{
+					"id": "fnfAv2GxbtKYdei9j",
+					"name": "Upper Arms",
+					"local_notes": "Roll 1d; on 5, the armor is hit.; Don time: 2 secs.",
+					"cost": "+5",
+					"weight": "+0.6 lb",
+					"disabled": true
+				},
+				{
+					"id": "fxoedj5S95z2Ngdjh",
+					"name": "Elbows",
+					"local_notes": "Roll 1d; on 4, the armor is hit.; Don time: 1 secs.",
+					"cost": "+2.5",
+					"weight": "+0.3 lb",
+					"disabled": true
+				},
+				{
+					"id": "fxg0KHfVlM8-gGuxk",
+					"name": "Forearms",
+					"local_notes": "Roll 1d; on 1-3, the armor is hit.; Don time: 4 secs.",
+					"cost": "+12.5",
+					"weight": "+1.5 lb",
+					"disabled": true
+				},
+				{
+					"id": "fEmdueYEocaMRAFip",
+					"name": "Hands",
+					"local_notes": "Don time: 2 secs.",
+					"cost": "+5",
+					"weight": "+0.6 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"hand"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "fV5gKTAsVZdM1yxVx",
+					"name": "Legs",
+					"local_notes": "Don time: 15 secs.",
+					"cost": "+50",
+					"weight": "+6 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"leg"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "fLOjI1WoidFB2mVos",
+					"name": "Thighs",
+					"local_notes": "Roll 1d; on 5-6, the armor is hit.; Don time: 7 secs.",
+					"cost": "+22.5",
+					"weight": "+2.7 lb",
+					"disabled": true
+				},
+				{
+					"id": "f6IdiDXJRydOv4Mj5",
+					"name": "Knees",
+					"local_notes": "Roll 1d; on 4, the armor is hit.; Don time: 1 secs.",
+					"cost": "+2.5",
+					"weight": "+0.3 lb",
+					"disabled": true
+				},
+				{
+					"id": "fcL0g3FKruGyKocR6",
+					"name": "Shins",
+					"local_notes": "Roll 1d; on 1-3, the armor is hit.; Don time: 8 secs.",
+					"cost": "+25",
+					"weight": "+3 lb",
+					"disabled": true
+				},
+				{
+					"id": "fIL_5AIgZSi67qGpx",
+					"name": "Feet",
+					"local_notes": "Don time: 2 secs.",
+					"cost": "+5",
+					"weight": "+0.6 lb",
+					"features": [
+						{
+							"type": "dr_bonus",
+							"locations": [
+								"foot"
+							],
+							"amount": 1
+						}
+					],
+					"disabled": true
+				},
+				{
+					"id": "fIVEimOvmTsORRAXs",
+					"name": "@Covers only half (front only, one arm, etc)@",
+					"reference": "LT100",
+					"cost_type": "to_base_cost",
+					"weight_type": "to_base_weight",
+					"cost": "x0.5",
+					"weight": "x0.5",
+					"disabled": true
+				}
+			],
+			"quantity": 1,
+			"equipped": true
+		},
+		{
+			"id": "eviRK70XvlxMIFXcs",
+			"description": "Yarqap",
+			"local_notes": "Splitting-vessel - the hide roll of knapped stone tashyar (stone-splitter; the ritual blade). The one thing he carries himself, and the only thing he ever has.",
+			"legality_class": "4",
+			"base_weight": "1 lb",
+			"quantity": 1,
+			"equipped": true
+		},
+		{
+			"id": "eMvYPg9juS9JsnJBd",
+			"description": "Horn-tips and teeth on a cord",
+			"local_notes": "Sixty rites' worth. It sounds like a bone-yard in a wind when he turns his head, and men count them before they speak to him.",
+			"legality_class": "4",
+			"base_weight": "0 lb",
+			"quantity": 1,
+			"equipped": true
+		}
+	],
+	"notes": [
+		{
+			"id": "N5OcJ1uwyOkLjza_V",
+			"markdown": "**QANBASH (blood-head), 55 - Stürm's master for ten days**\n\nSenior of the three Yargachin (those-whose-work-is-the-splitting; priests) on the road and named heir to Baghirtash (liver-stone), the Bashyargachin (head-of-the-splitters; chief priest).\n\n**The one thing to hold.** He called Stürm's request for the knife indecent haste, and his real position - said once - is that *the old man should have refused the boy outright*. It lands as contempt. It is very nearly kindness, and neither of them can hear it that way. He is now training, in public, a boy who may be his replacement.\n\n**He does not speak Westerosi.** Every sentence he says to Lord Jory Locke goes through Ashköl (food-water), who has an agenda. He does not know this yet.\n\nCanon: `characters/sturm/canon/The_Yol.md`, `Yol_NPC_Cheatsheet.md`.",
+			"children": [
+				{
+					"id": "nsrIdfjSh1fVPZf4l",
+					"markdown": "**Point totals are not rank.** He is 150 to Mentash's (line-stone's) 180 and Stürm's 200, and that is the character: his power is the office, not the man. Religious Ritual (Turchin) 17, Theology 16 and Rank 3 are what he actually brings.\n\nDisadvantages sit at the -50 house cap used on Stürm's sheet, and the yasakh (that-which-is-forbidden) block is identical to his because the ruling is that the yasakh follow the licence to open, not the cut - with the **second yasakh live** on Qanbash, who can officiate a Qanyarga, and dormant on Stürm, who cannot."
+				},
+				{
+					"id": "nDhF9BaAoWv700CLC",
+					"markdown": "**Trance, if he officiates.** Sensory-overload trance rolls against the officiant's Religious Ritual-4 (LTC1 p.16). His is 17, so **13** - the best instrument in the column for putting somebody under, and the man least likely to be curious about what came back.",
+					"reference": "LTC1:16"
+				}
+			]
+		}
+	],
+	"created_date": "2026-08-19T00:00:00-03:00",
+	"modified_date": "2026-08-19T00:00:00-03:00"
+}

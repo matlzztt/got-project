@@ -3,7 +3,8 @@
 **GM sheet — one page. Assumes you know Westeros. Assumes you know nothing about this character.**
 
 > *A knife is anything in a character's past you can use to make a conflict personal. The
-> player forged these and handed them over. They are people, mostly. There are ten.*
+> player forged these and handed them over. They are people, mostly. There were ten.*
+> *On 2026-08-19 the GM handed one back, and there are eleven.*
 
 ---
 
@@ -29,8 +30,15 @@ road, being graded on terms nobody has stated, by a man who is not here.
 He fights with a bow, from cover, on ground he knows better than you do.
 
 **Right now:** Lord Jory Locke of Oldcastle has called a ten-day hunt for his heir Servan's
-twentieth. Seven of the order came to officiate the name-day rite at a heart tree. Stürm's
-own job is to **attend the heir personally** for the whole visit.
+twentieth. Seven of the order will officiate the name-day rite at a heart tree. Stürm's own
+job is to **attend the heir personally** for the whole visit.
+
+**Nobody sent for any of them.** The seven were already out of the Neck, walking north with
+no stated errand, and were seen on the causeway at **Moat Cailin** by a House Locke party
+gathering its retinue to go home. The hire was struck there. **Stürm was not sent and was
+not assigned** — he walked out of the bog on his own road after being told to wait, went
+along when the column turned east, and has since decided privately that this is his
+examination. *He attached himself to it. Nobody put him here.*
 
 > ### THE CLOCK
 > Camp breaks on day 32; the grove is ten days beyond that. Until he arrives he may still
@@ -54,6 +62,7 @@ own job is to **attend the heir personally** for the whole visit.
 | **8** | **YARKÜN** *(split-day)* — twenty-two, same rank as Stürm. | Has decided he will cut himself at the next gathering, **purely because Stürm asked at nineteen** and the road suddenly looked short. Nobody told *him* to wait, because nobody thinks about him — so an unremarkable man who simply stands up and asks may well be ordained **first**, ahead of the boy the order singled out. He wants that now, badly. He is not half the surgeon Stürm is and he is the only one who cannot see it. If he cuts himself badly, the man who has to open him is Stürm. |
 | **9** | **YAK** — a carrion crow, eight years old, one tail feather missing. | Followed him home from his first butchering and has not been a bowshot away in three years. **At night Stürm goes into the bird.** It started the night he was told to wait, which he has not told anyone, and he has drawn the obvious wrong conclusion: *the old man looked at me and saw this.* He thinks it is a sickness, not greensight. Hurt the crow and you hurt him, and he cannot explain to anyone why. |
 | **10** | **SERVAN LOCKE** — the heir, turning twenty. *(GM's character — named and left alone.)* | Stürm is at his elbow for ten days, and on the night of the rite the two of them sit at the heart tree from dusk to dawn and **neither may speak**. Two young men one year apart: one is having a birthday and inheriting a house, the other is walking home to give up ever having either. They are also both bowmen, which is the one thing they could have talked about. |
+| **11** | **HEWETT REED** — old, a priest, out of the same marshes and many years away from them, serving northerners. Travels with the Locke men. *(GM's character — named and left alone.)* | They met at Moat Cailin and are not close. What they have is **the same knowledge**, and Hewett's silent recognition that the boy is on the road he walked himself decades ago. Stürm was told *come back* and cannot get anyone to say what coming back means — and here is a man who **went and did not**, and is old, and is still a priest, and is a hundred paces off the whole way to Oldcastle. Neither of them has raised it. **What he is to the order is unresolved on purpose; ask the GM.** |
 
 ---
 
@@ -76,4 +85,5 @@ no speaking. Play it in real silence at the table if the group will bear it.
 ---
 
 *Deeper material on the people, the order and the rest of the column exists — ask the player.
-None of it is needed to use this page.*
+None of it is needed to use this page. Hewett Reed and the Moat Cailin arrival came from the
+GM on 2026-08-19 and are recorded verbatim in `../reference/GM_Arrival_Hewett_Reed.md`.*

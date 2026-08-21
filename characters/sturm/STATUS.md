@@ -45,6 +45,9 @@ characters/sturm/
 │                        misremembering it. Read-only by convention.
 ├── handouts/            Frozen PDFs. No source files exist; cannot be edited.
 ├── mechanics/           The character sheet and the rules it depends on.
+├── stories/             Fiction. Numbered, chronological in his life, not in
+│                        writing order. Subordinate to canon/ — a story may not
+│                        settle a question canon marks as open.
 └── art/
 ```
 
@@ -103,6 +106,7 @@ what gets corrected.
 | `canon/The_Yol.md` | **The retinue.** Twenty-six on the road — 21 Turchin plus the Reed Lord's five. Also names the language — **Kesmen** (cut-lines) — and carries the master lexicon in §12. |
 | `canon/The_Grey_Water.md` | **Hollan, Reed Lord of the Grey Water** — the ally in the column, his daughter Jyana, and Erren the steward. |
 | `canon/Yak.md` | **The crow, the green dreams, the dream-warging**, and the two people in the column who are further along than he is. |
+| `canon/PLAY_LOG.md` | **What actually happened at the table.** One dated section per session — prep drifts forward from here, this is the record of what the table did to it. Session 1 logged 2026-08-20. |
 | `handouts/Sturm_Compendium.pdf` | The settled record behind the handouts. **Still authoritative except where superseded** — see below. |
 | `reference/Oldcastle_GM_Roster.md` | **The GM's, not ours.** House Locke and the surrounding holdings, verbatim. Take outside NPC names from here and nowhere else. |
 
@@ -336,8 +340,12 @@ have. Full detail in `BACKLOG.md` I11.
 - **CLOSE GCS FIRST.** It holds the character in memory and will overwrite external edits
   on its next save. This happened once mid-session and silently reverted a completed
   change; it was only caught because a point total came out 5 short.
-- Backups are `Stürm.gcs.bak` … `.bak10`, oldest first. `.bak` is the pre-reconciliation
-  original; **`.bak10` is the 198-point state immediately before the Pass 5 repair.**
+- **Backups: one file, `Stürm.gcs.bak`, and nothing else** *(set 2026-08-17)*. Before any
+  edit, copy the `.gcs` over that name, replacing whatever was there. **Do not append
+  numbers or dates.** The old `.bak` … `.bak13` scheme reached fourteen files whose
+  provenance nobody could reconstruct, and all fourteen were deleted at once — see the
+  deletions in git. Git is the long-term history; the `.bak` is a one-step undo for the
+  edit in progress and nothing more.
 - **Sourcing items from the Master Library by hand** (at `C:\Users\mvlaz\GCS\Master
   Library`): copy the row out of the `.skl` / `.adq` / `.eqp`, give it a fresh local `id`,
   and attach `source: {library, path, id}` where `id` is the *library row's* id. Where the
@@ -352,6 +360,46 @@ have. Full detail in `BACKLOG.md` I11.
 - Trait point values can hide in modifiers: Religious Rank read 10 because the library's
   optional *"Replaces Status"* modifier (+5/level) was enabled by default. Check modifiers
   before assuming a level is wrong.
+- **The `.gcs` now carries rules notes, not just traits** *(2026-08-17)*. GCS v5 notes are
+  `{id, markdown, reference, children}`; a container is inferred from `children`, and
+  **notes cost 0 points**, so they cannot disturb the 200. Reference codes follow the
+  Master Library: `B217`, `MA56`, `LT149`, and `LTC1:16` — Companions use a colon, the
+  core books do not.
+
+---
+
+## The trance rules live in the .gcs *(2026-08-17)*
+
+**`notes[0]` — "TRANCE — the technologies of the sacred"**, seven children, all cited to
+Low-Tech Companion 1 p.16. Zero points; every roll uses a skill he already has.
+
+Three findings out of it that change how he is played:
+
+1. **The meditation route is closed.** Trance by reduced sensory input rolls against the
+   seeker's **Meditation-4**. He has no Meditation; it is Will/Hard defaulting to Will-6
+   (B207), so 14−6 = 8, and the trance roll is **4**. The sensory-overload route rolls
+   against the **officiant's Religious Ritual-4** — his is Turchin 13, so **9**. He gets
+   there by drum, never by silence.
+2. **He is the guide, not the guided.** A guide's successful Religious Ritual roll gives a
+   *different* trance-seeker +1 (crit +2). At 13 he succeeds ~84%. The man who cannot reach
+   trance alone is the best instrument in the column for opening someone else — which is
+   precisely a Menkhu (line-knower).
+3. **Belladonna is not a trance bonus.** Mild drugs give +1; hallucinogens instead produce
+   the altered state *directly* (treat as hallucinating, B429), and the officiant's
+   Religious Ritual roll is what **frames what it meant**. He does not read the vision — he
+   authors it. Naturalist 13 finds it, Poisons 15 keeps the dose survivable.
+
+> **One ruling is needed before this sees play.** The overload rule names the
+> ***officiating*** priest, and it is written for a priest putting a congregation under.
+> **Whether Stürm can officiate his own trance is not stated anywhere in the text.** Both
+> readings hold — he is the one drumming, so it is his roll; or an officiant works on
+> someone else by definition, so he needs Mentash. It decides whether he can trance at all
+> unaccompanied. Settle it off the table.
+
+**Also flagged in the note:** his Fortune-Telling is **(Augury) 14** — birds and natural
+omens — **not (Dream Interpretation)**, which is what B188 names for reading what comes
+back. Nobody in the column can currently interpret it. If points ever free up, that
+1-point skill beats Meditation, which would cost 4 to improve a free 9 into a 10.
 
 ---
 

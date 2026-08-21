@@ -25,5 +25,14 @@ characters/**/canon/*.pdf
 gcs/gcs.exe
 gcs/gcs.wiki/
 
+# Page renders exported out of GCS (Stürm-1.png … -4.png, 2.3MB). Same rule as
+# canon/*.pdf above: an export is a photograph of the .gcs, the .gcs is the
+# source of truth, and STATUS.md warns the photograph can disagree with it.
+gcs/*.png
+
+# Obsidian pane layout -- pure UI state, rewritten every time the vault opens.
+# app.json IS kept: it holds real vault settings.
+characters/**/.obsidian/workspace.json
+
 __pycache__/
 *.pyc

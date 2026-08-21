@@ -224,6 +224,7 @@ Nobody does. Four people are one sentence away.
 | **Almash** (she-who-receives), the midwife | **The one who would believe him**, and the reason is §7. She pulled him out at birth. She is lay, not Yarga (the priesthood), so nothing he says to her is doctrine. She has known two other people like this in fifty-two years and has never mentioned either — because one of them is her, and the other one is dead. |
 | **Qanbash** (blood-head) | Would treat it as an institutional problem, not a boy's problem, and he would not be wrong. There is no rite for this. There is no rite for anything that happens once. |
 | **Ashköl** (food-water) | Would make it a fact about the Yarga's importance within a week, and Stürm would never get it back. |
+| **Hewett Reed**, the old priest with the Locke men *(GM's NPC, 2026-08-19)* | **Unknown, and it should stay unknown.** He is old, he holds the same knowledge, and he has spent decades out of the marshes among people who have no word for any of this. He may have seen it before. He may have it. **Do not decide, and never have him volunteer it.** What he is good for is the shape of the thing: he is the only person on this road who is neither of the order nor of Stürm's village, so telling him costs nothing that Stürm can name — which is exactly how a boy who has told nobody for twenty days ends up telling somebody. `The_Yol.md`. |
 
 **Barash** (there-is-food) is not on the list and should be. He is twelve, he sleeps
 against the turf packs, and he has seen Stürm's eyes open in the dark with nobody behind
@@ -423,7 +424,7 @@ condition.
 | Does he think the deferral and the dreams are connected? | **Yes, and it is the worst available reading.** He believes the Bashyargachin saw what he is and kept him out of the pit for it. Baghirtash did see something. Not that, and not that way |
 | Can he control it? | **No.** He is a passenger, roughly one night in six |
 | Does he know what it is? | No. He believes it is saghlik (wholeness / healing / the end of the world) happening to him — a symptom, not a gift |
-| Who knows? | Nobody. Mentash (line-stone) half-guesses; Barash (there-is-food) has seen something and said nothing |
+| Who knows? | Nobody. Mentash (line-stone) half-guesses; Barash (there-is-food) has seen something and said nothing. **Hewett Reed is an unknown and stays one** — GM's NPC, §6 |
 | Is Umakh (the Mother) involved? | **Unresolved on purpose.** Ashköl's Bosgel-day claim that the Mother reached for him may be accidentally true |
 | Is he the only one? | **No.** Almash (she-who-receives) is a künkhu (day-knower) of forty-six years who deliberately damped it; Surubash (herd-head) wargs one dog awake and at will. See §7 |
 | Do they teach him? | Almash can teach *restraint*, and will not offer unasked. Surubash cannot teach anything — he has no theory and resents the question |
