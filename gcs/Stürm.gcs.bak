@@ -1,11 +1,11 @@
 {
 	"version": 5,
 	"id": "A0m9Zw_BuLDSOCLwc",
-	"total_points": 200,
+	"total_points": 206,
 	"points_record": [
 		{
 			"when": "2026-08-14T14:10:32-03:00",
-			"points": 200,
+			"points": 206,
 			"reason": "Initial points"
 		}
 	],
@@ -301,7 +301,7 @@
 					"calc": {
 						"roll_range": "3-4",
 						"dr": {
-							"all": 3
+							"all": 2
 						}
 					}
 				},
@@ -315,7 +315,7 @@
 					"calc": {
 						"roll_range": "5",
 						"dr": {
-							"all": 1
+							"all": 0
 						}
 					}
 				},
@@ -355,7 +355,7 @@
 					"calc": {
 						"roll_range": "9-10",
 						"dr": {
-							"all": 2
+							"all": 1
 						}
 					}
 				},
@@ -452,7 +452,7 @@
 					"calc": {
 						"roll_range": "-",
 						"dr": {
-							"all": 2
+							"all": 1
 						}
 					}
 				}
@@ -1213,66 +1213,6 @@
 	],
 	"skills": [
 		{
-			"id": "sU3-t1E9yl1E581hQ",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sVa9gXF-NnYK9vQkh"
-			},
-			"name": "Poisons",
-			"reference": "B214",
-			"tags": [
-				"Criminal",
-				"Medical",
-				"Spy",
-				"Street"
-			],
-			"difficulty": "iq/h",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -6
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Chemistry"
-					},
-					"modifier": -5
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Pharmacy"
-					},
-					"modifier": -3
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Physician"
-					},
-					"modifier": -3
-				}
-			],
-			"tech_level": "",
-			"points": 8,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -6,
-				"level": 8,
-				"adjusted_level": 8,
-				"points": -8
-			},
-			"calc": {
-				"level": 15,
-				"rsl": "IQ+1"
-			}
-		},
-		{
 			"id": "sa8aSCyDHxDVHKGL2",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
@@ -1358,7 +1298,7 @@
 				"points": -9
 			},
 			"calc": {
-				"level": 13,
+				"level": 14,
 				"rsl": "DX+2"
 			}
 		},
@@ -1451,7 +1391,103 @@
 			}
 		},
 		{
-			"id": "sOjp2knMpcRJhQ18q",
+			"id": "sU3-t1E9yl1E581hQ",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sVa9gXF-NnYK9vQkh"
+			},
+			"name": "Poisons",
+			"reference": "B214",
+			"tags": [
+				"Criminal",
+				"Medical",
+				"Spy",
+				"Street"
+			],
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Chemistry"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Pharmacy"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Physician"
+					},
+					"modifier": -3
+				}
+			],
+			"tech_level": "",
+			"points": 8,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -6,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
+			},
+			"calc": {
+				"level": 15,
+				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "qo4FeZmNkKdMx8NzG",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Martial Arts/Martial Arts Skills.skl",
+				"id": "q9-hbfNEGLwZ9u-f9"
+			},
+			"name": "Targeted Attack (@Skill@ @Attack@/Vitals)",
+			"reference": "MA68",
+			"local_notes": "Hard technique, default Bow-3 = 11, bought to the cap. Erases the vitals penalty on the opening shot; impaling triples at the vitals. B399",
+			"tags": [
+				"Combat",
+				"Ranged Combat",
+				"Technique",
+				"Weapon"
+			],
+			"replacements": {
+				"Attack": "Shot",
+				"Skill": "Bow"
+			},
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Skill@"
+				},
+				"modifier": -3
+			},
+			"limit": -1,
+			"points": 3,
+			"calc": {
+				"level": 13,
+				"rsl": "-1"
+			}
+		},
+		{
+			"id": "qOjp2knMpcRJhQ18q",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Martial Arts/Martial Arts Skills.skl",
@@ -1471,63 +1507,19 @@
 				"Skill": "Spear"
 			},
 			"difficulty": "h",
-			"points": 4
-		},
-		{
-			"id": "so4FeZmNkKdMx8NzG",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Martial Arts/Martial Arts Skills.skl",
-				"id": "q9-hbfNEGLwZ9u-f9"
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Skill@"
+				},
+				"modifier": -3
 			},
-			"name": "Targeted Attack (@Skill@ @Attack@/Vitals)",
-			"reference": "MA68",
-			"local_notes": "Hard technique, default Bow-3 = 11, bought to the cap. Erases the vitals penalty on the opening shot; impaling triples at the vitals. B399",
-			"tags": [
-				"Combat",
-				"Melee Combat",
-				"Technique",
-				"Weapon"
-			],
-			"replacements": {
-				"Attack": "Shot",
-				"Skill": "Bow"
-			},
-			"difficulty": "h",
-			"points": 4
-		},
-		{
-			"id": "sf9Uf7f7EmQioEQ3D",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sC3Hao70ucDyPFMyx"
-			},
-			"name": "Esoteric Medicine",
-			"reference": "B192,MA56",
-			"tags": [
-				"Esoteric",
-				"Medical"
-			],
-			"specialization": "Menkhu",
-			"difficulty": "per/h",
-			"defaults": [
-				{
-					"type": "per",
-					"modifier": -6
-				}
-			],
-			"points": 4,
-			"defaulted_from": {
-				"type": "per",
-				"modifier": -6,
-				"level": 9,
-				"adjusted_level": 9,
-				"points": -9
-			},
+			"limit": -1,
+			"points": 3,
 			"calc": {
-				"level": 15,
-				"rsl": "Per+0"
+				"level": 13,
+				"rsl": "-1"
 			}
 		},
 		{
@@ -1578,53 +1570,37 @@
 			}
 		},
 		{
-			"id": "sTwdiK5iVWMgxHioN",
+			"id": "sf9Uf7f7EmQioEQ3D",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sKtd60c-jdtMDfOIt"
+				"id": "sC3Hao70ucDyPFMyx"
 			},
-			"name": "Camouflage",
-			"reference": "B183",
+			"name": "Esoteric Medicine",
+			"reference": "B192,MA56",
 			"tags": [
-				"Exploration",
-				"Military",
-				"Outdoor"
+				"Esoteric",
+				"Medical"
 			],
-			"difficulty": "iq/e",
+			"specialization": "Menkhu",
+			"difficulty": "per/h",
 			"defaults": [
 				{
-					"type": "iq",
-					"modifier": -4
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Survival"
-					},
-					"modifier": -2
+					"type": "per",
+					"modifier": -6
 				}
 			],
-			"points": 2,
+			"points": 4,
 			"defaulted_from": {
-				"type": "skill",
-				"name": {
-					"compare": "is",
-					"qualifier": "Survival"
-				},
-				"specialization": {
-					"compare": "is",
-					"qualifier": "Swampland"
-				},
-				"modifier": -2,
-				"level": 13,
-				"adjusted_level": 13,
-				"points": -13
+				"type": "per",
+				"modifier": -6,
+				"level": 9,
+				"adjusted_level": 9,
+				"points": -9
 			},
 			"calc": {
 				"level": 15,
-				"rsl": "IQ+1"
+				"rsl": "Per+0"
 			}
 		},
 		{
@@ -1818,89 +1794,53 @@
 			}
 		},
 		{
-			"id": "ssHgf6qBei61tw49y",
+			"id": "sTwdiK5iVWMgxHioN",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "scZAN2KsmWIajEzSR"
+				"id": "sKtd60c-jdtMDfOIt"
 			},
-			"name": "Fortune-Telling",
-			"reference": "B196",
+			"name": "Camouflage",
+			"reference": "B183",
 			"tags": [
-				"Social"
+				"Exploration",
+				"Military",
+				"Outdoor"
 			],
-			"specialization": "Haruspicy",
-			"difficulty": "iq/a",
+			"difficulty": "iq/e",
 			"defaults": [
 				{
 					"type": "iq",
-					"modifier": -5
+					"modifier": -4
 				},
 				{
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "Fast-Talk"
+						"qualifier": "Survival"
 					},
-					"modifier": -3
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Occultism"
-					},
-					"modifier": -3
+					"modifier": -2
 				}
 			],
 			"points": 2,
 			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 9,
-				"adjusted_level": 9,
-				"points": -9
-			},
-			"calc": {
-				"level": 14,
-				"rsl": "IQ+0"
-			}
-		},
-		{
-			"id": "sxzYjUy9DVwgMTrVi",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sx1CDkGBR830IZrmz"
-			},
-			"name": "Professional Skill",
-			"reference": "B215",
-			"local_notes": "Dropped to 1 point on 2026-08-18 to pay for Grip Mastery (Spear). Surgery-14 and Esoteric Medicine (Menkhu)-15 cover the anatomy; nothing in canon turns on 14 vs 13 here.",
-			"tags": [
-				"Knowledge"
-			],
-			"replacements": {
-				"Mental Skill": "Butcher"
-			},
-			"specialization": "Butcher",
-			"difficulty": "iq/a",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				}
-			],
-			"points": 1,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 9,
-				"adjusted_level": 9,
-				"points": -9
-			},
-			"calc": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Survival"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Swampland"
+				},
+				"modifier": -2,
 				"level": 13,
-				"rsl": "IQ-1"
+				"adjusted_level": 13,
+				"points": -13
+			},
+			"calc": {
+				"level": 15,
+				"rsl": "IQ+1"
 			}
 		},
 		{
@@ -1970,6 +1910,55 @@
 			}
 		},
 		{
+			"id": "ssHgf6qBei61tw49y",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "scZAN2KsmWIajEzSR"
+			},
+			"name": "Fortune-Telling",
+			"reference": "B196",
+			"tags": [
+				"Social"
+			],
+			"specialization": "Haruspicy",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Fast-Talk"
+					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Occultism"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 9,
+				"adjusted_level": 9,
+				"points": -9
+			},
+			"calc": {
+				"level": 14,
+				"rsl": "IQ+0"
+			}
+		},
+		{
 			"id": "sxY770xniu_-_irI4",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
@@ -2009,6 +1998,43 @@
 				"level": 8,
 				"adjusted_level": 8,
 				"points": -8
+			},
+			"calc": {
+				"level": 13,
+				"rsl": "IQ-1"
+			}
+		},
+		{
+			"id": "sxzYjUy9DVwgMTrVi",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sx1CDkGBR830IZrmz"
+			},
+			"name": "Professional Skill",
+			"reference": "B215",
+			"local_notes": "Dropped to 1 point on 2026-08-18 to pay for Grip Mastery (Spear). Surgery-14 and Esoteric Medicine (Menkhu)-15 cover the anatomy; nothing in canon turns on 14 vs 13 here.",
+			"tags": [
+				"Knowledge"
+			],
+			"replacements": {
+				"Mental Skill": "Butcher"
+			},
+			"specialization": "Butcher",
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 1,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 9,
+				"adjusted_level": 9,
+				"points": -9
 			},
 			"calc": {
 				"level": 13,
@@ -2244,7 +2270,8 @@
 							],
 							"amount": 1
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "fbrqvtQJooJb1llPj",
@@ -2356,7 +2383,8 @@
 							],
 							"amount": 1
 						}
-					]
+					],
+					"disabled": true
 				},
 				{
 					"id": "fbP8KC5Yup6OvRjos",
@@ -2538,10 +2566,10 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
-				"value": 102.5,
-				"extended_value": 102.5,
-				"weight": "14.3 lb",
-				"extended_weight": "14.3 lb"
+				"value": 50,
+				"extended_value": 50,
+				"weight": "8 lb",
+				"extended_weight": "8 lb"
 			}
 		},
 		{
@@ -2890,6 +2918,21 @@
 			}
 		},
 		{
+			"id": "e1e3zLMiOETupnfwP",
+			"description": "Quivers",
+			"local_notes": "(35 Arrows)\n\nArrows he can reach without looking. Poisoned one at a time and kept apart, because a dose on the wrong shaft is a dose gone. Barbed - causes half the damage it took coming in when taken out.",
+			"legality_class": "4",
+			"base_weight": "0.7",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "1.4 lb",
+				"extended_weight": "1.4 lb"
+			}
+		},
+		{
 			"id": "eLg2wiSXL2MVkkTBF",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
@@ -3077,81 +3120,191 @@
 			}
 		},
 		{
-			"id": "ej4fnujjvNojkOOEO",
-			"description": "Bow-case, spare strings, wax",
-			"local_notes": "A greased hide sleeve. In a fold of it, three spare strings of twisted sinew carried against his skin under the wool where they stay dry, and a lump of beeswax cut with tallow to dress them.\n\nA reflex bow is horn and sinew laid up with hide glue, and hide glue dissolves in water, and he lives in a bog. It comes out to be strung and goes back the moment it is not wanted. He has watched a better bow than his come apart over one wet autumn and has never once been casual since.",
+			"id": "elJehlDIKtfrccwbt",
+			"description": "Kesqap",
+			"local_notes": "Used to cut, probe, stitch and dress a living body. This is the surgical kit: without one, Surgery and Esoteric Medicine are improvised at -2 or worse (B424). It grants no bonus — its absence is the penalty.\n\nCutting-vessel, and not the yarqap (splitting-vessel). Bronze lancets, a bronze probe, a horn spoon, bone needles, sinew, boiled linen in a coil.\n\nBronze, because a bronze edge can be burnished hard again on a river stone in the field and knapped stone cannot be re-struck by firelight. The stone in the yarqap is for himself and has never touched anyone. This roll is for everyone else, and is opened most days.",
 			"legality_class": "4",
+			"base_weight": "0.45 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
 				"value": 0,
 				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
+				"weight": "0.45 lb",
+				"extended_weight": "0.45 lb"
+			}
+		},
+		{
+			"id": "ej4fnujjvNojkOOEO",
+			"description": "Bow-case, spare strings, wax",
+			"local_notes": "Used to keep the reflex bow dry and to replace a string that has stretched or parted. Three spares. A composite bow left wet comes apart at the glue and cannot be repaired in the field.\n\nA greased hide sleeve. In a fold of it, three strings of twisted sinew carried against his skin under the wool where they stay dry, and a lump of beeswax cut with tallow to dress them.\n\nA reflex bow is horn and sinew laid up with hide glue, and hide glue dissolves in water, and he lives in a bog. It comes out to be strung and goes back the moment it is not wanted. He watched a better bow than his come apart over one wet autumn and has not been casual since.",
+			"legality_class": "4",
+			"base_weight": "0.4 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.4 lb",
+				"extended_weight": "0.4 lb"
 			}
 		},
 		{
 			"id": "eDtmHMcBssR1R78n2",
 			"description": "Sour wine, in a stopped horn",
-			"local_notes": "Traded up out of the south and worth more than his knife. It goes onto the wound before anything else and it bites, and the biting is the point: it opens where it lands.\n\nWhat is left cuts the honey. What is left after that is drunk in mouthfuls too small to be hospitality.\n\nThe only medicine in the roll his doctrine has never had to argue with.",
+			"local_notes": "Used to wash a wound before anything else touches it, and to thin the honey to a working consistency. Drinkable at need.\n\nTraded up out of the south and worth more than his knife.\n\nIt goes onto the wound first and it bites, and the biting is the point: it opens where it lands. What is left cuts the honey. What is left after that is drunk in mouthfuls too small to be hospitality.\n\nThe only medicine in the roll his doctrine has never had to argue with.",
 			"legality_class": "4",
-			"base_weight": "0",
+			"base_weight": "0.4 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
 				"value": 0,
 				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
+				"weight": "0.4 lb",
+				"extended_weight": "0.4 lb"
 			}
 		},
 		{
-			"id": "e92vJM9iRyA0tt1Pn",
-			"description": "Cupping horn",
-			"local_notes": "A small ox horn with the tip cut open, warmed and set: a bruise raised on purpose over a deep hurt, the standing answer for a chest that will not clear. Leeches when the water suits, and the water in the Neck always suits.\n\nDrawing out is the whole of his medicine. Everything he does to a body he can name; what the body does afterwards is the body's business, and he has decided, privately and without asking anyone, that it is not his.",
+			"id": "eezJhld18jvPPDQbl",
+			"description": "Ashtash — food-stone",
+			"local_notes": "Used as travel rations. One cake is a day's walking. Keeps a season without spoiling and needs no cooking.\n\nDried eel, waterfowl and smoked hare pounded into rendered fat with bog cranberry and crowberry, pressed into cakes and wrapped in gut. Hard enough to have earned the name.\n\nUnder the 1st yasakh it cannot be eaten whole, so every cake is cut before it is eaten, always across the same line, and the halves are never laid back together on one board.",
 			"legality_class": "4",
+			"base_weight": "0.25 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
 				"value": 0,
 				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
+				"weight": "0.25 lb",
+				"extended_weight": "0.25 lb"
 			}
 		},
 		{
-			"id": "eAk7sfRykryjtPQIn",
-			"description": "Needle-case, thongs, grease",
-			"local_notes": "A bird-bone tube stoppered with wax: bone needles, sinew thread, spare hide thongs. A horn of rendered tallow for the boots and the hood, and a twist of wood-ash for the wool when it goes foul — ash and stale water, the wash used by everyone from here to the Rhoyne and mentioned by nobody.\n\nHooded hide over wool that has been wet for a decade does not last a decade unattended. He greases it the way other men clean armour, and he is exact about it, and it still smells like the bog, because that is what it is.",
+			"id": "eB4dAPtwP9Cm7JhgX",
+			"description": "Yarilmaz — honey, sealed in gut",
+			"local_notes": "Used to dress an open wound, laid on after the wine and under the moss. Does not spoil, ever, and so is the one medicine that keeps as long as the road does.\n\nThat-which-will-not-open. A hand's weight of it, going brown.\n\nIt does not rot, does not sour, does not part. A vessel of it opened after a hundred years is still honey — the most whole thing he has ever handled, and the best thing in the world to lay on an opened wound. He has never resolved that, and he does not raise it.\n\nUnder the 1st yasakh nothing whole enters him unopened, so every dose is cut with water or sour wine first, aloud, by name, before it touches a patient or his own mouth. It takes him longer than it takes anybody else. The men have started timing it.",
 			"legality_class": "4",
+			"base_weight": "0.25 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
 				"value": 0,
 				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "e_BE4G60dIGRD2zOr",
-			"description": "Burnisher and tine",
-			"local_notes": "A smooth river pebble and an antler tine, in one fold of hide.\n\nBronze does not hone like steel. A bronze edge is cold-worked back — you burnish it hard again, and the pebble is what does it. The tine is for the other roll: every night he takes out the tashyar (stone-splitter) he has not used, presses the edges up sharper than anything in the kesqap (cutting-vessel), and puts them away.\n\nThe quirk 'Rehearses the cut' has a physical object. This is it.",
-			"legality_class": "4",
-			"base_weight": "0",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
+				"weight": "0.25 lb",
+				"extended_weight": "0.25 lb"
 			}
 		},
 		{
 			"id": "eOzkq7i5uESG2IgrE",
 			"description": "Arrow-kit",
-			"local_notes": "An antler shaft-wrench, spare fletching in gut, sinew, and a small pot of pine pitch kept hard and warmed at the fire. Thirty-five barbed heads are thirty-five things that nobody sells him.\n\nHe straightens and refletches most evenings he is not doing something else, which is most evenings. A shaft that flies wide is a dose of belladonna lost in the mud.",
+			"local_notes": "Used to straighten warped shafts, replace lost fletching, and reseat heads that have worked loose. Keeps thirty-five arrows flying true.\n\nAn antler shaft-wrench, spare fletching in gut, sinew, and a small pot of pine pitch kept hard and warmed at the fire.\n\nThirty-five barbed heads are thirty-five things nobody sells him. He straightens and refletches most evenings he is not doing something else, which is most evenings. A shaft that flies wide is a dose of belladonna lost in the mud.",
+			"legality_class": "4",
+			"base_weight": "0.2 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.2 lb",
+				"extended_weight": "0.2 lb"
+			}
+		},
+		{
+			"id": "eIAv7qjq-oZoFc4sF",
+			"description": "Bog moss, and the herb-gut under it",
+			"local_notes": "Used to pack and cover a dressed wound. The moss absorbs and keeps the wound sweet for a day and a night; the willow bark under it is chewed for pain and fever, the bog myrtle burned or rubbed on against flies. A Naturalist roll replaces the whole bag anywhere there is standing water.\n\nSphagnum, dried, in a net bag that weighs nothing and drinks four times its own weight.\n\nAll three grow within a mile of anywhere he has ever slept. It is the only medicine he owns that he has never had to ask a living man for, and he is unsentimental about the rest for exactly that reason.",
+			"legality_class": "4",
+			"base_weight": "0.2 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.2 lb",
+				"extended_weight": "0.2 lb"
+			}
+		},
+		{
+			"id": "eBHGQMAC8L2oupdq-",
+			"description": "Poison doses in sealed gut",
+			"local_notes": "belladonna and viper venom (5/5)\n\nBelladonna allows no resistance roll on its first cycle. One dose per strike, or three blocked or parried; one per arrow. It only fires if the attack gets through DR.",
+			"legality_class": "4",
+			"base_weight": "0.1",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.2 lb",
+				"extended_weight": "0.2 lb"
+			}
+		},
+		{
+			"id": "eAk7sfRykryjtPQIn",
+			"description": "Needle-case, thongs, grease",
+			"local_notes": "Used to mend and waterproof clothing, boots and hood. The tallow keeps hide and wool from rotting through; the wood-ash and stale water strips wool that has gone foul.\n\nA bird-bone tube stoppered with wax: bone needles, sinew thread, spare hide thongs. A horn of rendered tallow beside it.\n\nHooded hide over wool that has been wet for a decade does not last a decade unattended. He greases it the way other men clean armour, and he is exact about it, and it still smells like the bog, because that is what it is.",
+			"legality_class": "4",
+			"base_weight": "0.2 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.2 lb",
+				"extended_weight": "0.2 lb"
+			}
+		},
+		{
+			"id": "e_BE4G60dIGRD2zOr",
+			"description": "Burnisher and tine",
+			"local_notes": "Used to put the edge back on bronze and to press stone tools sharp again. Bronze is cold-worked hard with the pebble, not ground; the antler tine pressure-flakes stone.\n\nA smooth river pebble and an antler tine, in one fold of hide.\n\nThe tine is for the other roll. Every night he takes out the tashyar (stone-splitter) he has not used, presses the edges up sharper than anything in the kesqap (cutting-vessel), and puts them away.\n\nThe quirk 'Rehearses the cut' has a physical object. This is it.",
+			"legality_class": "4",
+			"base_weight": "0.15 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.15 lb",
+				"extended_weight": "0.15 lb"
+			}
+		},
+		{
+			"id": "e92vJM9iRyA0tt1Pn",
+			"description": "Cupping horn",
+			"local_notes": "Used to draw blood and fluid up to the surface: deep bruising, a chest that will not clear, an abscess that will not come up. Warmed and set on the skin. Leeches do the same work wherever there is standing water.\n\nA small ox horn with the tip cut open. A bruise raised on purpose over a deeper hurt.\n\nDrawing out is the whole of his medicine. Everything he does to a body he can name; what the body does afterwards is the body's business, and he has decided, privately and without asking anyone, that it is not his.",
+			"legality_class": "4",
+			"base_weight": "0.15 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.15 lb",
+				"extended_weight": "0.15 lb"
+			}
+		},
+		{
+			"id": "eHCf-pmaPqB-J35Iy",
+			"description": "The maggot-horn",
+			"local_notes": "Used to clean rot out of a wound that has already gone bad. The maggots eat dead flesh and stop at living flesh, which no blade can be trusted to do. Needs four days' notice to breed a fresh batch.\n\nA lidded ox horn, kept damp, kept away from the food, never opened upwind. Blown on purpose by bog-flies onto a scrap of liver.\n\nNothing he carries is more orthodox — they open, and they are incapable of closing — and nothing empties a southern tent faster. Southerners let him do it exactly once.",
+			"legality_class": "4",
+			"base_weight": "0.1 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.1 lb",
+				"extended_weight": "0.1 lb"
+			}
+		}
+	],
+	"other_equipment": [
+		{
+			"id": "eMNPcBPVkCDd_WRHP",
+			"description": "The Book of Lines",
+			"local_notes": "A gathering of scraped vellum in a hide cover, kept against the yarqap. Westerosi, because Kesmen (cut-lines) has no script — a small square hand that stopped improving at eleven.",
 			"legality_class": "4",
 			"quantity": 1,
 			"equipped": true,
@@ -3160,6 +3313,50 @@
 				"extended_value": 0,
 				"weight": "0 lb",
 				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "eg3N2rlmOKk5_0XoM",
+			"description": "Antler comb",
+			"local_notes": "Used to comb out lice, and to dress his hair before walking into a camp that is not his.\n\nSix teeth, two of them replacements.\n\nA priest who arrives with his hair in ropes is a bog savage carrying a spear, and the office is worth more than his comfort. He combs at the tree line, before he is seen, not after.",
+			"legality_class": "4",
+			"base_weight": "0.05 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.05 lb",
+				"extended_weight": "0.05 lb"
+			}
+		},
+		{
+			"id": "ecXIHnn7j2OcBXw2Q",
+			"description": "The Bosbash",
+			"local_notes": "the aurochs-skull mask, cracked across the left orbit. Custom, no weight worth tracking\n\nIssued, not owned — masks belong to the office. Under it he is not Störm but Turkes, and what he says cannot be held against him afterward.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		},
+		{
+			"id": "eirlAZQ6Sr_rn1z1j",
+			"description": "The heavy roll",
+			"local_notes": "Used for surgery that needs a fire, a table and an hour: amputation, deep extraction, setting bone, sealing a bleed the linen will not stop. Too heavy and too slow for anything that happens on the track.\n\nA bronze cautery rod, a small bow-saw for bone, split-cane splints, boiled linen by the yard, and a bronze bowl for catching what comes out.\n\nThe kesqap (cutting-vessel) on his hip is for what happens on the road. This is for what happens afterwards.\n\nThe cautery is in it and he dislikes that it is. A searing iron closes, and closing is the direction the world is not meant to travel. He has used it four times and named it aloud each time, which is not a rite anyone taught him either.",
+			"legality_class": "4",
+			"base_weight": "8 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "8 lb",
+				"extended_weight": "8 lb"
 			}
 		},
 		{
@@ -3191,190 +3388,18 @@
 			}
 		},
 		{
-			"id": "eIAv7qjq-oZoFc4sF",
-			"description": "Bog moss, and the herb-gut under it",
-			"local_notes": "Sphagnum, dried, in a net bag that weighs nothing and drinks four times its own weight; it keeps a wound sweet a day and a night. Under it in sealed gut: willow bark for the ache and the fever, bog myrtle for the flies and for the ale.\n\nAll three grow within a mile of anywhere he has ever slept, and Naturalist-13 replaces the lot wherever there is standing water. It is the only medicine he owns that he has never had to ask a living man for, and he is unsentimental about the rest for exactly that reason.",
-			"legality_class": "4",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "e1e3zLMiOETupnfwP",
-			"description": "Quivers",
-			"local_notes": "(35 Arrows)\n\nArrows he can reach without looking. Poisoned one at a time and kept apart, because a dose on the wrong shaft is a dose gone. Barbed - causes half the damage it took coming in when taken out.",
-			"legality_class": "4",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "elJehlDIKtfrccwbt",
-			"description": "Kesqap",
-			"local_notes": "Cutting-vessel — the working roll, and not the yarqap (splitting-vessel). Bronze lancets, a bronze probe, a horn spoon, bone needles, sinew, boiled linen in a coil. Bronze because a bronze edge can be burnished hard again on a river stone in the field, and knapped stone cannot be re-struck by firelight.\n\nThe stone in the yarqap is for himself and has never touched anyone. This roll is for everyone else and is opened most days.\n\nIt grants no bonus. Its absence is the penalty: improvised gear is -2 or worse (B424).",
-			"legality_class": "4",
-			"base_weight": "0",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "eB4dAPtwP9Cm7JhgX",
-			"description": "Yarilmaz — honey, sealed in gut",
-			"local_notes": "That-which-will-not-open. A hand's weight of it, going brown.\n\nIt does not rot, does not sour, does not part. A vessel of it opened after a hundred years is still honey — the most whole thing he has ever handled, and the best thing in the world to lay on an opened wound. He has never resolved that, and he does not raise it.\n\nUnder the 1st yasakh nothing whole enters him unopened, so every dose is cut with water or sour wine first, aloud, by name, before it touches a patient or his own mouth. It takes him longer than it takes anybody else. The men have started timing it.",
-			"legality_class": "4",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "eMNPcBPVkCDd_WRHP",
-			"description": "The Book of Lines",
-			"local_notes": "A gathering of scraped vellum in a hide cover, kept against the yarqap. Westerosi, because Kesmen (cut-lines) has no script — a small square hand that stopped improving at eleven.",
-			"legality_class": "4",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "ecXIHnn7j2OcBXw2Q",
-			"description": "The Bosbash",
-			"local_notes": "the aurochs-skull mask, cracked across the left orbit. Custom, no weight worth tracking\n\nIssued, not owned — masks belong to the office. Under it he is not Störm but Turkes, and what he says cannot be held against him afterward.",
-			"legality_class": "4",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "eHCf-pmaPqB-J35Iy",
-			"description": "The maggot-horn",
-			"local_notes": "A lidded ox horn, kept damp, kept away from the food, never opened upwind. Blown on purpose by bog-flies onto a scrap of liver, four days before he expects to want them.\n\nThey eat what is already dead and stop at what is not. Nothing he carries is more orthodox — they open, and they are incapable of closing — and nothing empties a southern tent faster. Southerners let him do it exactly once.",
-			"legality_class": "4",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "eg3N2rlmOKk5_0XoM",
-			"description": "Antler comb",
-			"local_notes": "Six teeth, two of them replacements.\n\nFor lice, and for arriving. A priest who walks into a lord's camp with his hair in ropes is a bog savage carrying a spear, and the office is worth more than his comfort. He combs at the tree line, before he is seen, not after.",
-			"legality_class": "4",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "eezJhld18jvPPDQbl",
-			"description": "Ashtash — food-stone",
-			"local_notes": "Dried eel, waterfowl and smoked hare pounded into rendered fat with bog cranberry and crowberry, pressed into cakes and wrapped in gut. Keeps a season. Hard enough to have earned the name.\n\nUnder the 1st yasakh it cannot be eaten whole, so every cake is cut before it is eaten, always across the same line, and the halves are never laid back together on one board. One cake is a day, if the day is only walking.",
-			"legality_class": "4",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "eBHGQMAC8L2oupdq-",
-			"description": "Poison doses in sealed gut",
-			"local_notes": "belladonna and viper venom (5/5)\n\nBelladonna allows no resistance roll on its first cycle. One dose per strike, or three blocked or parried; one per arrow. It only fires if the attack gets through DR.",
-			"legality_class": "4",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		}
-	],
-	"other_equipment": [
-		{
-			"id": "eT1SEC7LMuygamgnI",
-			"description": "The bed-hides",
-			"local_notes": "Two ox-hides and a rolled reed mat. Not comfort: the 6th yasakh forbids him hard ground, and this is the object that keeps a -10-point Vow (Major) from being broken every night of a forty-day road.\n\nThe Tutchin (those-whose-work-is-holding) carry it, unroll it and take it up again in the morning — the wagons and the cargo are their entire office. He has never carried his own bed and would not know how to ask to.\n\nFLAGGED: the vow has been on the sheet since it was written and the thing that satisfies it has not. Separate the column from its wagons and the vow is live, with nothing in his pack that answers it.",
-			"legality_class": "4",
-			"base_weight": "0",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
-			"id": "eirlAZQ6Sr_rn1z1j",
-			"description": "The heavy roll",
-			"local_notes": "A bronze cautery rod, a small bow-saw for bone, split-cane splints, boiled linen by the yard, and a bronze bowl for catching what comes out.\n\nThe kesqap (cutting-vessel) on his hip is for what happens on the track. This is for what happens when there is a fire, a table and an hour.\n\nThe cautery is in it and he dislikes that it is. A searing iron closes, and closing is the direction the world is not meant to travel. He has used it four times and named it aloud each time, which is not a rite anyone taught him.",
-			"legality_class": "4",
-			"quantity": 1,
-			"equipped": true,
-			"calc": {
-				"value": 0,
-				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
-			}
-		},
-		{
 			"id": "esXbdQMVTukOfBaWa",
 			"description": "The stores",
-			"local_notes": "Honey in a sealed crock, a skin of sour wine, bog butter lifted out of the peat where it was buried a year ago and gone tangy, salt, and a sack of ashtash (food-stone) against the rest of the road.\n\nWhat is on him is the day. This is the forty days.\n\nIt is not his. A priest cannot own or bequeath and everything reverts to the grove, so drawing on it is an ulush (share / standing / worth) question — decided publicly, at the fire, and not by him.",
+			"local_notes": "Used to refill the day-kit and the ration pouch. Bulk honey, wine, fat, salt and cakes against the remainder of the road — roughly forty days at current rate.\n\nHoney in a sealed crock, a skin of sour wine, bog butter lifted out of the peat where it was buried a year ago and gone tangy, salt, and a sack of ashtash (food-stone).\n\nWhat is on him is the day. This is the forty days.\n\nIt is not his. A priest cannot own or bequeath, and everything reverts to the grove, so drawing on it is an ulush (share / standing / worth) question — settled publicly, at the fire, and not by him.",
 			"legality_class": "4",
-			"base_weight": "0",
+			"base_weight": "30 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
 				"value": 0,
 				"extended_value": 0,
-				"weight": "0 lb",
-				"extended_weight": "0 lb"
+				"weight": "30 lb",
+				"extended_weight": "30 lb"
 			}
 		}
 	],
@@ -3386,7 +3411,7 @@
 		}
 	],
 	"created_date": "2026-08-14T14:10:32-03:00",
-	"modified_date": "2026-08-18T13:13:28-03:00",
+	"modified_date": "2026-08-26T18:46:28-03:00",
 	"calc": {
 		"swing": "1d",
 		"thrust": "1d-2",
