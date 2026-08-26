@@ -1,25 +1,17 @@
 # DATABASE.md — the `gurps-rules` corpus
 
-Context card for any Claude instance connected to the `gurps-rules` MCP server.
-Read this before answering a GURPS question: it tells you what is in the index,
-what is *not*, which tool answers which question, and how retrieval fails here.
+Context card for any Claude instance connected to the `gurps-rules` MCP server. Read this before answering a GURPS question: it tells you what is in the index, what is *not*, which tool answers which question, and how retrieval fails here.
 
-Everything below was measured against `index/chunks.jsonl` and `corpus/*.jsonl`
-on 2026-08-15, not recalled from the books.
+Everything below was measured against `index/chunks.jsonl` and `corpus/*.jsonl` on 2026-08-15, not recalled from the books.
 
 ---
 
 ## 1. Thirty-second version
 
 - **25 GURPS 4th Edition books**, 8,424 chunks, 1,946 printed pages.
-- Line coverage is **Basic Set + Martial Arts + Low-Tech + Thaumatology +
-  Social Engineering**, each with its supplements. Nothing else.
-- **`GURPS Magic` is not here.** Neither is Powers, Ultra-Tech, High-Tech,
-  Fantasy, Horror, Space, Traveller, or any other line. Spell questions are
-  answerable only from Basic Set: Characters ch.5 and the Thaumatology books.
-- Search **always returns something**. A confident-looking answer from the
-  wrong book is the characteristic failure. Check the `book` field on every
-  result before you cite it.
+- Line coverage is **Basic Set + Martial Arts + Low-Tech + Thaumatology + Social Engineering**, each with its supplements. Nothing else.
+- **`GURPS Magic` is not here.** Neither is Powers, Ultra-Tech, High-Tech, Fantasy, Horror, Space, Traveller, or any other line. Spell questions are answerable only from Basic Set: Characters ch.5 and the Thaumatology books.
+- Search **always returns something**. A confident-looking answer from the wrong book is the characteristic failure. Check the `book` field on every result before you cite it.
 - Cite as `Book p.N`. N is the **printed folio**, not a PDF page index.
 
 ---
@@ -35,13 +27,9 @@ on 2026-08-15, not recalled from the books.
 
 ### The rephrasings rule matters more than it looks
 
-Retrieval is weighted **0.2 dense / 0.8 BM25**. That is not arbitrary — it was
-swept in `eval.py`. Pushing dense higher collapses stat lookups (hit@5 drops to
-0.31 at pure dense) because a stat table states each fact exactly once and
-embeds poorly, while chatty prose repeating a weapon's name wins on semantics.
+Retrieval is weighted **0.2 dense / 0.8 BM25**. That is not arbitrary — it was swept in `eval.py`. Pushing dense higher collapses stat lookups (hit@5 drops to 0.31 at pure dense) because a stat table states each fact exactly once and embeds poorly, while chatty prose repeating a weapon's name wins on semantics.
 
-The practical consequence: **a question in player vocabulary will miss unless
-you also pass the book's own vocabulary.**
+The practical consequence: **a question in player vocabulary will miss unless you also pass the book's own vocabulary.**
 
 ```
 "how much damage does an axe do"  → rephrasings=["Axe sw+2 cut damage table"]
@@ -49,12 +37,9 @@ you also pass the book's own vocabulary.**
 "what happens when I'm stunned"   → rephrasings=["Knockdown and Stunning ... Do Nothing"]
 ```
 
-Name the *mechanic*, not a synonym of the question. A rephrasing about the
-wrong mechanic actively pushes good results down the list — if you don't know
-the term, omit it.
+Name the *mechanic*, not a synonym of the question. A rephrasing about the wrong mechanic actively pushes good results down the list — if you don't know the term, omit it.
 
-Filters worth using: `book="Martial Arts"` to force a supplement,
-`kind="table"` to suppress prose entirely when you want numbers.
+Filters worth using: `book="Martial Arts"` to force a supplement, `kind="table"` to suppress prose entirely when you want numbers.
 
 ---
 
@@ -89,16 +74,13 @@ Filters worth using: `book="Martial Arts"` to force a supplement,
 | Martial Arts Errata 4e | 1 | 1 | 1 | 0 |
 | **Total** | | **8424** | **7615** | **809** |
 
-Two books are almost pure table (Instant Armor, Loadouts) — go there for armor
-kits, not for rules text. Five supplements contain **zero** tables; asking them
-for numbers is a guaranteed miss.
+Two books are almost pure table (Instant Armor, Loadouts) — go there for armor kits, not for rules text. Five supplements contain **zero** tables; asking them for numbers is a guaranteed miss.
 
 ---
 
 ## 4. Topical routing map
 
-Chapter starts below are extracted from the corpus text itself. Use them to
-pick a `book=` filter, or to jump straight in with `get_page()`.
+Chapter starts below are extracted from the corpus text itself. Use them to pick a `book=` filter, or to jump straight in with `get_page()`.
 
 ### Basic Set — Characters (pp.0–336) — everything a player builds with
 | p. | Chapter |
@@ -140,15 +122,7 @@ pick a `book=` filter, or to jump straight in with `get_page()`.
 | 211 | 6. Weapons and Equipment |
 | 235 | 7. Campaigns |
 
-Supplements: **Technical Grappling** (grappling concepts p.4, armed grappling
-p.12, combat p.18, traits p.26, styles/lenses p.43) · **Gladiators** (games p.4,
-styles p.12, arena rules p.21, narrative p.25, equipment p.34, campaigns p.40) ·
-**Yrth Fighting Styles** (Ytarria p.4, styles p.12, components p.23, warriors
-p.29, campaigns p.32) · **Fairbairn Close Combat Systems** (no chapter marks;
-biography, Defendu, WWII close combat, period sidearms) · **Techniques Cheat
-Sheet** (one big Techniques Table whose `Page` column points back into Martial
-Arts) · **Maneuvers 4e** (single-page maneuver summary with B-page refs) ·
-**Errata** (single page of corrections — check it before quoting Martial Arts).
+Supplements: **Technical Grappling** (grappling concepts p.4, armed grappling p.12, combat p.18, traits p.26, styles/lenses p.43) · **Gladiators** (games p.4, styles p.12, arena rules p.21, narrative p.25, equipment p.34, campaigns p.40) · **Yrth Fighting Styles** (Ytarria p.4, styles p.12, components p.23, warriors p.29, campaigns p.32) · **Fairbairn Close Combat Systems** (no chapter marks; biography, Defendu, WWII close combat, period sidearms) · **Techniques Cheat Sheet** (one big Techniques Table whose `Page` column points back into Martial Arts) · **Maneuvers 4e** (single-page maneuver summary with B-page refs) · **Errata** (single page of corrections — check it before quoting Martial Arts).
 
 ### Low-Tech (pp.0–161) — TL0–4 gear and infrastructure
 | p. | Chapter |
@@ -163,15 +137,7 @@ Arts) · **Maneuvers 4e** (single-page maneuver summary with B-page refs) ·
 | 132 | 8. Mobility and Transportation |
 | 144 | 9. Medicine and Surgery |
 
-Companions: **1 — Philosophers and Kings** (kings p.4, philosophers p.13) ·
-**2 — Weapons and Warriors** (evolution of gear p.4, weapons/armor p.12,
-fortifications p.26, mobility p.32; carries weapon DR/HP rows) ·
-**3 — Daily Life and Economics** (food p.4, animals p.14, heavy equipment p.16,
-mining p.20, manufacturing p.22, shelter p.33, transport p.38, trade p.43,
-occupations p.45).
-**Instant Armor** (armor tables p.4, optional rules p.17) and
-**Loadouts: Low-Tech Armor** (complete historical kits by culture — Kiribati,
-Greek hoplite, etc., costed and totalled) are the fast paths to a full suit.
+Companions: **1 — Philosophers and Kings** (kings p.4, philosophers p.13) · **2 — Weapons and Warriors** (evolution of gear p.4, weapons/armor p.12, fortifications p.26, mobility p.32; carries weapon DR/HP rows) · **3 — Daily Life and Economics** (food p.4, animals p.14, heavy equipment p.16, mining p.20, manufacturing p.22, shelter p.33, transport p.38, trade p.43, occupations p.45). **Instant Armor** (armor tables p.4, optional rules p.17) and **Loadouts: Low-Tech Armor** (complete historical kits by culture — Kiribati, Greek hoplite, etc., costed and totalled) are the fast paths to a full suit.
 
 ### Thaumatology (pp.1–274) — magic *systems*, not a spell list
 | p. | Chapter |
@@ -185,13 +151,7 @@ Greek hoplite, etc., costed and totalled) are the fast paths to a full suit.
 | 196 | 7. Magic Is Power (magic-as-advantages) |
 | 215 | 8. Games of High Enchantment |
 
-Supplements: **Ritual Path Magic** (learning p.4, performing p.14, advanced
-p.23, grimoire p.38) · **Age of Gold** (pulp setting: p.5/15/26/39) ·
-**Alchemical Baroque** (fairytale setting: p.4/10/15/19/22) ·
-**Sorcery: Protection and Warning Spells** (defensive spells written as
-advantage statistics, in the *Sorcery* format — these are **not** convertible
-line-for-line to Basic Set spells, and the parent book `Thaumatology: Sorcery`
-is not in the corpus).
+Supplements: **Ritual Path Magic** (learning p.4, performing p.14, advanced p.23, grimoire p.38) · **Age of Gold** (pulp setting: p.5/15/26/39) · **Alchemical Baroque** (fairytale setting: p.4/10/15/19/22) · **Sorcery: Protection and Warning Spells** (defensive spells written as advantage statistics, in the *Sorcery* format — these are **not** convertible line-for-line to Basic Set spells, and the parent book `Thaumatology: Sorcery` is not in the corpus).
 
 ### Social Engineering (pp.1–88) — the influence subsystem
 | p. | Chapter |
@@ -203,10 +163,7 @@ is not in the corpus).
 | 56 | 5. Moving the Masses |
 | 68 | 6. From Persuasion to Force |
 
-Supplements: **Back to School** (learners p.4, teachers p.17, organizations
-p.25, campaigns p.34) · **Keeping in Contact** (who's connected p.4, how to
-connect p.11, what makes a Contact p.23) · **Pulling Rank** (setting the price
-p.4, asking for help p.9, "request granted" p.13).
+Supplements: **Back to School** (learners p.4, teachers p.17, organizations p.25, campaigns p.34) · **Keeping in Contact** (who's connected p.4, how to connect p.11, what makes a Contact p.23) · **Pulling Rank** (setting the price p.4, asking for help p.9, "request granted" p.13).
 
 ---
 
@@ -215,20 +172,11 @@ p.4, asking for help p.9, "request granted" p.13).
 `get_weapon()` reads reconstructed stat rows directly, bypassing ranking.
 
 - **346 distinct weapon names**, harvested from **98 tables**.
-- **177 of them appear in more than one book.** Supplements legitimately
-  reprint core tables — Broadsword returns identically from Basic Set:
-  Characters p.271 and Low-Tech p.65, plus a DR/HP row from Low-Tech
-  Companion 2 p.23. Multiple printings are *not* a contradiction; report the
-  one from the book the campaign uses.
-- Rows per book: Low-Tech 343 · Basic Set: Characters 129 · Martial Arts 102 ·
-  Low-Tech Companion 2 93 · Fairbairn 3.
-- Coverage runs **TL0 through modern firearms** — `auto pistol, .45`,
-  `assault rifle, 5.56mm`, `bazooka, 60mm` all resolve, from the Basic Set
-  equipment chapter. Ultra-Tech weapons do not.
-- A row beginning `or` is an alternate attack mode for the row above it
-  (Broadsword `sw+1 cut` / or `thr+1 cr`), and is returned attached to it.
-- On a miss, `get_weapon()` returns near-matches by substring. Try that list
-  before concluding the weapon is absent.
+- **177 of them appear in more than one book.** Supplements legitimately reprint core tables — Broadsword returns identically from Basic Set: Characters p.271 and Low-Tech p.65, plus a DR/HP row from Low-Tech Companion 2 p.23. Multiple printings are *not* a contradiction; report the one from the book the campaign uses.
+- Rows per book: Low-Tech 343 · Basic Set: Characters 129 · Martial Arts 102 · Low-Tech Companion 2 93 · Fairbairn 3.
+- Coverage runs **TL0 through modern firearms** — `auto pistol, .45`, `assault rifle, 5.56mm`, `bazooka, 60mm` all resolve, from the Basic Set equipment chapter. Ultra-Tech weapons do not.
+- A row beginning `or` is an alternate attack mode for the row above it (Broadsword `sw+1 cut` / or `thr+1 cr`), and is returned attached to it.
+- On a miss, `get_weapon()` returns near-matches by substring. Try that list before concluding the weapon is absent.
 
 Standard table shapes you will see:
 
@@ -246,43 +194,21 @@ Spell | College | Prerequisite | Count                                     (spel
 
 ## 6. Failure modes — read this before trusting an answer
 
-**1. Off-topic results look identical to on-topic ones.** A live example:
-`search_rules("what happens when I am stunned", rephrasings=["Knockdown and
-Stunning mental stun recover Do Nothing"])` returns the correct rule from
-Campaigns p.420 and p.393 — and then, in third place, a page of *fiction* from
-Social Engineering p.12 about an ambassador meeting a god. Nothing in the
-output marks it as irrelevant. **Read the `book` field, every time.**
+**1. Off-topic results look identical to on-topic ones.** A live example: `search_rules("what happens when I am stunned", rephrasings=["Knockdown and Stunning mental stun recover Do Nothing"])` returns the correct rule from Campaigns p.420 and p.393 — and then, in third place, a page of *fiction* from Social Engineering p.12 about an ambassador meeting a god. Nothing in the output marks it as irrelevant. **Read the `book` field, every time.**
 
-**2. Retrieval measures hit@5 = 0.83.** Roughly one question in six misses on
-content that *is* present. Before saying "not in the corpus": retry with
-different rephrasings, then `get_weapon()` or `get_page()`, then `coverage()`.
+**2. Retrieval measures hit@5 = 0.83.** Roughly one question in six misses on content that *is* present. Before saying "not in the corpus": retry with different rephrasings, then `get_weapon()` or `get_page()`, then `coverage()`.
 
-**3. About a third of tables lost their header.** 137 of 429 table records
-(32%) begin with a line that is data, not a header — the printed table had its
-header on a previous page, or the header was never a text run. Consequences:
-- Column alignment in those tables can be off; sanity-check a stat line that
-  looks wrong against `get_page()` for the same page.
-- `get_weapon()` only sees tables whose header contains a literal `Weapon`
-  cell. Weapons living in a headerless table are reachable **only** via
-  `search_rules(..., kind="table")`.
+**3. About a third of tables lost their header.** 137 of 429 table records (32%) begin with a line that is data, not a header — the printed table had its header on a previous page, or the header was never a text run. Consequences:
+- Column alignment in those tables can be off; sanity-check a stat line that looks wrong against `get_page()` for the same page.
+- `get_weapon()` only sees tables whose header contains a literal `Weapon` cell. Weapons living in a headerless table are reachable **only** via `search_rules(..., kind="table")`.
 
-**4. Extraction artifacts in names.** A few weapon keys carry trailing commas
-or line-wrap damage (`assault carbine,`, `auto rifle, 7.62mm`, `50-man`).
-Substring matching usually recovers them.
+**4. Extraction artifacts in names.** A few weapon keys carry trailing commas or line-wrap damage (`assault carbine,`, `auto rifle, 7.62mm`, `50-man`). Substring matching usually recovers them.
 
-**5. Multi-column prose is interleaved.** Introduction and contents pages come
-out of the PDF with columns shuffled mid-sentence (see Campaigns p.342). Body
-text is fine; front matter is not worth quoting.
+**5. Multi-column prose is interleaved.** Introduction and contents pages come out of the PDF with columns shuffled mid-sentence (see Campaigns p.342). Body text is fine; front matter is not worth quoting.
 
-**6. Typographic punctuation.** The text is clean UTF-8 with zero replacement
-characters, but it uses `’ – “ ” †` rather than ASCII. The BM25 tokenizer keeps
-straight `'` and `-` only, so `don’t` tokenizes as `don` + `t`. In stat tables
-`–` (en dash) means "no value" — it is data, not corruption. If you see `�` in
-a terminal, that is the console, not the corpus.
+**6. Typographic punctuation.** The text is clean UTF-8 with zero replacement characters, but it uses `’ – “ ” †` rather than ASCII. The BM25 tokenizer keeps straight `'` and `-` only, so `don’t` tokenizes as `don` + `t`. In stat tables `–` (en dash) means "no value" — it is data, not corruption. If you see `�` in a terminal, that is the console, not the corpus.
 
-**7. Front matter is skipped**, so page ranges start at the first content page
-and printed folios do not equal PDF indices. `_stats.json` records the
-`page_offset` per book if you need the mapping.
+**7. Front matter is skipped**, so page ranges start at the first content page and printed folios do not equal PDF indices. `_stats.json` records the `page_offset` per book if you need the mapping.
 
 ---
 
@@ -292,9 +218,7 @@ Every chunk carries `book` + `printed_page`. Cite exactly what the result says:
 
 > GURPS 4e - Basic Set - Campaigns p.420
 
-Do not translate to the `B273` shorthand unless quoting text that uses it —
-and note that shorthand spans both Basic Set volumes, which is why
-`get_page(page, book="B")` splits at 336.
+Do not translate to the `B273` shorthand unless quoting text that uses it — and note that shorthand spans both Basic Set volumes, which is why `get_page(page, book="B")` splits at 336.
 
 ---
 

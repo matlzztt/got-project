@@ -1,10 +1,6 @@
 > # SUPERSEDED — do not build from this page
 >
-> This is the **first draft**, written before the spec PDF was available. The current,
-> fully-cited build is [`canon/Alys_Dustin_GURPS_Character.md`](canon/Alys_Dustin_GURPS_Character.md),
-> which says so itself: *"This supersedes the earlier draft built without the spec PDF."*
-> Kept because the concept and inspiration notes below are not recorded anywhere else —
-> **the mechanics here are stale.**
+> This is the **first draft**, written before the spec PDF was available. The current, fully-cited build is [`canon/Alys_Dustin_GURPS_Character.md`](canon/Alys_Dustin_GURPS_Character.md), which says so itself: *"This supersedes the earlier draft built without the spec PDF."* Kept because the concept and inspiration notes below are not recorded anywhere else — **the mechanics here are stale.**
 
 Pulled up the project conventions from [STATUS.md](../sturm/STATUS.md) and an existing NPC sheet ([Suruchin.gcs](../../gcs/Suruchin.gcs)) to match how builds are documented here — but there's no existing Vale/Dustin/Mormont material in this repo, so this is a fresh build from your brief plus GURPS 4e core rules.
 

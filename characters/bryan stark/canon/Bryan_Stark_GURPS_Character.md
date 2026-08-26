@@ -1,19 +1,10 @@
 # Bryan Stark — GURPS 4e character sheet
 
-**Player:** Lucca. **Source:** `mechanics/Bryan_Stark.pdf`, exported from GCS 19 Aug 2026,
-11:56 PM — a two-page PDF, no `.gcs` source file exists yet. This document is a faithful
-transcription of that PDF, English glosses added after each Portuguese trait/skill name
-(the sheet itself is written in Portuguese). **If a `.gcs` is ever built for him, that file
-becomes authoritative and this page should be reconciled against it**, the same rule
-`STATUS.md` applies to Stürm's sheet.
+**Player:** Lucca. **Source:** `mechanics/Bryan_Stark.pdf`, exported from GCS 19 Aug 2026, 11:56 PM — a two-page PDF, no `.gcs` source file exists yet. This document is a faithful transcription of that PDF, English glosses added after each Portuguese trait/skill name (the sheet itself is written in Portuguese). **If a `.gcs` is ever built for him, that file becomes authoritative and this page should be reconciled against it**, the same rule `STATUS.md` applies to Stürm's sheet.
 
-**Title:** *Lobo Selvagem* — "Wild Wolf." **Organization:** Casa Stark — House Stark.
-**Note on the sheet:** "Feições nortenhas, olhar amigável e às vezes ameaçador com um rosto
-sincero" — northern features, a friendly look, occasionally threatening despite an honest
-face.
+**Title:** *Lobo Selvagem* — "Wild Wolf." **Organization:** Casa Stark — House Stark. **Note on the sheet:** "Feições nortenhas, olhar amigável e às vezes ameaçador com um rosto sincero" — northern features, a friendly look, occasionally threatening despite an honest face.
 
-Backstory not yet written — Lucca is providing it separately. This page is mechanics only
-until then.
+Backstory not yet written — Lucca is providing it separately. This page is mechanics only until then.
 
 ---
 
@@ -30,8 +21,7 @@ until then.
 | Skin | White |
 | Handedness | Right |
 
-**200 points, 15 unspent.** Attributes 145 · Advantages 66 · Disadvantages −65 · Quirks −1 ·
-Skills 40 · Spells 0. (145 + 66 − 65 − 1 + 40 = 185 spent + 15 unspent = 200 — checks out.)
+**200 points, 15 unspent.** Attributes 145 · Advantages 66 · Disadvantages −65 · Quirks −1 · Skills 40 · Spells 0. (145 + 66 − 65 − 1 + 40 = 185 spent + 15 unspent = 200 — checks out.)
 
 ---
 
@@ -52,11 +42,9 @@ Skills 40 · Spells 0. (145 + 66 − 65 − 1 + 40 = 185 spent + 15 unspent = 20
 
 **HP (PV):** 19/19 — ST 14 + Extra Hit Points 5. **FP (PF):** 14/14.
 
-**Encumbrance/Move/Dodge:** None 6/12 · Light (≤39 kg) 4/11 · Medium (≤58.5 kg) 3/10 ·
-Heavy (≤117 kg) 2/9 · X-Heavy (≤195 kg) 1/8. Basic Lift 19.5 kg.
+**Encumbrance/Move/Dodge:** None 6/12 · Light (≤39 kg) 4/11 · Medium (≤58.5 kg) 3/10 · Heavy (≤117 kg) 2/9 · X-Heavy (≤195 kg) 1/8. Basic Lift 19.5 kg.
 
-**Reactions:** +1 from generous people (Compulsive Generosity showing through) · −1 when
-given orders, insulted, or shown contempt (Pride).
+**Reactions:** +1 from generous people (Compulsive Generosity showing through) · −1 when given orders, insulted, or shown contempt (Pride).
 
 ---
 
@@ -70,8 +58,7 @@ given orders, insulted, or shown contempt (Pride).
 | **Extra Hit Points 5** (Pontos de Vida Extras 5) | [10] | B16 |
 | **No Hangover** (Sem Ressaca) | [1] | B101 |
 
-No languages or cultural familiarities purchased (both read [0] on the sheet — worth
-confirming with Lucca whether that's deliberate or a placeholder).
+No languages or cultural familiarities purchased (both read [0] on the sheet — worth confirming with Lucca whether that's deliberate or a placeholder).
 
 ---
 
@@ -89,8 +76,7 @@ confirming with Lucca whether that's deliberate or a placeholder).
 
 ## Combat
 
-**Defenses:** listed per weapon below (no separate Dodge/Parry/Block summary was on the
-export beyond the weapon table).
+**Defenses:** listed per weapon below (no separate Dodge/Parry/Block summary was on the export beyond the weapon table).
 
 ### Melee
 
@@ -163,9 +149,7 @@ Sum check: 12+2+2+2+1×17+4 = 40. Matches the summary block.
 | 1 | Reinforced Boots (Botas Reforçadas) | 7 | | $75 | 1.5 kg | B284 |
 | 1 | Whetstone (Pedra de Amolar) — "for sharpening tools and weapons" | 1 | | $5 | 0.5 kg | B289 |
 
-**TL note:** Reinforced Boots are listed at TL7, the rest of the kit at TL0–2. Worth
-confirming with Lucca whether that's intentional (salvaged/traded modern-ish boots) or a
-GCS default that slipped through — it's the one item that doesn't fit a Low-Tech loadout.
+**TL note:** Reinforced Boots are listed at TL7, the rest of the kit at TL0–2. Worth confirming with Lucca whether that's intentional (salvaged/traded modern-ish boots) or a GCS default that slipped through — it's the one item that doesn't fit a Low-Tech loadout.
 
 ---
 
@@ -173,9 +157,5 @@ GCS default that slipped through — it's the one item that doesn't fit a Low-Te
 
 - Backstory (promised, not yet written).
 - Caio's character — name and house, still unrecorded ([`canon/PLAY_LOG.md`](../../sturm/canon/PLAY_LOG.md) Session 1).
-- **Enemy (the Andals) [−40]** — the export doesn't show a frequency/appearance roll, only
-  "formidable group." Worth getting the number off Lucca or the actual `.gcs` once one
-  exists, since −40 is a large disadvantage and it overlaps directly with the seven Andal
-  warlords named in Stürm's material (`characters/sturm/BACKLOG.md` — GM territory, not
-  ours to develop, but worth knowing it touches Bryan mechanically).
+- **Enemy (the Andals) [−40]** — the export doesn't show a frequency/appearance roll, only "formidable group." Worth getting the number off Lucca or the actual `.gcs` once one exists, since −40 is a large disadvantage and it overlaps directly with the seven Andal warlords named in Stürm's material (`characters/sturm/BACKLOG.md` — GM territory, not ours to develop, but worth knowing it touches Bryan mechanically).
 - No languages or cultural familiarities are purchased at all — confirm that's deliberate.

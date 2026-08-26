@@ -54,11 +54,8 @@
 
 ---
 
-*Also six lay Turchin* (herb-pickers, hands) *and two of Hollan's men. Hewett Reed is
-outside the twenty-six — he is with the Locke party.*
+*Also six lay Turchin* (herb-pickers, hands) *and two of Hollan's men. Hewett Reed is outside the twenty-six — he is with the Locke party.*
 
-**How they got here:** nobody sent for them. Seven ordained men were already out of the Neck
-with no stated errand, were seen on the causeway at **Moat Cailin**, and were hired there by
-a Locke party going home. **Stürm was not sent and not assigned. He went along.**
+**How they got here:** nobody sent for them. Seven ordained men were already out of the Neck with no stated errand, were seen on the causeway at **Moat Cailin**, and were hired there by a Locke party going home. **Stürm was not sent and not assigned. He went along.**
 
 **The rule that puts him in any scene:** anyone at all — lord, servant, enemy — says ***Yar*** *("open")* out loud and he may not refuse to open a living body. It is a hunt. Somebody gets opened.

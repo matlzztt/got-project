@@ -1,28 +1,14 @@
 # How Stürm got onto this road, and Hewett Reed — the GM's note
 
-> **This is the GM's document, reproduced verbatim. It is not ours and is not to be
-> developed.** Same standing as [`Oldcastle_GM_Roster.md`](Oldcastle_GM_Roster.md): it fixes
-> things our canon had guessed at, and it introduces one person we did not invent and may
-> not invent for.
+> **This is the GM's document, reproduced verbatim. It is not ours and is not to be developed.** Same standing as [`Oldcastle_GM_Roster.md`](Oldcastle_GM_Roster.md): it fixes things our canon had guessed at, and it introduces one person we did not invent and may not invent for.
 >
-> **Scope rule still applies** (`BACKLOG.md`): Stürm's *relationship* to Hewett Reed is ours
-> to write. Who Hewett is, what he wants, what he has been doing for decades, and what he
-> is to the Yarga (the-splitting; the priesthood entire) are not.
-> Supplied by the player from the GM, 2026-08-19.
+> **Scope rule still applies** (`BACKLOG.md`): Stürm's *relationship* to Hewett Reed is ours to write. Who Hewett is, what he wants, what he has been doing for decades, and what he is to the Yarga (the-splitting; the priesthood entire) are not. Supplied by the player from the GM, 2026-08-19.
 
 ---
 
 ## The note as given
 
-> Strum chegou ao Norte vindo dos pântanos em uma jornada espiritual ligada aos antigos
-> caminhos dos Deuses Antigos. Sua presença entre os homens de Fosso Cailin não passou
-> despercebida, principalmente por estar acompanhado de outros sacerdotes. Quando a Casa
-> Locke reuniu sua comitiva para a caçada de Servan, Strum acabou seguindo junto. Entre os
-> homens que viajariam para Oldcastle estava Hewett Reed, um velho sacerdote que havia
-> passado muitos anos longe dos pântanos, servindo entre comunidades do Norte. Os dois não
-> tinham uma relação próxima, mas compartilhavam o mesmo conhecimento das antigas
-> tradições, e Hewett reconheceu em Strum alguém que estava seguindo um caminho semelhante
-> ao que ele próprio havia percorrido décadas antes.
+> Strum chegou ao Norte vindo dos pântanos em uma jornada espiritual ligada aos antigos caminhos dos Deuses Antigos. Sua presença entre os homens de Fosso Cailin não passou despercebida, principalmente por estar acompanhado de outros sacerdotes. Quando a Casa Locke reuniu sua comitiva para a caçada de Servan, Strum acabou seguindo junto. Entre os homens que viajariam para Oldcastle estava Hewett Reed, um velho sacerdote que havia passado muitos anos longe dos pântanos, servindo entre comunidades do Norte. Os dois não tinham uma relação próxima, mas compartilhavam o mesmo conhecimento das antigas tradições, e Hewett reconheceu em Strum alguém que estava seguindo um caminho semelhante ao que ele próprio havia percorrido décadas antes.
 
 ---
 
@@ -53,16 +39,8 @@
 
 ## What it does **not** say, and what we therefore did not write
 
-1. **Whether Hewett is of the Yarga at all** — ordained Yargachin, an old Menkhu
-   (line-knower) who never came back, or a marsh holy man outside the order entirely. Three
-   readings are recorded in `The_Yol.md` and none is taken. **Ask the GM before choosing;
-   the third one is expensive.**
+1. **Whether Hewett is of the Yarga at all** — ordained Yargachin, an old Menkhu (line-knower) who never came back, or a marsh holy man outside the order entirely. Three readings are recorded in `The_Yol.md` and none is taken. **Ask the GM before choosing; the third one is expensive.**
 2. **Whether he is cut.** Follows from 1.
-3. **Whether the Reed name connects to Hollan's house.** Our documents deliberately leave
-   *"the name and eventual origin of the house the Grey Water becomes"* blank
-   (`The_Grey_Water.md` §7), and the GM has now written a **Reed** onto a man of the bog
-   country. Flagged there, not resolved. **Do not join them up.**
-4. **What the journey was for.** The note gives how it reads from outside. Nobody has told
-   Stürm what *not yet — when you come back* meant, and this does not tell him either.
-5. **Anything about the Locke party at the Moat** — who, how many, why they were that far
-   west. GM's.
+3. **Whether the Reed name connects to Hollan's house.** Our documents deliberately leave *"the name and eventual origin of the house the Grey Water becomes"* blank (`The_Grey_Water.md` §7), and the GM has now written a **Reed** onto a man of the bog country. Flagged there, not resolved. **Do not join them up.**
+4. **What the journey was for.** The note gives how it reads from outside. Nobody has told Stürm what *not yet — when you come back* meant, and this does not tell him either.
+5. **Anything about the Locke party at the Moat** — who, how many, why they were that far west. GM's.

@@ -2,49 +2,28 @@
 
 **GM sheet — one page. Assumes you know Westeros. Assumes you know nothing about this character.**
 
-> *A knife is anything in a character's past you can use to make a conflict personal. The
-> player forged these and handed them over. They are people, mostly. There were ten.*
-> *On 2026-08-19 the GM handed one back, and there are eleven.*
+> *A knife is anything in a character's past you can use to make a conflict personal. The player forged these and handed them over. They are people, mostly. There were ten.* *On 2026-08-19 the GM handed one back, and there are eleven.*
 
 ---
 
 ## WHO HE IS, IN THIRTY SECONDS
 
-**Stürm, nineteen, a crannogman of the Neck.** Age of Heroes. The Andals are coming and
-Theon Stark will call the banners, but not yet — this is what happens first.
+**Stürm, nineteen, a crannogman of the Neck.** Age of Heroes. The Andals are coming and Theon Stark will call the banners, but not yet — this is what happens first.
 
-He belongs to a small marsh order that keeps its own weirwood and its own gods. Its members
-are surgeons, butchers and diviners; they read and write, which almost nobody in the North
-does. **Its full priests are castrated** — by their own hand, alone, no one assisting, and
-only ever voluntarily. The order has no way to make you and is proud of it.
+He belongs to a small marsh order that keeps its own weirwood and its own gods. Its members are surgeons, butchers and diviners; they read and write, which almost nobody in the North does. **Its full priests are castrated** — by their own hand, alone, no one assisting, and only ever voluntarily. The order has no way to make you and is proud of it.
 
-**Stürm is not one of them yet, and that is the whole character.** He is a licensed
-body-opener, one grade below priest. Twenty days ago, at nineteen — where the usual age is
-past thirty — he stood up in front of every priest in the marshes and asked. **He was not
-refused. He was told to wait.** The head of the order, who has no procedure for waiting and
-has never told anyone this before, said: *not yet. When you come back.*
+**Stürm is not one of them yet, and that is the whole character.** He is a licensed body-opener, one grade below priest. Twenty days ago, at nineteen — where the usual age is past thirty — he stood up in front of every priest in the marshes and asked. **He was not refused. He was told to wait.** The head of the order, who has no procedure for waiting and has never told anyone this before, said: *not yet. When you come back.*
 
-Nobody explained. So he is walking to a lord's hunt with a pit waiting at the end of the
-road, being graded on terms nobody has stated, by a man who is not here.
+Nobody explained. So he is walking to a lord's hunt with a pit waiting at the end of the road, being graded on terms nobody has stated, by a man who is not here.
 
 He fights with a bow, from cover, on ground he knows better than you do.
 
-**Right now:** Lord Jory Locke of Oldcastle has called a ten-day hunt for his heir Servan's
-twentieth. Seven of the order will officiate the name-day rite at a heart tree. Stürm's own
-job is to **attend the heir personally** for the whole visit.
+**Right now:** Lord Jory Locke of Oldcastle has called a ten-day hunt for his heir Servan's twentieth. Seven of the order will officiate the name-day rite at a heart tree. Stürm's own job is to **attend the heir personally** for the whole visit.
 
-**Nobody sent for any of them.** The seven were already out of the Neck, walking north with
-no stated errand, and were seen on the causeway at **Moat Cailin** by a House Locke party
-gathering its retinue to go home. The hire was struck there. **Stürm was not sent and was
-not assigned** — he walked out of the bog on his own road after being told to wait, went
-along when the column turned east, and has since decided privately that this is his
-examination. *He attached himself to it. Nobody put him here.*
+**Nobody sent for any of them.** The seven were already out of the Neck, walking north with no stated errand, and were seen on the causeway at **Moat Cailin** by a House Locke party gathering its retinue to go home. The hire was struck there. **Stürm was not sent and was not assigned** — he walked out of the bog on his own road after being told to wait, went along when the column turned east, and has since decided privately that this is his examination. *He attached himself to it. Nobody put him here.*
 
 > ### THE CLOCK
-> Camp breaks on day 32; the grove is ten days beyond that. Until he arrives he may still
-> marry, father children, inherit, and walk away — and everyone treats him as a man who
-> already gave that up. **Every morning he chooses it again, with nothing forcing him.**
-> Say the day-count out loud at the top of each session.
+> Camp breaks on day 32; the grove is ten days beyond that. Until he arrives he may still marry, father children, inherit, and walk away — and everyone treats him as a man who already gave that up. **Every morning he chooses it again, with nothing forcing him.** Say the day-count out loud at the top of each session.
 
 ---
 
@@ -68,22 +47,14 @@ examination. *He attached himself to it. Nobody put him here.*
 
 ## ONE RULE THAT PUTS HIM IN ANY SCENE
 
-**He may not refuse a request to open a living body.** Sacred law, not a choice: anyone —
-lord, servant, enemy — compels him with one word said out loud. It binds him at his current
-rank; not being a full priest buys him nothing. It is a hunt: boar, spears, dogs, young men.
-*Any NPC can pull this, and it is the best hook on the page.*
+**He may not refuse a request to open a living body.** Sacred law, not a choice: anyone — lord, servant, enemy — compels him with one word said out loud. It binds him at his current rank; not being a full priest buys him nothing. It is a hunt: boar, spears, dogs, young men. *Any NPC can pull this, and it is the best hook on the page.*
 
 ## IF YOU ONLY HAVE TWO MINUTES
 
-Put him in a scene with **the compelled cut** — someone gets gored, someone says the word.
-Keep **the road home** running under it. Then make it hurt with **1, 2 or 5**: his father,
-his teacher, or the two friends who still treat him like a boy.
+Put him in a scene with **the compelled cut** — someone gets gored, someone says the word. Keep **the road home** running under it. Then make it hurt with **1, 2 or 5**: his father, his teacher, or the two friends who still treat him like a boy.
 
-**Cheapest good scene in the file:** the vigil. Two young men, one weirwood, dusk to dawn,
-no speaking. Play it in real silence at the table if the group will bear it.
+**Cheapest good scene in the file:** the vigil. Two young men, one weirwood, dusk to dawn, no speaking. Play it in real silence at the table if the group will bear it.
 
 ---
 
-*Deeper material on the people, the order and the rest of the column exists — ask the player.
-None of it is needed to use this page. Hewett Reed and the Moat Cailin arrival came from the
-GM on 2026-08-19 and are recorded verbatim in `../reference/GM_Arrival_Hewett_Reed.md`.*
+*Deeper material on the people, the order and the rest of the column exists — ask the player. None of it is needed to use this page. Hewett Reed and the Moat Cailin arrival came from the GM on 2026-08-19 and are recorded verbatim in `../reference/GM_Arrival_Hewett_Reed.md`.*

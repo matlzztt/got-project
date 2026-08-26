@@ -1,84 +1,37 @@
 # THE YOL *(the-road)*
 
-**GM sheet. Companion to `Sturm_Knives_GM.md`: that page is the character, this page is the
-twenty-six people walking beside him.**
+**GM sheet. Companion to `Sturm_Knives_GM.md`: that page is the character, this page is the twenty-six people walking beside him.**
 
 > *Twenty-six souls, four dogs, ten days in a forest camp, and a rite that is not theirs.*
 
-**Scope.** Stürm's side only — the Turchin (those-whose-work-is-the-aurochs), the Yarga
-(the-splitting; the priesthood entire), and the Reed Lord's party. House Locke is the GM's,
-and so is **Hewett Reed**, who arrived from the GM on 2026-08-19 and is recorded here, not
-developed. **Every Kesmen (cut-lines) word carries its translation, every time.**
+**Scope.** Stürm's side only — the Turchin (those-whose-work-is-the-aurochs), the Yarga (the-splitting; the priesthood entire), and the Reed Lord's party. House Locke is the GM's, and so is **Hewett Reed**, who arrived from the GM on 2026-08-19 and is recorded here, not developed. **Every Kesmen (cut-lines) word carries its translation, every time.**
 
 ---
 
 ## WHERE PLAY OPENS, IN THIRTY SECONDS
 
-**Lord Jory Locke has called a ten-day hunt in the woods east of Oldcastle for his son
-Servan's twentieth.** A birthday and a hunt. No war council, no banner-call, nobody's
-kingdom turns on it — and the Andal war is still coming, later, elsewhere.
+**Lord Jory Locke has called a ten-day hunt in the woods east of Oldcastle for his son Servan's twentieth.** A birthday and a hunt. No war council, no banner-call, nobody's kingdom turns on it — and the Andal war is still coming, later, elsewhere.
 
-**Nobody sent for priests.** *(Corrected 2026-08-19 from the GM —
-`../reference/GM_Arrival_Hewett_Reed.md`. This page used to say the hunt was serious enough
-to send for them. It was not, and nothing was.)* **Seven ordained men were already out of
-the Neck**, up the causeway, walking north with other priests around them and no errand
-anyone has stated — and at **Moat Cailin** they were seen. Seven ordained men on the
-causeway is not a thing the North sees. A House Locke party was at the Moat gathering its
-retinue to go home for Servan's twentieth, and the hire was struck there, on the road, in
-whatever time it takes to agree a price.
+**Nobody sent for priests.** *(Corrected 2026-08-19 from the GM — `../reference/GM_Arrival_Hewett_Reed.md`. This page used to say the hunt was serious enough to send for them. It was not, and nothing was.)* **Seven ordained men were already out of the Neck**, up the causeway, walking north with other priests around them and no errand anyone has stated — and at **Moat Cailin** they were seen. Seven ordained men on the causeway is not a thing the North sees. A House Locke party was at the Moat gathering its retinue to go home for Servan's twentieth, and the hire was struck there, on the road, in whatever time it takes to agree a price.
 
-**This makes the old question sharper, not softer.** *Why seven?* has not been answered; it
-has moved. They did not come out for this — **they were already out**. Read it as the Yarga
-(the-splitting; the priesthood) taking small work seriously because small work is what pays,
-or as somebody at the grove wanting seven men out of the Neck this month and a reason
-arriving afterwards. Both stay live, and the second one got better.
+**This makes the old question sharper, not softer.** *Why seven?* has not been answered; it has moved. They did not come out for this — **they were already out**. Read it as the Yarga (the-splitting; the priesthood) taking small work seriously because small work is what pays, or as somebody at the grove wanting seven men out of the Neck this month and a reason arriving afterwards. Both stay live, and the second one got better.
 
-**Play opens on the forest track, still moving, camp not yet made.** Twenty days out from
-the grove.
+**Play opens on the forest track, still moving, camp not yet made.** Twenty days out from the grove.
 
-**Stürm's duty:** assistant to Qanbash (blood-head), the senior priest — and **attendant to
-the Locke heir for the whole visit**. A nineteen-year-old put at a twenty-year-old's elbow
-for ten days.
+**Stürm's duty:** assistant to Qanbash (blood-head), the senior priest — and **attendant to the Locke heir for the whole visit**. A nineteen-year-old put at a twenty-year-old's elbow for ten days.
 
-**And he was not sent to any of it.** He walked out of the Neck on his own road after the
-deferral; he went along with the column when it turned east; the duty was handed to him once
-there was a duty to hand. From outside it looks like what the North calls a priest's journey
-— an old-gods pilgrimage along old paths — and from inside nobody has told him what it is
-for. **He attached himself to what he has since decided is his own examination.** Keep that
-version; it is worse than being posted to it.
+**And he was not sent to any of it.** He walked out of the Neck on his own road after the deferral; he went along with the column when it turned east; the duty was handed to him once there was a duty to hand. From outside it looks like what the North calls a priest's journey — an old-gods pilgrimage along old paths — and from inside nobody has told him what it is for. **He attached himself to what he has since decided is his own examination.** Keep that version; it is worse than being posted to it.
 
-**He has not been cut.** He asked at the Bosgel (the-Coming) twenty days ago and Baghirtash
-(liver-stone), the Bashyargachin (head-of-the-splitters; chief priest), told him *not yet —
-when you come back.* Nobody said what coming back well looks like, so Stürm has decided,
-privately and without authority, that **this hunt is the test**. Whether it is one at all
-should stay open all campaign.
+**He has not been cut.** He asked at the Bosgel (the-Coming) twenty days ago and Baghirtash (liver-stone), the Bashyargachin (head-of-the-splitters; chief priest), told him *not yet — when you come back.* Nobody said what coming back well looks like, so Stürm has decided, privately and without authority, that **this hunt is the test**. Whether it is one at all should stay open all campaign.
 
 ---
 
 > ### THE SPINE: A RITE THAT IS NOT THEIRS
-> They have not been hired to do what they do. **Nothing will be opened** — no beast, no
-> blood, and the Bosbash (bull-head; the aurochs-skull mask) stays in its case for ten days.
-> They were hired for **ordinary northern rite**: the old gods have no clergy and no
-> liturgy, a northman kneels at a heart tree and is silent, and when a lord wants that done
-> *properly* there is no institution in the North to send for. There is one in the Neck. It
-> keeps a weirwood. From outside it looks close enough, and **the Yarga (the-splitting) has
-> sold officiation for generations** because it is income and nobody has ever examined it.
-> *This time nobody even had to send. They walked past his men at the Moat.*
+> They have not been hired to do what they do. **Nothing will be opened** — no beast, no blood, and the Bosbash (bull-head; the aurochs-skull mask) stays in its case for ten days. They were hired for **ordinary northern rite**: the old gods have no clergy and no liturgy, a northman kneels at a heart tree and is silent, and when a lord wants that done *properly* there is no institution in the North to send for. There is one in the Neck. It keeps a weirwood. From outside it looks close enough, and **the Yarga (the-splitting) has sold officiation for generations** because it is income and nobody has ever examined it. *This time nobody even had to send. They walked past his men at the Moat.*
 >
-> **Here is the problem.** In Kesmen (cut-lines), to speak is to cut the world into named
-> parts. So silence is the refusal to cut — leaving things joined, leaving them **whole**.
-> The Yarga (the-splitting) has been taking payment, for generations, **to perform
-> wholeness**. Qanbash (blood-head) has officiated at sixty of these and never once had the
-> thought. Stürm has the whole doctrine still burning in him, twenty days after asking for
-> the knife, and **he is the one who is going to notice** — and then decide whether noticing
-> is worth saying.
+> **Here is the problem.** In Kesmen (cut-lines), to speak is to cut the world into named parts. So silence is the refusal to cut — leaving things joined, leaving them **whole**. The Yarga (the-splitting) has been taking payment, for generations, **to perform wholeness**. Qanbash (blood-head) has officiated at sixty of these and never once had the thought. Stürm has the whole doctrine still burning in him, twenty days after asking for the knife, and **he is the one who is going to notice** — and then decide whether noticing is worth saying.
 
-**The rite itself — the Naming at Twenty.** The boy kneels at a heart tree and keeps silence
-from dusk to dawn. Someone must sit with him and also not speak; traditionally a kinsman.
-**Lord Jory has hired priests instead, and Stürm is the one who sits with him.** All night.
-Neither may speak. *What that says about the family is the GM's business* — and note that he
-did not send for priests at all: seven walked past his men at the Moat and he used them.
-Whether that makes the choice colder or merely convenient is his to decide, not ours.
+**The rite itself — the Naming at Twenty.** The boy kneels at a heart tree and keeps silence from dusk to dawn. Someone must sit with him and also not speak; traditionally a kinsman. **Lord Jory has hired priests instead, and Stürm is the one who sits with him.** All night. Neither may speak. *What that says about the family is the GM's business* — and note that he did not send for priests at all: seven walked past his men at the Moat and he used them. Whether that makes the choice colder or merely convenient is his to decide, not ours.
 
 ---
 
@@ -93,11 +46,7 @@ Whether that makes the choice colder or merely convenient is his to decide, not 
 | **The Reed Lord's party** | 5 | allies, not of the order |
 | **All told** | **26** | plus 4 dogs, 4 pack ponies, 2 carts to the forest edge |
 
-**Tutchin (those-whose-work-is-holding) is a grade, not a job.** The same word and the same
-man holds a leg down on the board, a pony's head on a bad track, and a tent line in wind —
-there is no word for *porter* or *servant*, because holding is already consecrated. At eight
-men instead of thirty-one, **every one of them is doing three jobs**, and the priests, who
-carry nothing, will be conspicuous within two days of a Locke huntsman watching.
+**Tutchin (those-whose-work-is-holding) is a grade, not a job.** The same word and the same man holds a leg down on the board, a pony's head on a bad track, and a tent line in wind — there is no word for *porter* or *servant*, because holding is already consecrated. At eight men instead of thirty-one, **every one of them is doing three jobs**, and the priests, who carry nothing, will be conspicuous within two days of a Locke huntsman watching.
 
 ---
 
@@ -123,38 +72,19 @@ carry nothing, will be conspicuous within two days of a Locke huntsman watching.
 | **JYANA** — his daughter, 21 | Fifty-odd words of Kesmen (cut-lines) picked up from lake traders, used badly and constantly, and she is one of very few outsiders who has ever bothered to try. The only person on this road near Stürm's age who is not a rival or a subordinate — **and he is not cut, and a man of his grade may still marry.** She does not know there is a decision, or that she is standing next to it. |
 | **ERREN** — Hollan's steward, **and Stürm's father** | Twenty years running the Reed Lord's accounts and letters. He taught the boy his letters; then the boy walked to the grove alone and started another life. **Erren has never asked why** — not once in the years since — and now that the order has all but promised his son the knife, he never will. Ten days at the same fire, both of them knowing. **The sharpest thing in the column.** |
 
-*Also two of Hollan's men, not priests, not Turchin, who find the whole party unnerving.
-Fuller treatment of the people: `Sturm_Knives_GM.md`, `The_Grey_Water.md`, `Yak.md`.*
+*Also two of Hollan's men, not priests, not Turchin, who find the whole party unnerving. Fuller treatment of the people: `Sturm_Knives_GM.md`, `The_Grey_Water.md`, `Yak.md`.*
 
 ---
 
 ## NOT OF THE COLUMN — HEWETT REED
 
-*(GM's NPC, 2026-08-19. Recorded, placed, and deliberately not developed:
-`../reference/GM_Arrival_Hewett_Reed.md`. **He is not one of the twenty-six** — he travels
-with the Locke men. No count on this page changes.)*
+*(GM's NPC, 2026-08-19. Recorded, placed, and deliberately not developed: `../reference/GM_Arrival_Hewett_Reed.md`. **He is not one of the twenty-six** — he travels with the Locke men. No count on this page changes.)*
 
-**Old. A priest. Out of the same marshes, and many years away from them**, serving among
-communities of the North. That last clause is the one to hold on to, because **nothing else
-in this folder accounts for it**: everything written here assumes the Yarga (the-splitting;
-the priesthood) is a thing that happens in one bog, around one tree — and here is a man who
-took the knowledge out and has been spending it somewhere else since before Stürm was born.
+**Old. A priest. Out of the same marshes, and many years away from them**, serving among communities of the North. That last clause is the one to hold on to, because **nothing else in this folder accounts for it**: everything written here assumes the Yarga (the-splitting; the priesthood) is a thing that happens in one bog, around one tree — and here is a man who took the knowledge out and has been spending it somewhere else since before Stürm was born.
 
-**What he is to Stürm.** Not a friend, not a teacher, not a tamar (root; teaching-line).
-They met at Moat Cailin and were not close, and what they have is narrower and heavier than
-acquaintance: **the same knowledge**, and Hewett's private recognition that the boy is on
-the road he walked himself decades ago. **He has not said so.** Not to Stürm, not to anyone
-— which puts him in exactly the posture of Mentash (line-stone), of Almash
-(she-who-receives), of Erren: one more old man on this road holding something about Stürm
-and declining to hand it over.
+**What he is to Stürm.** Not a friend, not a teacher, not a tamar (root; teaching-line). They met at Moat Cailin and were not close, and what they have is narrower and heavier than acquaintance: **the same knowledge**, and Hewett's private recognition that the boy is on the road he walked himself decades ago. **He has not said so.** Not to Stürm, not to anyone — which puts him in exactly the posture of Mentash (line-stone), of Almash (she-who-receives), of Erren: one more old man on this road holding something about Stürm and declining to hand it over.
 
-**Why he is worth a scene.** Every other man in the column is an answer to *what happens if
-you go into the pit* — Qanbash (blood-head), Özmen (self-lines) — or *what happens if you
-quit* — Bolush (enough-share). Hewett is the third answer, the one the Neck has no word for:
-**a man who kept the knowledge, kept the road, and went.** Stürm was told *not yet — when
-you come back*, and has spent twenty days unable to get anyone to say what coming back
-means. There is a man a hundred paces off, all the way to Oldcastle, who went and did not
-come back, and is old, and is still a priest. **Nobody has asked him anything.**
+**Why he is worth a scene.** Every other man in the column is an answer to *what happens if you go into the pit* — Qanbash (blood-head), Özmen (self-lines) — or *what happens if you quit* — Bolush (enough-share). Hewett is the third answer, the one the Neck has no word for: **a man who kept the knowledge, kept the road, and went.** Stürm was told *not yet — when you come back*, and has spent twenty days unable to get anyone to say what coming back means. There is a man a hundred paces off, all the way to Oldcastle, who went and did not come back, and is old, and is still a priest. **Nobody has asked him anything.**
 
 **Do not resolve what he is.** Three readings, all live, all the GM's:
 
@@ -164,79 +94,42 @@ come back, and is old, and is still a priest. **Nobody has asked him anything.**
 | **A Menkhu (line-knower) who never came back** | Licensed to open, never cut, gone north, grown old that way. **That is precisely the life Stürm can still have for twenty more days** — walking about at the edge of his vision, with grey in it. |
 | **Not Yarga at all** | A marsh holy man of the old gods outside the order — same tree, same silence, none of the grades — and *the same knowledge* is something older than the Yarga that both men happen to hold. |
 
-**The third is the most dangerous to the order and the least comfortable to write. Ask the
-GM before anyone at the table forces a choice.**
+**The third is the most dangerous to the order and the least comfortable to write. Ask the GM before anyone at the table forces a choice.**
 
 ---
 
 ## THE ONE RULE THAT PUTS HIM IN ANY SCENE
 
-**He may not refuse a request to open a living body.** Anyone at all — lord, servant, enemy —
-compels him with one word said out loud: *Yar* ("open"). It binds him at his current grade;
-not being a priest buys him nothing.
+**He may not refuse a request to open a living body.** Anyone at all — lord, servant, enemy — compels him with one word said out loud: *Yar* ("open"). It binds him at his current grade; not being a priest buys him nothing.
 
-It is a hunt. Ten days, boar and stag, dogs, spears, young men. **Somebody is going to be
-opened before this is over**, and when it happens the bog rite arrives uninvited in the
-middle of a job that was supposed to have nothing to do with blood.
+It is a hunt. Ten days, boar and stag, dogs, spears, young men. **Somebody is going to be opened before this is over**, and when it happens the bog rite arrives uninvited in the middle of a job that was supposed to have nothing to do with blood.
 
 ## THE DAY IN CAMP
 
-Qapchin (vessel-worker) works ahead on the priests' food before dawn; the otchin
-(herb-pickers) leave wide of the track. On the road, Tutchin (holders) at the ponies' heads,
-carts to the forest edge and then packs, and **nobody rides**. The Turchin pitch apart, near
-water, and are not asked to move — courtesy or quarantine, let the table decide. Priests eat
-last and slowest at a fire the Locke men can see. Stürm goes where Servan Locke goes. **Day
-26: the Naming, dusk to dawn, in silence.**
+Qapchin (vessel-worker) works ahead on the priests' food before dawn; the otchin (herb-pickers) leave wide of the track. On the road, Tutchin (holders) at the ponies' heads, carts to the forest edge and then packs, and **nobody rides**. The Turchin pitch apart, near water, and are not asked to move — courtesy or quarantine, let the table decide. Priests eat last and slowest at a fire the Locke men can see. Stürm goes where Servan Locke goes. **Day 26: the Naming, dusk to dawn, in silence.**
 
 ## FAULT LINES — PICK ONE AND PULL
 
-1. **Who speaks for the Turchin.** Every sentence that reaches Lord Jory has passed through
-   Ashköl (food-water), who has an agenda — and Bolush (enough-share) is starting to say so.
-2. **Rank against labour.** Tutqol (holding-arm) runs everything and holds the lowest grade,
-   and at eight men instead of thirty-one it is now visible to outsiders.
-3. **Licence against competence.** Özmen (self-lines) and Almash (she-who-receives) both open
-   bodies better than the men licensed to do it. Yarkün (split-day) is licensed and is not
-   good.
-4. **The king in the column.** A king is a man whose whole function is making separate things
-   into one thing. Nobody will raise it. Everyone knows it.
-5. **The word nobody has.** Kesmen (cut-lines) has *kes-* (to sever) and no verb for
-   *postpone*. Twenty-one Turchin have spent twenty days reaching for different borrowed
-   words for what happened to Stürm. Ashköl (food-water) uses the Westerosi one, which is its
-   own statement.
-6. **The man who went away.** Hewett Reed has been out of the marshes for decades and is
-   still a priest of something. Ashköl (food-water) wants the Yarga (the-splitting) to become
-   a power outside the bog, and has apparently never noticed that somebody already did it —
-   alone, without permission, and without coming home to report. Ask what the grove owes a
-   man like that, or what he owes it, and there is no answer, because there is no rule.
+1. **Who speaks for the Turchin.** Every sentence that reaches Lord Jory has passed through Ashköl (food-water), who has an agenda — and Bolush (enough-share) is starting to say so.
+2. **Rank against labour.** Tutqol (holding-arm) runs everything and holds the lowest grade, and at eight men instead of thirty-one it is now visible to outsiders.
+3. **Licence against competence.** Özmen (self-lines) and Almash (she-who-receives) both open bodies better than the men licensed to do it. Yarkün (split-day) is licensed and is not good.
+4. **The king in the column.** A king is a man whose whole function is making separate things into one thing. Nobody will raise it. Everyone knows it.
+5. **The word nobody has.** Kesmen (cut-lines) has *kes-* (to sever) and no verb for *postpone*. Twenty-one Turchin have spent twenty days reaching for different borrowed words for what happened to Stürm. Ashköl (food-water) uses the Westerosi one, which is its own statement.
+6. **The man who went away.** Hewett Reed has been out of the marshes for decades and is still a priest of something. Ashköl (food-water) wants the Yarga (the-splitting) to become a power outside the bog, and has apparently never noticed that somebody already did it — alone, without permission, and without coming home to report. Ask what the grove owes a man like that, or what he owes it, and there is no answer, because there is no rule.
 
 ---
 
 ## IF YOU ONLY HAVE TWO MINUTES
 
-**Open on the track**, still walking: twenty-six people who did not choose each other and
-were not sent — hired off the causeway at Moat Cailin by a lord's party going home — seven
-priests who think the errand is beneath them, eight holders doing the work of thirty-one, a
-king walking along for reasons he has not stated, and his daughter trying her fifty words of
-Kesmen (cut-lines) on people who find it touching and will not say so.
+**Open on the track**, still walking: twenty-six people who did not choose each other and were not sent — hired off the causeway at Moat Cailin by a lord's party going home — seven priests who think the errand is beneath them, eight holders doing the work of thirty-one, a king walking along for reasons he has not stated, and his daughter trying her fifty words of Kesmen (cut-lines) on people who find it touching and will not say so.
 
 Then run these three, in order:
 
-1. **Presented to the heir.** Stürm is handed to Servan Locke as his attendant for ten days.
-   Two young men one year apart: one is inheriting a house, the other is walking home to give
-   up ever having one. They are both bowmen, which is the one thing they could talk about.
-2. **The first meal in front of strangers.** Nothing may reach him whole; he opens every item
-   himself with a tashyar (stone-splitter; the knapped ritual blade) while armed men watch.
-   Ashköl (food-water) will explain it as a blessing on the house. It is not.
-3. **The vigil, day 26.** Dusk to dawn at the heart tree, neither man permitted to speak.
-   **Play it in real silence at the table if the group will bear it** — ten minutes of nobody
-   talking will do more than any amount of description.
+1. **Presented to the heir.** Stürm is handed to Servan Locke as his attendant for ten days. Two young men one year apart: one is inheriting a house, the other is walking home to give up ever having one. They are both bowmen, which is the one thing they could talk about.
+2. **The first meal in front of strangers.** Nothing may reach him whole; he opens every item himself with a tashyar (stone-splitter; the knapped ritual blade) while armed men watch. Ashköl (food-water) will explain it as a blessing on the house. It is not.
+3. **The vigil, day 26.** Dusk to dawn at the heart tree, neither man permitted to speak. **Play it in real silence at the table if the group will bear it** — ten minutes of nobody talking will do more than any amount of description.
 
-**Five things to hold on to:** he has not been cut, and everything he can still be — husband,
-father, heir, a man who quits — ends at the far end of this road. · Nothing gets opened here
-**until somebody says *Yar* ("open")**, and then it must be. · The rite they are selling is
-silence, and silence is wholeness, and wholeness is the end of the world — and he is the only
-one still weighing the doctrine, so he is the one who notices. · Mentash (line-stone) taught
-him and is keeping something from him. · Yarkün (split-day) means to beat him to the pit.
+**Five things to hold on to:** he has not been cut, and everything he can still be — husband, father, heir, a man who quits — ends at the far end of this road. · Nothing gets opened here **until somebody says *Yar* ("open")**, and then it must be. · The rite they are selling is silence, and silence is wholeness, and wholeness is the end of the world — and he is the only one still weighing the doctrine, so he is the one who notices. · Mentash (line-stone) taught him and is keeping something from him. · Yarkün (split-day) means to beat him to the pit.
 
 ---
 
@@ -262,11 +155,8 @@ him and is keeping something from him. · Yarkün (split-day) means to beat him 
 | künkhu | day-knowing; prophetic dreaming, and the one who has it |
 | saghlik | wholeness / healing / the end of the world |
 
-*Grade-names are collectives, like "clergy": "the Menkhu came," "four Yargachin." Full
-lexicon and language rulings: `Turchin_GM_Handout.md`.*
+*Grade-names are collectives, like "clergy": "the Menkhu came," "four Yargachin." Full lexicon and language rulings: `Turchin_GM_Handout.md`.*
 
 ---
 
-*Supersedes the Compendium's grove opening and this file's own earlier versions. Consistent
-with `Sturm_Knives_GM.md`, `The_Grey_Water.md`, `Yak.md`, `Turchin_GM_Handout.md`. The long
-version — every NPC at length, plus the defaults taken and why — exists; ask the player.*
+*Supersedes the Compendium's grove opening and this file's own earlier versions. Consistent with `Sturm_Knives_GM.md`, `The_Grey_Water.md`, `Yak.md`, `Turchin_GM_Handout.md`. The long version — every NPC at length, plus the defaults taken and why — exists; ask the player.*
