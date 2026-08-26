@@ -301,7 +301,7 @@
 					"calc": {
 						"roll_range": "3-4",
 						"dr": {
-							"all": 2
+							"all": 3
 						}
 					}
 				},
@@ -315,7 +315,7 @@
 					"calc": {
 						"roll_range": "5",
 						"dr": {
-							"all": 0
+							"all": 1
 						}
 					}
 				},
@@ -355,7 +355,7 @@
 					"calc": {
 						"roll_range": "9-10",
 						"dr": {
-							"all": 1
+							"all": 2
 						}
 					}
 				},
@@ -452,7 +452,7 @@
 					"calc": {
 						"roll_range": "-",
 						"dr": {
-							"all": 1
+							"all": 2
 						}
 					}
 				}
@@ -1358,7 +1358,7 @@
 				"points": -9
 			},
 			"calc": {
-				"level": 14,
+				"level": 13,
 				"rsl": "DX+2"
 			}
 		},
@@ -2224,7 +2224,7 @@
 			"base_weight": "1",
 			"modifiers": [
 				{
-					"id": "ftzTyysAkOaXAqi5B",
+					"id": "fmA17mGuC3SfyMYnK",
 					"name": "Head",
 					"local_notes": "Don time: 5 secs.",
 					"cost": "+15",
@@ -2244,11 +2244,10 @@
 							],
 							"amount": 1
 						}
-					],
-					"disabled": true
+					]
 				},
 				{
-					"id": "fbLu7OD_NFIhzuhLj",
+					"id": "fbrqvtQJooJb1llPj",
 					"name": "Skull",
 					"local_notes": "Don time: 3 secs.",
 					"cost": "+10",
@@ -2265,7 +2264,7 @@
 					"disabled": true
 				},
 				{
-					"id": "feKUm2ub2pgWJG4Eo",
+					"id": "fape6HDyR_yJljDN5",
 					"name": "Face",
 					"local_notes": "Don time: 2 secs.",
 					"cost": "+5",
@@ -2282,7 +2281,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fXFYTMz7-SHm7_YXc",
+					"id": "f1Frr3IfZkL1LcuBs",
 					"name": "Neck",
 					"local_notes": "Don time: 1 secs.",
 					"cost": "+2.5",
@@ -2299,7 +2298,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fyBvp-tXY73fcoRg5",
+					"id": "fiRT_QCP1ev8wLO9C",
 					"name": "Torso",
 					"local_notes": "Roll 1d; on 1, the vitals are hit.; Don time: 15 secs.",
 					"cost": "+50",
@@ -2336,7 +2335,7 @@
 					]
 				},
 				{
-					"id": "foM1jXdT62i1rJe_N",
+					"id": "fspG7wjMXHM21wM52",
 					"name": "Chest",
 					"reference": "LT102",
 					"local_notes": "Hit location 9-10. Roll 1d; on 1, the vitals are hit.; Don time: 12 secs.",
@@ -2361,7 +2360,7 @@
 					"disabled": true
 				},
 				{
-					"id": "f97lsDs342qBYhqrx",
+					"id": "fbP8KC5Yup6OvRjos",
 					"name": "Abdomen",
 					"reference": "LT102",
 					"local_notes": "Hit location 11. Roll 1d; on 1, the vitals are hit.; Don time: 12 secs.",
@@ -2386,7 +2385,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fTWL-YWKU0KaiCswy",
+					"id": "fc5TzsnnBb0M-c-QG",
 					"name": "Groin",
 					"local_notes": "Don time: 1 secs.",
 					"cost": "+2.5",
@@ -2403,7 +2402,7 @@
 					"disabled": true
 				},
 				{
-					"id": "f_eR4OKOLEau_sbmg",
+					"id": "fi_YKBmW4FuwztiUt",
 					"name": "Arms",
 					"local_notes": "Don time: 8 secs.",
 					"cost": "+25",
@@ -2420,7 +2419,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fMx12Z8OrMkdfStEL",
+					"id": "f2_fXbD2C1xkQMheo",
 					"name": "Shoulders",
 					"local_notes": "Roll 1d; on 6, the armor is hit.; Don time: 2 secs.",
 					"cost": "+5",
@@ -2428,7 +2427,7 @@
 					"disabled": true
 				},
 				{
-					"id": "faCxbQAnuoM91equi",
+					"id": "foEzefERrBwhVHio-",
 					"name": "Upper Arms",
 					"local_notes": "Roll 1d; on 5, the armor is hit.; Don time: 2 secs.",
 					"cost": "+5",
@@ -2436,7 +2435,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fupB2xYgBoNUyty_K",
+					"id": "f1hBg2Ls1XBrxD-UK",
 					"name": "Elbows",
 					"local_notes": "Roll 1d; on 4, the armor is hit.; Don time: 1 secs.",
 					"cost": "+2.5",
@@ -2444,7 +2443,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fNrkTlO_rDXzCKRz0",
+					"id": "fPivBYSUwQiFvvMMX",
 					"name": "Forearms",
 					"local_notes": "Roll 1d; on 1-3, the armor is hit.; Don time: 4 secs.",
 					"cost": "+12.5",
@@ -2452,7 +2451,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fPw31QLH0zU0ifDuv",
+					"id": "fxpTKUiujFGz_rs9_",
 					"name": "Hands",
 					"local_notes": "Don time: 2 secs.",
 					"cost": "+5",
@@ -2469,7 +2468,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fnpIjzm3t5Z5-MyHN",
+					"id": "fRCjwwoSfDrAUw_gq",
 					"name": "Legs",
 					"local_notes": "Don time: 15 secs.",
 					"cost": "+50",
@@ -2486,7 +2485,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fbJRHo_hhQ3AzldpX",
+					"id": "fPjECTQRIYVsb0QCf",
 					"name": "Thighs",
 					"local_notes": "Roll 1d; on 5-6, the armor is hit.; Don time: 7 secs.",
 					"cost": "+22.5",
@@ -2494,7 +2493,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fyKP6olJrd6vE220p",
+					"id": "f0fU1HkRRLPZoGxwi",
 					"name": "Knees",
 					"local_notes": "Roll 1d; on 4, the armor is hit.; Don time: 1 secs.",
 					"cost": "+2.5",
@@ -2502,7 +2501,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fcQJtUQKdJzx7CcpZ",
+					"id": "fnROyaI-VJmZI1RUe",
 					"name": "Shins",
 					"local_notes": "Roll 1d; on 1-3, the armor is hit.; Don time: 8 secs.",
 					"cost": "+25",
@@ -2510,7 +2509,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fVU7ReiyAsuzbb3sg",
+					"id": "fkWdhHok1g3Lxw5En",
 					"name": "Feet",
 					"local_notes": "Don time: 2 secs.",
 					"cost": "+5",
@@ -2527,7 +2526,7 @@
 					"disabled": true
 				},
 				{
-					"id": "fFusYccGOvtgWa8nP",
+					"id": "f6hTy_a_f7cZQGJUx",
 					"name": "@Covers only half (front only, one arm, etc)@",
 					"reference": "LT100",
 					"cost_type": "to_base_cost",
@@ -2540,113 +2539,72 @@
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
-				"value": 50,
-				"extended_value": 50,
-				"weight": "8 lb",
-				"extended_weight": "8 lb"
+				"value": 65,
+				"extended_value": 65,
+				"weight": "9.8 lb",
+				"extended_weight": "9.8 lb"
 			}
 		},
 		{
-			"id": "ewKXrohLGQAX4yeYZ",
+			"id": "e-dS0zhDCB1-L4rBI",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Low Tech/Low Tech Equipment.eqp",
-				"id": "e2hF_R9vE532_PYrY"
+				"id": "ethb_9uh_gX8DvHU6"
 			},
-			"description": "Parrying Buckler",
-			"reference": "LT114",
-			"local_notes": "Old bronze with an exterior of joined aurochs horns, tapering to rounded points, the central grip its widest part. DB 1 and another +1 to Block on top (LT116). Two pounds against a shield's fifteen — which is the whole reason he stays at No Encumbrance in a swamp.",
-			"tech_level": "0",
+			"description": "Reflex Bow",
+			"reference": "LT72",
+			"local_notes": "Traded up the Bosyol from somewhere he could not name. Damage comes off the bow's rated ST and not his: thr+3 at ST 10 is 1d+1, two points more than the bow he carried before, for a quarter-pound. Three turns of Aim from cover, and an unaware man gets no defence at all.",
+			"tech_level": "1",
 			"tags": [
-				"Shield"
+				"Missile Weapon",
+				"UsesAmmoType:Arrow"
 			],
-			"base_value": "50",
-			"base_weight": "2 lb",
+			"base_value": "900",
+			"base_weight": "2.25 lb",
 			"weapons": [
 				{
-					"id": "wg546Qk15cB-n1pYU",
+					"id": "WRiXTtjhqHZUMjC6w",
 					"sv": 1,
 					"damage": {
-						"type": "cr",
-						"st": "thr"
+						"type": "imp",
+						"st": "thr",
+						"base": "3"
 					},
-					"usage": "Shield Bash",
-					"reach": "1",
-					"block": "1",
+					"strength": "10†",
+					"usage": "Shoot",
+					"accuracy": "3",
+					"range": "x20/x25",
+					"rate_of_fire": "1",
+					"shots": "1(2)",
+					"bulk": "-7",
 					"defaults": [
 						{
 							"type": "dx",
-							"modifier": -4
+							"modifier": -5
 						},
 						{
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "Shield"
-							},
-							"specialization": {
-								"compare": "is",
-								"qualifier": "Buckler"
+								"qualifier": "Bow"
 							}
-						},
-						{
-							"type": "skill",
-							"name": {
-								"compare": "is",
-								"qualifier": "Shield"
-							},
-							"specialization": {
-								"compare": "is",
-								"qualifier": "Shield"
-							},
-							"modifier": -2
-						},
-						{
-							"type": "skill",
-							"name": {
-								"compare": "is",
-								"qualifier": "Shield"
-							},
-							"specialization": {
-								"compare": "is",
-								"qualifier": "Force Shield"
-							},
-							"modifier": -2
-						},
-						{
-							"type": "skill",
-							"name": {
-								"compare": "is",
-								"qualifier": "Shield"
-							},
-							"specialization": {
-								"compare": "is",
-								"qualifier": "Guige"
-							},
-							"modifier": -2
 						}
 					],
 					"calc": {
 						"level": 14,
-						"damage": "1d-2 cr",
-						"block": "11"
+						"damage": "1d+1 imp",
+						"range": "200/250"
 					}
-				}
-			],
-			"features": [
-				{
-					"type": "conditional_modifier",
-					"situation": "to Dodge, Parry & Block against attacks from the front or buckler side",
-					"amount": 1
 				}
 			],
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
-				"value": 50,
-				"extended_value": 50,
-				"weight": "2 lb",
-				"extended_weight": "2 lb"
+				"value": 900,
+				"extended_value": 900,
+				"weight": "2.25 lb",
+				"extended_weight": "2.25 lb"
 			}
 		},
 		{
@@ -2830,65 +2788,106 @@
 			}
 		},
 		{
-			"id": "e-dS0zhDCB1-L4rBI",
+			"id": "ewKXrohLGQAX4yeYZ",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Low Tech/Low Tech Equipment.eqp",
-				"id": "ethb_9uh_gX8DvHU6"
+				"id": "e2hF_R9vE532_PYrY"
 			},
-			"description": "Reflex Bow",
-			"reference": "LT72",
-			"local_notes": "Traded up the Bosyol from somewhere he could not name. Damage comes off the bow's rated ST and not his: thr+3 at ST 10 is 1d+1, two points more than the bow he carried before, for a quarter-pound. Three turns of Aim from cover, and an unaware man gets no defence at all.",
-			"tech_level": "1",
+			"description": "Parrying Buckler",
+			"reference": "LT114",
+			"local_notes": "Old bronze with an exterior of joined aurochs horns, tapering to rounded points, the central grip its widest part. DB 1 and another +1 to Block on top (LT116). Two pounds against a shield's fifteen — which is the whole reason he stays at No Encumbrance in a swamp.",
+			"tech_level": "0",
 			"tags": [
-				"Missile Weapon",
-				"UsesAmmoType:Arrow"
+				"Shield"
 			],
-			"base_value": "900",
-			"base_weight": "2.25 lb",
+			"base_value": "50",
+			"base_weight": "2 lb",
 			"weapons": [
 				{
-					"id": "WRiXTtjhqHZUMjC6w",
+					"id": "wg546Qk15cB-n1pYU",
 					"sv": 1,
 					"damage": {
-						"type": "imp",
-						"st": "thr",
-						"base": "3"
+						"type": "cr",
+						"st": "thr"
 					},
-					"strength": "10†",
-					"usage": "Shoot",
-					"accuracy": "3",
-					"range": "x20/x25",
-					"rate_of_fire": "1",
-					"shots": "1(2)",
-					"bulk": "-7",
+					"usage": "Shield Bash",
+					"reach": "1",
+					"block": "1",
 					"defaults": [
 						{
 							"type": "dx",
-							"modifier": -5
+							"modifier": -4
 						},
 						{
 							"type": "skill",
 							"name": {
 								"compare": "is",
-								"qualifier": "Bow"
+								"qualifier": "Shield"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Buckler"
 							}
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shield"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Shield"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shield"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Force Shield"
+							},
+							"modifier": -2
+						},
+						{
+							"type": "skill",
+							"name": {
+								"compare": "is",
+								"qualifier": "Shield"
+							},
+							"specialization": {
+								"compare": "is",
+								"qualifier": "Guige"
+							},
+							"modifier": -2
 						}
 					],
 					"calc": {
 						"level": 14,
-						"damage": "1d+1 imp",
-						"range": "200/250"
+						"damage": "1d-2 cr",
+						"block": "11"
 					}
+				}
+			],
+			"features": [
+				{
+					"type": "conditional_modifier",
+					"situation": "to Dodge, Parry & Block against attacks from the front or buckler side",
+					"amount": 1
 				}
 			],
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
-				"value": 900,
-				"extended_value": 900,
-				"weight": "2.25 lb",
-				"extended_weight": "2.25 lb"
+				"value": 50,
+				"extended_value": 50,
+				"weight": "2 lb",
+				"extended_weight": "2 lb"
 			}
 		},
 		{
@@ -3079,24 +3078,99 @@
 			}
 		},
 		{
-			"id": "ed3RQvtTljPJkjcih",
-			"description": "Yarqap",
-			"local_notes": "Splitting-vessel — the hide roll of knapped stone tashyar he intends to cut himself with at Umakhtamar. Stone rather than bronze is practice, not prohibition; the metal ban was never law. ~1 lb.",
+			"id": "ej4fnujjvNojkOOEO",
+			"description": "Bow-case, spare strings, wax",
+			"local_notes": "Used to keep the reflex bow dry and to replace a string that has stretched or parted. Three spares. A composite bow left wet comes apart at the glue and cannot be repaired in the field.\n\nA greased hide sleeve. In a fold of it, three strings of twisted sinew carried against his skin under the wool where they stay dry, and a lump of beeswax cut with tallow to dress them.\n\nA reflex bow is horn and sinew laid up with hide glue, and hide glue dissolves in water, and he lives in a bog. It comes out to be strung and goes back the moment it is not wanted. He watched a better bow than his come apart over one wet autumn and has not been casual since.",
 			"legality_class": "4",
-			"base_weight": "1 lb",
 			"quantity": 1,
 			"equipped": true,
 			"calc": {
 				"value": 0,
 				"extended_value": 0,
-				"weight": "1 lb",
-				"extended_weight": "1 lb"
+				"weight": "0.4 lb",
+				"extended_weight": "0.4 lb"
+			},
+			"base_weight": "0.4 lb"
+		},
+		{
+			"id": "eDtmHMcBssR1R78n2",
+			"description": "Sour wine, in a stopped horn",
+			"local_notes": "Used to wash a wound before anything else touches it, and to thin the honey to a working consistency. Drinkable at need.\n\nTraded up out of the south and worth more than his knife.\n\nIt goes onto the wound first and it bites, and the biting is the point: it opens where it lands. What is left cuts the honey. What is left after that is drunk in mouthfuls too small to be hospitality.\n\nThe only medicine in the roll his doctrine has never had to argue with.",
+			"legality_class": "4",
+			"base_weight": "0.4 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.4 lb",
+				"extended_weight": "0.4 lb"
 			}
 		},
 		{
-			"id": "eMNPcBPVkCDd_WRHP",
-			"description": "The Book of Lines",
-			"local_notes": "A gathering of scraped vellum in a hide cover, kept against the yarqap. Westerosi, because Kesmen (cut-lines) has no script — a small square hand that stopped improving at eleven.",
+			"id": "e92vJM9iRyA0tt1Pn",
+			"description": "Cupping horn",
+			"local_notes": "Used to draw blood and fluid up to the surface: deep bruising, a chest that will not clear, an abscess that will not come up. Warmed and set on the skin. Leeches do the same work wherever there is standing water.\n\nA small ox horn with the tip cut open. A bruise raised on purpose over a deeper hurt.\n\nDrawing out is the whole of his medicine. Everything he does to a body he can name; what the body does afterwards is the body's business, and he has decided, privately and without asking anyone, that it is not his.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.15 lb",
+				"extended_weight": "0.15 lb"
+			},
+			"base_weight": "0.15 lb"
+		},
+		{
+			"id": "eAk7sfRykryjtPQIn",
+			"description": "Needle-case, thongs, grease",
+			"local_notes": "Used to mend and waterproof clothing, boots and hood. The tallow keeps hide and wool from rotting through; the wood-ash and stale water strips wool that has gone foul.\n\nA bird-bone tube stoppered with wax: bone needles, sinew thread, spare hide thongs. A horn of rendered tallow beside it.\n\nHooded hide over wool that has been wet for a decade does not last a decade unattended. He greases it the way other men clean armour, and he is exact about it, and it still smells like the bog, because that is what it is.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.2 lb",
+				"extended_weight": "0.2 lb"
+			},
+			"base_weight": "0.2 lb"
+		},
+		{
+			"id": "e_BE4G60dIGRD2zOr",
+			"description": "Burnisher and tine",
+			"local_notes": "Used to put the edge back on bronze and to press stone tools sharp again. Bronze is cold-worked hard with the pebble, not ground; the antler tine pressure-flakes stone.\n\nA smooth river pebble and an antler tine, in one fold of hide.\n\nThe tine is for the other roll. Every night he takes out the tashyar (stone-splitter) he has not used, presses the edges up sharper than anything in the kesqap (cutting-vessel), and puts them away.\n\nThe quirk 'Rehearses the cut' has a physical object. This is it.",
+			"legality_class": "4",
+			"base_weight": "0.15 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.15 lb",
+				"extended_weight": "0.15 lb"
+			}
+		},
+		{
+			"id": "eOzkq7i5uESG2IgrE",
+			"description": "Arrow-kit",
+			"local_notes": "Used to straighten warped shafts, replace lost fletching, and reseat heads that have worked loose. Keeps thirty-five arrows flying true.\n\nAn antler shaft-wrench, spare fletching in gut, sinew, and a small pot of pine pitch kept hard and warmed at the fire.\n\nThirty-five barbed heads are thirty-five things nobody sells him. He straightens and refletches most evenings he is not doing something else, which is most evenings. A shaft that flies wide is a dose of belladonna lost in the mud.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.2 lb",
+				"extended_weight": "0.2 lb"
+			},
+			"base_weight": "0.2 lb"
+		},
+		{
+			"id": "ed3RQvtTljPJkjcih",
+			"description": "Yarqap",
+			"local_notes": "Splitting-vessel — the hide roll of knapped stone tashyar he intends to cut himself with at Umakhtamar. Stone rather than bronze is practice, not prohibition; the metal ban was never law. ~1 lb.",
 			"legality_class": "4",
 			"quantity": 1,
 			"equipped": true,
@@ -3122,9 +3196,24 @@
 			}
 		},
 		{
-			"id": "eBHGQMAC8L2oupdq-",
-			"description": "Poison doses in sealed gut",
-			"local_notes": "belladonna and viper venom (5/5)\n\nBelladonna allows no resistance roll on its first cycle. One dose per strike, or three blocked or parried; one per arrow. It only fires if the attack gets through DR.",
+			"id": "eIAv7qjq-oZoFc4sF",
+			"description": "Bog moss, and the herb-gut under it",
+			"local_notes": "Used to pack and cover a dressed wound. The moss absorbs and keeps the wound sweet for a day and a night; the willow bark under it is chewed for pain and fever, the bog myrtle burned or rubbed on against flies. A Naturalist roll replaces the whole bag anywhere there is standing water.\n\nSphagnum, dried, in a net bag that weighs nothing and drinks four times its own weight.\n\nAll three grow within a mile of anywhere he has ever slept. It is the only medicine he owns that he has never had to ask a living man for, and he is unsentimental about the rest for exactly that reason.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.2 lb",
+				"extended_weight": "0.2 lb"
+			},
+			"base_weight": "0.2 lb"
+		},
+		{
+			"id": "e1e3zLMiOETupnfwP",
+			"description": "Quivers",
+			"local_notes": "(35 Arrows)\n\nArrows he can reach without looking. Poisoned one at a time and kept apart, because a dose on the wrong shaft is a dose gone. Barbed - causes half the damage it took coming in when taken out.",
 			"legality_class": "4",
 			"quantity": 1,
 			"equipped": true,
@@ -3136,9 +3225,39 @@
 			}
 		},
 		{
-			"id": "e1e3zLMiOETupnfwP",
-			"description": "Quivers",
-			"local_notes": "(35 Arrows)\n\nArrows he can reach without looking. Poisoned one at a time and kept apart, because a dose on the wrong shaft is a dose gone. Barbed - causes half the damage it took coming in when taken out.",
+			"id": "elJehlDIKtfrccwbt",
+			"description": "Kesqap",
+			"local_notes": "Used to cut, probe, stitch and dress a living body. This is the surgical kit: without one, Surgery and Esoteric Medicine are improvised at -2 or worse (B424). It grants no bonus — its absence is the penalty.\n\nCutting-vessel, and not the yarqap (splitting-vessel). Bronze lancets, a bronze probe, a horn spoon, bone needles, sinew, boiled linen in a coil.\n\nBronze, because a bronze edge can be burnished hard again on a river stone in the field and knapped stone cannot be re-struck by firelight. The stone in the yarqap is for himself and has never touched anyone. This roll is for everyone else, and is opened most days.",
+			"legality_class": "4",
+			"base_weight": "0.45 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.45 lb",
+				"extended_weight": "0.45 lb"
+			}
+		},
+		{
+			"id": "eB4dAPtwP9Cm7JhgX",
+			"description": "Yarilmaz — honey, sealed in gut",
+			"local_notes": "Used to dress an open wound, laid on after the wine and under the moss. Does not spoil, ever, and so is the one medicine that keeps as long as the road does.\n\nThat-which-will-not-open. A hand's weight of it, going brown.\n\nIt does not rot, does not sour, does not part. A vessel of it opened after a hundred years is still honey — the most whole thing he has ever handled, and the best thing in the world to lay on an opened wound. He has never resolved that, and he does not raise it.\n\nUnder the 1st yasakh nothing whole enters him unopened, so every dose is cut with water or sour wine first, aloud, by name, before it touches a patient or his own mouth. It takes him longer than it takes anybody else. The men have started timing it.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.25 lb",
+				"extended_weight": "0.25 lb"
+			},
+			"base_weight": "0.25 lb"
+		},
+		{
+			"id": "eMNPcBPVkCDd_WRHP",
+			"description": "The Book of Lines",
+			"local_notes": "A gathering of scraped vellum in a hide cover, kept against the yarqap. Westerosi, because Kesmen (cut-lines) has no script — a small square hand that stopped improving at eleven.",
 			"legality_class": "4",
 			"quantity": 1,
 			"equipped": true,
@@ -3162,6 +3281,112 @@
 				"weight": "0 lb",
 				"extended_weight": "0 lb"
 			}
+		},
+		{
+			"id": "eHCf-pmaPqB-J35Iy",
+			"description": "The maggot-horn",
+			"local_notes": "Used to clean rot out of a wound that has already gone bad. The maggots eat dead flesh and stop at living flesh, which no blade can be trusted to do. Needs four days' notice to breed a fresh batch.\n\nA lidded ox horn, kept damp, kept away from the food, never opened upwind. Blown on purpose by bog-flies onto a scrap of liver.\n\nNothing he carries is more orthodox — they open, and they are incapable of closing — and nothing empties a southern tent faster. Southerners let him do it exactly once.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.1 lb",
+				"extended_weight": "0.1 lb"
+			},
+			"base_weight": "0.1 lb"
+		},
+		{
+			"id": "eg3N2rlmOKk5_0XoM",
+			"description": "Antler comb",
+			"local_notes": "Used to comb out lice, and to dress his hair before walking into a camp that is not his.\n\nSix teeth, two of them replacements.\n\nA priest who arrives with his hair in ropes is a bog savage carrying a spear, and the office is worth more than his comfort. He combs at the tree line, before he is seen, not after.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.05 lb",
+				"extended_weight": "0.05 lb"
+			},
+			"base_weight": "0.05 lb"
+		},
+		{
+			"id": "eezJhld18jvPPDQbl",
+			"description": "Ashtash — food-stone",
+			"local_notes": "Used as travel rations. One cake is a day's walking. Keeps a season without spoiling and needs no cooking.\n\nDried eel, waterfowl and smoked hare pounded into rendered fat with bog cranberry and crowberry, pressed into cakes and wrapped in gut. Hard enough to have earned the name.\n\nUnder the 1st yasakh it cannot be eaten whole, so every cake is cut before it is eaten, always across the same line, and the halves are never laid back together on one board.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0.25 lb",
+				"extended_weight": "0.25 lb"
+			},
+			"base_weight": "0.25 lb"
+		},
+		{
+			"id": "eBHGQMAC8L2oupdq-",
+			"description": "Poison doses in sealed gut",
+			"local_notes": "belladonna and viper venom (5/5)\n\nBelladonna allows no resistance roll on its first cycle. One dose per strike, or three blocked or parried; one per arrow. It only fires if the attack gets through DR.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "0 lb",
+				"extended_weight": "0 lb"
+			}
+		}
+	],
+	"other_equipment": [
+		{
+			"id": "eT1SEC7LMuygamgnI",
+			"description": "The bed-earth",
+			"local_notes": "Used to make a bed. Poured out over the ground where he will lie — wet, loose peat, a hand deep, walked flat. This is what satisfies the 6th yasakh, which forbids him hard ground: a -10-point Vow (Major) that comes due every single night of the road.\n\nThe yasakh does not forbid discomfort. It forbids ground that has closed. Peat is ground that has not — wet, open, full of holes and water and things not finished rotting — and a man lying on it is lying on something still coming apart.\n\nSo he sleeps on his homeland every night, whether he wants to or not. The Tutchin (those-whose-work-is-holding) carry the sack, pour it, and take it up again in the morning; the wagons and the cargo are their entire office. He has never made his own bed and would not know how to ask to.\n\nIt dries. It has been drying since Moat Cailin, and the further east the column walks the less of the Neck there is in the sack. Nobody has said aloud what happens when it runs out. He keeps a fist of it in gut against his skin, which is not a rite anyone taught him and which he does not believe is enough.",
+			"legality_class": "4",
+			"base_weight": "25 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "25 lb",
+				"extended_weight": "25 lb"
+			}
+		},
+		{
+			"id": "eirlAZQ6Sr_rn1z1j",
+			"description": "The heavy roll",
+			"local_notes": "Used for surgery that needs a fire, a table and an hour: amputation, deep extraction, setting bone, sealing a bleed the linen will not stop. Too heavy and too slow for anything that happens on the track.\n\nA bronze cautery rod, a small bow-saw for bone, split-cane splints, boiled linen by the yard, and a bronze bowl for catching what comes out.\n\nThe kesqap (cutting-vessel) on his hip is for what happens on the road. This is for what happens afterwards.\n\nThe cautery is in it and he dislikes that it is. A searing iron closes, and closing is the direction the world is not meant to travel. He has used it four times and named it aloud each time, which is not a rite anyone taught him either.",
+			"legality_class": "4",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "8 lb",
+				"extended_weight": "8 lb"
+			},
+			"base_weight": "8 lb"
+		},
+		{
+			"id": "esXbdQMVTukOfBaWa",
+			"description": "The stores",
+			"local_notes": "Used to refill the day-kit and the ration pouch. Bulk honey, wine, fat, salt and cakes against the remainder of the road — roughly forty days at current rate.\n\nHoney in a sealed crock, a skin of sour wine, bog butter lifted out of the peat where it was buried a year ago and gone tangy, salt, and a sack of ashtash (food-stone).\n\nWhat is on him is the day. This is the forty days.\n\nIt is not his. A priest cannot own or bequeath, and everything reverts to the grove, so drawing on it is an ulush (share / standing / worth) question — settled publicly, at the fire, and not by him.",
+			"legality_class": "4",
+			"base_weight": "30 lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "30 lb",
+				"extended_weight": "30 lb"
+			}
 		}
 	],
 	"notes": [
@@ -3172,7 +3397,7 @@
 		}
 	],
 	"created_date": "2026-08-14T14:10:32-03:00",
-	"modified_date": "2026-08-18T13:13:28-03:00",
+	"modified_date": "2026-08-26T16:40:00-03:00",
 	"calc": {
 		"swing": "1d",
 		"thrust": "1d-2",
