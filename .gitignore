@@ -6,6 +6,24 @@ pdf/Gurps
 # follows the same rule
 BOOKS.md
 
+# And the corpus is the same text again, chunked -- 9.5 MB of GURPS prose
+# lifted straight off the page, which is exactly what the two rules above
+# refuse. It was tracked until 2026-09-01 on the reasoning that it is the
+# pipeline's input rather than its output; that is true and it is beside the
+# point, because the bytes are the publisher's either way.
+#
+# Nothing is lost by dropping it. build_corpus.py rebuilds it from pdf/, and
+# the link after it is already broken by design: index/ is ignored too, so a
+# fresh clone was never able to answer a query without a rebuild. The chain is
+# pdf/ -> corpus/ -> index/ -> gurps_mcp.py, and only the middle link was ever
+# in git.
+corpus/*.jsonl
+
+# _stats.json stays: 5 KB of per-book page counts and prose/table tallies, and
+# no book text at all. It is the regression signal -- a diff on it is how you
+# see that a change to extraction moved something.
+!corpus/_stats.json
+
 # Virtualenvs
 .venv/
 pdf/.venv/
