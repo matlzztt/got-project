@@ -25,6 +25,9 @@ characters/**/canon/*.pdf
 gcs/gcs.exe
 gcs/gcs.wiki/
 
+# Scratch directories the GCS updater leaves behind, named with a random suffix.
+gcs/.gcs-update-*/
+
 # Page renders exported out of GCS (Stürm-1.png … -4.png, 2.3MB). Same rule as
 # canon/*.pdf above: an export is a photograph of the .gcs, the .gcs is the
 # source of truth, and STATUS.md warns the photograph can disagree with it.
@@ -32,7 +35,15 @@ gcs/*.png
 
 # Obsidian pane layout -- pure UI state, rewritten every time the vault opens.
 # app.json IS kept: it holds real vault settings.
-characters/**/.obsidian/workspace.json
+#
+# Unanchored on purpose. This rule used to read `characters/**/.obsidian/`, which
+# covered the character vaults and silently missed the one at the repo root --
+# so the root vault's workspace.json sat untracked-and-unignored, offering itself
+# in every `git status`. The repo root is a vault too, so this must match at any
+# depth -- and it needs the leading `**/` to do it. A bare `.obsidian/...` has a
+# separator in the middle, which anchors it to this file's directory and would
+# swap one half of the problem for the other.
+**/.obsidian/workspace.json
 
 __pycache__/
 *.pyc
