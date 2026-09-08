@@ -1,17 +1,17 @@
 {
 	"version": 5,
 	"id": "A0m9Zw_BuLDSOCLwc",
-	"total_points": 209,
+	"total_points": 212,
 	"points_record": [
 		{
-			"when": "2026-08-14T14:10:32-03:00",
-			"points": 206,
-			"reason": "Initial points"
+			"when": "2026-08-26T18:46:28-03:00",
+			"points": 12,
+			"reason": "Session award"
 		},
 		{
-			"when": "2026-08-26T18:46:28-03:00",
-			"points": 3,
-			"reason": "Session award"
+			"when": "2026-08-14T14:10:32-03:00",
+			"points": 200,
+			"reason": "Initial points"
 		}
 	],
 	"profile": {
@@ -41,16 +41,185 @@
 			"bottom_margin": "0.25 in",
 			"right_margin": "0.25 in"
 		},
-		"block_layout": [
-			"reactions conditional_modifiers",
-			"melee",
-			"ranged",
-			"traits skills",
-			"spells",
-			"equipment",
-			"other_equipment",
-			"notes"
-		],
+		"layout": {
+			"root": {
+				"type": "column",
+				"weight": 1,
+				"children": [
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "portrait",
+								"weight": 1,
+								"square": true
+							},
+							{
+								"type": "column",
+								"weight": 4.3,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "block",
+												"key": "identity",
+												"weight": 1.6
+											},
+											{
+												"type": "block",
+												"key": "miscellaneous",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "description",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "points",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "column",
+								"weight": 1.5,
+								"children": [
+									{
+										"type": "row",
+										"weight": 1,
+										"children": [
+											{
+												"type": "column",
+												"weight": 1,
+												"children": [
+													{
+														"type": "block",
+														"key": "primary_attributes",
+														"weight": 1
+													},
+													{
+														"type": "block",
+														"key": "damage",
+														"weight": 1
+													}
+												]
+											},
+											{
+												"type": "block",
+												"key": "secondary_attributes",
+												"weight": 1
+											}
+										]
+									},
+									{
+										"type": "block",
+										"key": "point_pools",
+										"weight": 1
+									}
+								]
+							},
+							{
+								"type": "block",
+								"key": "body",
+								"weight": 1
+							},
+							{
+								"type": "column",
+								"weight": 1.6,
+								"children": [
+									{
+										"type": "block",
+										"key": "encumbrance",
+										"weight": 1
+									},
+									{
+										"type": "block",
+										"key": "lifting",
+										"weight": 1
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "reactions",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "conditional_modifiers",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "melee",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "ranged",
+						"weight": 1
+					},
+					{
+						"type": "row",
+						"weight": 1,
+						"children": [
+							{
+								"type": "block",
+								"key": "traits",
+								"weight": 1
+							},
+							{
+								"type": "block",
+								"key": "skills",
+								"weight": 1
+							}
+						]
+					},
+					{
+						"type": "block",
+						"key": "spells",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "other_equipment",
+						"weight": 1
+					},
+					{
+						"type": "block",
+						"key": "notes",
+						"weight": 1
+					}
+				]
+			}
+		},
 		"attributes": [
 			{
 				"id": "st",
@@ -1218,6 +1387,184 @@
 	],
 	"skills": [
 		{
+			"id": "sa8aSCyDHxDVHKGL2",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sGZIS74r72pQZ7Ayv"
+			},
+			"name": "Spear",
+			"reference": "B208",
+			"tags": [
+				"Combat",
+				"Melee Combat",
+				"Weapon"
+			],
+			"difficulty": "dx/a",
+			"defaults": [
+				{
+					"type": "dx",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Polearm"
+					},
+					"modifier": -4
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Staff"
+					},
+					"modifier": -2
+				}
+			],
+			"points": 8,
+			"defaulted_from": {
+				"type": "dx",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
+			"calc": {
+				"level": 14,
+				"rsl": "DX+2"
+			}
+		},
+		{
+			"id": "sQ73azdzYXIuIZlio",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sgrDrFiOdLC9njqnC"
+			},
+			"name": "Surgery",
+			"reference": "B223",
+			"local_notes": "The -5 for lack of Physician is bought off by Esoteric Medicine (Menkhu) at 12+, which substitutes for Physician. LT p.11",
+			"tags": [
+				"Medical"
+			],
+			"difficulty": "iq/vh",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "First Aid"
+					},
+					"modifier": -12
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Physician"
+					},
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Physiology"
+					},
+					"modifier": -8
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Veterinary"
+					},
+					"modifier": -5
+				}
+			],
+			"points": 8,
+			"calc": {
+				"level": 14,
+				"rsl": "IQ+0"
+			}
+		},
+		{
+			"id": "sFstat4lZAbzm_DX1",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sqoFTojrz-FYO-VNK"
+			},
+			"name": "Bow",
+			"reference": "B182",
+			"tags": [
+				"Combat",
+				"Ranged Combat",
+				"Weapon"
+			],
+			"difficulty": "dx/a",
+			"defaults": [
+				{
+					"type": "dx",
+					"modifier": -5
+				}
+			],
+			"points": 8,
+			"defaulted_from": {
+				"type": "dx",
+				"modifier": -5,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
+			"calc": {
+				"level": 14,
+				"rsl": "DX+2"
+			}
+		},
+		{
+			"id": "st-aIJoQceF4-T__2",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "svEm7OyeCu_9wJ8Kk"
+			},
+			"name": "Stealth",
+			"reference": "B222",
+			"tags": [
+				"Criminal",
+				"Police",
+				"Spy",
+				"Street"
+			],
+			"difficulty": "dx/a",
+			"encumbrance_penalty_multiplier": 1,
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				},
+				{
+					"type": "dx",
+					"modifier": -5
+				}
+			],
+			"points": 8,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 9,
+				"adjusted_level": 9,
+				"points": -9
+			},
+			"calc": {
+				"level": 14,
+				"rsl": "DX+2"
+			}
+		},
+		{
 			"id": "sU3-t1E9yl1E581hQ",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
@@ -1312,88 +1659,374 @@
 			}
 		},
 		{
-			"id": "s1SJd36jSlBbtL4FT",
+			"id": "s_gWkrTdMe_OV0ASm",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "s3rs5bVG0nxQSZEGS"
+				"id": "sxg-_yrzuGL19d-m8"
 			},
-			"name": "Tracking",
-			"reference": "B226",
+			"name": "Shield",
+			"reference": "B220",
 			"tags": [
-				"Exploration",
-				"Outdoor"
+				"Combat",
+				"Melee Combat",
+				"Weapon"
 			],
-			"difficulty": "per/a",
+			"specialization": "Buckler",
+			"difficulty": "dx/e",
 			"defaults": [
 				{
-					"type": "per",
-					"modifier": -5
+					"type": "dx",
+					"modifier": -4
 				},
 				{
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "Naturalist"
+						"qualifier": "Shield"
 					},
-					"modifier": -5
+					"specialization": {
+						"compare": "is",
+						"qualifier": "Force"
+					},
+					"modifier": -2
 				}
 			],
-			"points": 2,
+			"points": 4,
 			"defaulted_from": {
-				"type": "per",
-				"modifier": -5,
-				"level": 10,
-				"adjusted_level": 10,
-				"points": -10
+				"type": "dx",
+				"modifier": -4,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
 			},
 			"calc": {
-				"level": 15,
-				"rsl": "Per+0"
+				"level": 14,
+				"rsl": "DX+2"
 			}
 		},
 		{
-			"id": "sDjLUzGiaiDwyOXVQ",
+			"id": "ssHgf6qBei61tw49y",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "s6Yn2IClGb4i4LgOQ"
+				"id": "scZAN2KsmWIajEzSR"
 			},
-			"name": "Observation",
-			"reference": "B211",
+			"name": "Fortune-Telling",
+			"reference": "B196",
 			"tags": [
-				"Criminal",
-				"Military",
-				"Police",
-				"Spy",
-				"Street"
+				"Social"
 			],
-			"difficulty": "per/a",
+			"specialization": "Haruspicy",
+			"difficulty": "iq/a",
 			"defaults": [
 				{
-					"type": "per",
+					"type": "iq",
 					"modifier": -5
 				},
 				{
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "Shadowing"
+						"qualifier": "Fast-Talk"
 					},
+					"modifier": -3
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Occultism"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 4,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 9,
+				"adjusted_level": 9,
+				"points": -9
+			},
+			"calc": {
+				"level": 15,
+				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "qo4FeZmNkKdMx8NzG",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Martial Arts/Martial Arts Skills.skl",
+				"id": "q9-hbfNEGLwZ9u-f9"
+			},
+			"name": "Targeted Attack (@Skill@ @Attack@/Vitals)",
+			"reference": "MA68",
+			"local_notes": "Hard technique, default Bow-3 = 11, bought to the cap. Erases the vitals penalty on the opening shot; impaling triples at the vitals. B399",
+			"tags": [
+				"Combat",
+				"Ranged Combat",
+				"Technique",
+				"Weapon"
+			],
+			"replacements": {
+				"Attack": "Shot",
+				"Skill": "Bow"
+			},
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Skill@"
+				},
+				"modifier": -3
+			},
+			"limit": -1,
+			"points": 3,
+			"calc": {
+				"level": 13,
+				"rsl": "-1"
+			}
+		},
+		{
+			"id": "qOjp2knMpcRJhQ18q",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Martial Arts/Martial Arts Skills.skl",
+				"id": "q9-hbfNEGLwZ9u-f9"
+			},
+			"name": "Targeted Attack (@Skill@ @Attack@/Vitals)",
+			"reference": "MA68",
+			"local_notes": "Hard technique, default Spear-3, bought to the cap. Vitals is -3 to hit and triples impaling damage. B399",
+			"tags": [
+				"Combat",
+				"Melee Combat",
+				"Technique",
+				"Weapon"
+			],
+			"replacements": {
+				"Attack": "Thrust",
+				"Skill": "Spear"
+			},
+			"difficulty": "h",
+			"default": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "@Skill@"
+				},
+				"modifier": -3
+			},
+			"limit": -1,
+			"points": 3,
+			"calc": {
+				"level": 13,
+				"rsl": "-1"
+			}
+		},
+		{
+			"id": "sn5XDmL2OJTim_8JB",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Action/Action Skills.skl",
+				"id": "sbyTOPVwy04zAcEox"
+			},
+			"name": "Climbing",
+			"reference": "B183",
+			"tags": [
+				"Athletic",
+				"Criminal",
+				"Exploration",
+				"Outdoor",
+				"Street"
+			],
+			"difficulty": "dx/a",
+			"encumbrance_penalty_multiplier": 1,
+			"defaults": [
+				{
+					"type": "dx",
 					"modifier": -5
 				}
 			],
 			"points": 2,
 			"defaulted_from": {
-				"type": "per",
+				"type": "dx",
 				"modifier": -5,
-				"level": 10,
-				"adjusted_level": 10,
-				"points": -10
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
 			},
 			"calc": {
-				"level": 15,
-				"rsl": "Per+0"
+				"level": 12,
+				"rsl": "DX+0"
+			}
+		},
+		{
+			"id": "sY4dkgcJWvUTOwRD_",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Action/Action Skills.skl",
+				"id": "s7Ck7h6K20X5MNo7W"
+			},
+			"name": "Swimming",
+			"reference": "B224",
+			"tags": [
+				"Athletic",
+				"Exploration",
+				"Outdoor"
+			],
+			"difficulty": "ht/e",
+			"encumbrance_penalty_multiplier": 2,
+			"defaults": [
+				{
+					"type": "ht",
+					"modifier": -4
+				}
+			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "ht",
+				"modifier": -4,
+				"level": 7,
+				"adjusted_level": 7,
+				"points": -7
+			},
+			"calc": {
+				"level": 12,
+				"rsl": "HT+1"
+			}
+		},
+		{
+			"id": "s0mjErCL7ThyKHrVv",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Action/Action Skills.skl",
+				"id": "skGjbJd_2P9136deW"
+			},
+			"name": "Jumping",
+			"reference": "B203",
+			"tags": [
+				"Athletic"
+			],
+			"difficulty": "dx/e",
+			"points": 2,
+			"calc": {
+				"level": 13,
+				"rsl": "DX+1"
+			}
+		},
+		{
+			"id": "svPXAJSHthikwyDQq",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "s0OrRdzDLyXnfmwj9"
+			},
+			"name": "Religious Ritual",
+			"reference": "B217",
+			"local_notes": "a successful Religious Ritual roll gives +2 to reactions when dealing with the faithful",
+			"tags": [
+				"Magical",
+				"Occult"
+			],
+			"replacements": {
+				"Specialty": "Turchin"
+			},
+			"specialization": "Turchin",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Ritual Magic"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Theology"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -4
+				}
+			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "skill",
+				"name": {
+					"compare": "is",
+					"qualifier": "Theology"
+				},
+				"specialization": {
+					"compare": "is",
+					"qualifier": "Turchin"
+				},
+				"modifier": -4,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
+			},
+			"calc": {
+				"level": 13,
+				"rsl": "IQ-1"
+			}
+		},
+		{
+			"id": "sxY770xniu_-_irI4",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sJCoMrY7lztfm6mBX"
+			},
+			"name": "Naturalist",
+			"reference": "B211",
+			"local_notes": "Finding the plants, and the leeches.",
+			"tags": [
+				"Animal",
+				"Exploration",
+				"Natural Science",
+				"Outdoor",
+				"Plant"
+			],
+			"specialization": "Earthlike",
+			"difficulty": "iq/h",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Biology"
+					},
+					"modifier": -3
+				}
+			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -6,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
+			},
+			"calc": {
+				"level": 13,
+				"rsl": "IQ-1"
 			}
 		},
 		{
@@ -1444,6 +2077,82 @@
 			"calc": {
 				"level": 15,
 				"rsl": "IQ+1"
+			}
+		},
+		{
+			"id": "s1SJd36jSlBbtL4FT",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "s3rs5bVG0nxQSZEGS"
+			},
+			"name": "Tracking",
+			"reference": "B226",
+			"tags": [
+				"Exploration",
+				"Outdoor"
+			],
+			"difficulty": "per/a",
+			"defaults": [
+				{
+					"type": "per",
+					"modifier": -5
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Naturalist"
+					},
+					"modifier": -5
+				}
+			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "per",
+				"modifier": -5,
+				"level": 10,
+				"adjusted_level": 10,
+				"points": -10
+			},
+			"calc": {
+				"level": 15,
+				"rsl": "Per+0"
+			}
+		},
+		{
+			"id": "sP7t4GDzkiRondS-d",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sQ9Hv-SvAISrf1vW8"
+			},
+			"name": "Animal Handling",
+			"reference": "B175",
+			"tags": [
+				"Animal"
+			],
+			"replacements": {
+				"Specialty": "Birds"
+			},
+			"difficulty": "iq/a",
+			"defaults": [
+				{
+					"type": "iq",
+					"modifier": -5
+				}
+			],
+			"points": 2,
+			"defaulted_from": {
+				"type": "iq",
+				"modifier": -5,
+				"level": 9,
+				"adjusted_level": 9,
+				"points": -9
+			},
+			"calc": {
+				"level": 14,
+				"rsl": "IQ+0"
 			}
 		},
 		{
@@ -1593,516 +2302,47 @@
 			}
 		},
 		{
-			"id": "sQ73azdzYXIuIZlio",
+			"id": "sDjLUzGiaiDwyOXVQ",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
 				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sgrDrFiOdLC9njqnC"
+				"id": "s6Yn2IClGb4i4LgOQ"
 			},
-			"name": "Surgery",
-			"reference": "B223",
-			"local_notes": "The -5 for lack of Physician is bought off by Esoteric Medicine (Menkhu) at 12+, which substitutes for Physician. LT p.11",
-			"tags": [
-				"Medical"
-			],
-			"difficulty": "iq/vh",
-			"defaults": [
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "First Aid"
-					},
-					"modifier": -12
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Physician"
-					},
-					"modifier": -5
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Physiology"
-					},
-					"modifier": -8
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Veterinary"
-					},
-					"modifier": -5
-				}
-			],
-			"points": 8,
-			"calc": {
-				"level": 14,
-				"rsl": "IQ+0"
-			}
-		},
-		{
-			"id": "st-aIJoQceF4-T__2",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "svEm7OyeCu_9wJ8Kk"
-			},
-			"name": "Stealth",
-			"reference": "B222",
+			"name": "Observation",
+			"reference": "B211",
 			"tags": [
 				"Criminal",
+				"Military",
 				"Police",
 				"Spy",
 				"Street"
 			],
-			"difficulty": "dx/a",
-			"encumbrance_penalty_multiplier": 1,
+			"difficulty": "per/a",
 			"defaults": [
 				{
-					"type": "iq",
-					"modifier": -5
-				},
-				{
-					"type": "dx",
-					"modifier": -5
-				}
-			],
-			"points": 8,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 9,
-				"adjusted_level": 9,
-				"points": -9
-			},
-			"calc": {
-				"level": 14,
-				"rsl": "DX+2"
-			}
-		},
-		{
-			"id": "sa8aSCyDHxDVHKGL2",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sGZIS74r72pQZ7Ayv"
-			},
-			"name": "Spear",
-			"reference": "B208",
-			"tags": [
-				"Combat",
-				"Melee Combat",
-				"Weapon"
-			],
-			"difficulty": "dx/a",
-			"defaults": [
-				{
-					"type": "dx",
+					"type": "per",
 					"modifier": -5
 				},
 				{
 					"type": "skill",
 					"name": {
 						"compare": "is",
-						"qualifier": "Polearm"
+						"qualifier": "Shadowing"
 					},
-					"modifier": -4
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Staff"
-					},
-					"modifier": -2
-				}
-			],
-			"points": 8,
-			"defaulted_from": {
-				"type": "dx",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
-			"calc": {
-				"level": 14,
-				"rsl": "DX+2"
-			}
-		},
-		{
-			"id": "sFstat4lZAbzm_DX1",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sqoFTojrz-FYO-VNK"
-			},
-			"name": "Bow",
-			"reference": "B182",
-			"tags": [
-				"Combat",
-				"Ranged Combat",
-				"Weapon"
-			],
-			"difficulty": "dx/a",
-			"defaults": [
-				{
-					"type": "dx",
 					"modifier": -5
-				}
-			],
-			"points": 8,
-			"defaulted_from": {
-				"type": "dx",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
-			},
-			"calc": {
-				"level": 14,
-				"rsl": "DX+2"
-			}
-		},
-		{
-			"id": "s_gWkrTdMe_OV0ASm",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sxg-_yrzuGL19d-m8"
-			},
-			"name": "Shield",
-			"reference": "B220",
-			"tags": [
-				"Combat",
-				"Melee Combat",
-				"Weapon"
-			],
-			"specialization": "Buckler",
-			"difficulty": "dx/e",
-			"defaults": [
-				{
-					"type": "dx",
-					"modifier": -4
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Shield"
-					},
-					"specialization": {
-						"compare": "is",
-						"qualifier": "Force"
-					},
-					"modifier": -2
-				}
-			],
-			"points": 4,
-			"defaulted_from": {
-				"type": "dx",
-				"modifier": -4,
-				"level": 8,
-				"adjusted_level": 8,
-				"points": -8
-			},
-			"calc": {
-				"level": 14,
-				"rsl": "DX+2"
-			}
-		},
-		{
-			"id": "ssHgf6qBei61tw49y",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "scZAN2KsmWIajEzSR"
-			},
-			"name": "Fortune-Telling",
-			"reference": "B196",
-			"tags": [
-				"Social"
-			],
-			"specialization": "Haruspicy",
-			"difficulty": "iq/a",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Fast-Talk"
-					},
-					"modifier": -3
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Occultism"
-					},
-					"modifier": -3
 				}
 			],
 			"points": 2,
 			"defaulted_from": {
-				"type": "iq",
+				"type": "per",
 				"modifier": -5,
-				"level": 9,
-				"adjusted_level": 9,
-				"points": -9
+				"level": 10,
+				"adjusted_level": 10,
+				"points": -10
 			},
 			"calc": {
-				"level": 14,
-				"rsl": "IQ+0"
-			}
-		},
-		{
-			"id": "qOjp2knMpcRJhQ18q",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Martial Arts/Martial Arts Skills.skl",
-				"id": "q9-hbfNEGLwZ9u-f9"
-			},
-			"name": "Targeted Attack (@Skill@ @Attack@/Vitals)",
-			"reference": "MA68",
-			"local_notes": "Hard technique, default Spear-3, bought to the cap. Vitals is -3 to hit and triples impaling damage. B399",
-			"tags": [
-				"Combat",
-				"Melee Combat",
-				"Technique",
-				"Weapon"
-			],
-			"replacements": {
-				"Attack": "Thrust",
-				"Skill": "Spear"
-			},
-			"difficulty": "h",
-			"default": {
-				"type": "skill",
-				"name": {
-					"compare": "is",
-					"qualifier": "@Skill@"
-				},
-				"modifier": -3
-			},
-			"limit": -1,
-			"points": 3,
-			"calc": {
-				"level": 13,
-				"rsl": "-1"
-			}
-		},
-		{
-			"id": "qo4FeZmNkKdMx8NzG",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Martial Arts/Martial Arts Skills.skl",
-				"id": "q9-hbfNEGLwZ9u-f9"
-			},
-			"name": "Targeted Attack (@Skill@ @Attack@/Vitals)",
-			"reference": "MA68",
-			"local_notes": "Hard technique, default Bow-3 = 11, bought to the cap. Erases the vitals penalty on the opening shot; impaling triples at the vitals. B399",
-			"tags": [
-				"Combat",
-				"Ranged Combat",
-				"Technique",
-				"Weapon"
-			],
-			"replacements": {
-				"Attack": "Shot",
-				"Skill": "Bow"
-			},
-			"difficulty": "h",
-			"default": {
-				"type": "skill",
-				"name": {
-					"compare": "is",
-					"qualifier": "@Skill@"
-				},
-				"modifier": -3
-			},
-			"limit": -1,
-			"points": 3,
-			"calc": {
-				"level": 13,
-				"rsl": "-1"
-			}
-		},
-		{
-			"id": "sxY770xniu_-_irI4",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sJCoMrY7lztfm6mBX"
-			},
-			"name": "Naturalist",
-			"reference": "B211",
-			"local_notes": "Finding the plants, and the leeches.",
-			"tags": [
-				"Animal",
-				"Exploration",
-				"Natural Science",
-				"Outdoor",
-				"Plant"
-			],
-			"specialization": "Earthlike",
-			"difficulty": "iq/h",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -6
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Biology"
-					},
-					"modifier": -3
-				}
-			],
-			"points": 2,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -6,
-				"level": 8,
-				"adjusted_level": 8,
-				"points": -8
-			},
-			"calc": {
-				"level": 13,
-				"rsl": "IQ-1"
-			}
-		},
-		{
-			"id": "svPXAJSHthikwyDQq",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "s0OrRdzDLyXnfmwj9"
-			},
-			"name": "Religious Ritual",
-			"reference": "B217",
-			"local_notes": "a successful Religious Ritual roll gives +2 to reactions when dealing with the faithful",
-			"tags": [
-				"Magical",
-				"Occult"
-			],
-			"replacements": {
-				"Specialty": "Turchin"
-			},
-			"specialization": "Turchin",
-			"difficulty": "iq/h",
-			"defaults": [
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Ritual Magic"
-					},
-					"specialization": {
-						"compare": "is",
-						"qualifier": "@Specialty@"
-					},
-					"modifier": -6
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Theology"
-					},
-					"specialization": {
-						"compare": "is",
-						"qualifier": "@Specialty@"
-					},
-					"modifier": -4
-				}
-			],
-			"points": 2,
-			"defaulted_from": {
-				"type": "skill",
-				"name": {
-					"compare": "is",
-					"qualifier": "Theology"
-				},
-				"specialization": {
-					"compare": "is",
-					"qualifier": "Turchin"
-				},
-				"modifier": -4,
-				"level": 8,
-				"adjusted_level": 8,
-				"points": -8
-			},
-			"calc": {
-				"level": 13,
-				"rsl": "IQ-1"
-			}
-		},
-		{
-			"id": "s0mjErCL7ThyKHrVv",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Action/Action Skills.skl",
-				"id": "skGjbJd_2P9136deW"
-			},
-			"name": "Jumping",
-			"reference": "B203",
-			"tags": [
-				"Athletic"
-			],
-			"difficulty": "dx/e",
-			"points": 2,
-			"calc": {
-				"level": 13,
-				"rsl": "DX+1"
-			}
-		},
-		{
-			"id": "sP7t4GDzkiRondS-d",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sQ9Hv-SvAISrf1vW8"
-			},
-			"name": "Animal Handling",
-			"reference": "B175",
-			"tags": [
-				"Animal"
-			],
-			"replacements": {
-				"Specialty": "Birds"
-			},
-			"specialization": "Birds",
-			"difficulty": "iq/a",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -5
-				}
-			],
-			"points": 1,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -5,
-				"level": 9,
-				"adjusted_level": 9,
-				"points": -9
-			},
-			"calc": {
-				"level": 13,
-				"rsl": "IQ-1"
+				"level": 15,
+				"rsl": "Per+0"
 			}
 		},
 		{
@@ -2143,37 +2383,72 @@
 			}
 		},
 		{
-			"id": "sn5XDmL2OJTim_8JB",
+			"id": "ssDK0vzZAa27Si6bV",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
-				"path": "Action/Action Skills.skl",
-				"id": "sbyTOPVwy04zAcEox"
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sMIRD7ORV8Bmze6Af"
 			},
-			"name": "Climbing",
-			"reference": "B183",
+			"name": "Theology",
+			"reference": "B226",
 			"tags": [
-				"Athletic",
-				"Criminal",
-				"Exploration",
-				"Outdoor",
-				"Street"
+				"Humanities",
+				"Social Sciences"
 			],
-			"difficulty": "dx/a",
-			"encumbrance_penalty_multiplier": 1,
+			"replacements": {
+				"Specialty": "Turchin"
+			},
+			"specialization": "Turchin",
+			"difficulty": "iq/h",
 			"defaults": [
 				{
-					"type": "dx",
-					"modifier": -5
+					"type": "iq",
+					"modifier": -6
+				},
+				{
+					"type": "skill",
+					"name": {
+						"compare": "is",
+						"qualifier": "Religious Ritual"
+					},
+					"specialization": {
+						"compare": "is",
+						"qualifier": "@Specialty@"
+					},
+					"modifier": -4
 				}
 			],
-			"points": 2,
+			"points": 1,
 			"defaulted_from": {
-				"type": "dx",
-				"modifier": -5,
-				"level": 7,
-				"adjusted_level": 7,
-				"points": -7
+				"type": "iq",
+				"modifier": -6,
+				"level": 8,
+				"adjusted_level": 8,
+				"points": -8
 			},
+			"calc": {
+				"level": 12,
+				"rsl": "IQ-2"
+			}
+		},
+		{
+			"id": "sBcqSw0VF1WXiNdcM",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sxpRrrGDJlHzh1VyN"
+			},
+			"name": "Fast-Draw",
+			"reference": "B194,MA56",
+			"local_notes": "Cuts one second off every reload. The bow is Shots 1(2).",
+			"tags": [
+				"Combat",
+				"Ranged Combat",
+				"Weapon"
+			],
+			"specialization": "Arrow",
+			"difficulty": "dx/e",
+			"points": 1,
 			"calc": {
 				"level": 12,
 				"rsl": "DX+0"
@@ -2239,29 +2514,6 @@
 			}
 		},
 		{
-			"id": "sBcqSw0VF1WXiNdcM",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sxpRrrGDJlHzh1VyN"
-			},
-			"name": "Fast-Draw",
-			"reference": "B194,MA56",
-			"local_notes": "Cuts one second off every reload. The bow is Shots 1(2).",
-			"tags": [
-				"Combat",
-				"Ranged Combat",
-				"Weapon"
-			],
-			"specialization": "Arrow",
-			"difficulty": "dx/e",
-			"points": 1,
-			"calc": {
-				"level": 12,
-				"rsl": "DX+0"
-			}
-		},
-		{
 			"id": "sAeJmHr2wVgYmNlws",
 			"source": {
 				"library": "richardwilkes/gcs_master_library",
@@ -2285,55 +2537,6 @@
 			"calc": {
 				"level": 12,
 				"rsl": "DX+0"
-			}
-		},
-		{
-			"id": "ssDK0vzZAa27Si6bV",
-			"source": {
-				"library": "richardwilkes/gcs_master_library",
-				"path": "Basic Set/Basic Set Skills.skl",
-				"id": "sMIRD7ORV8Bmze6Af"
-			},
-			"name": "Theology",
-			"reference": "B226",
-			"tags": [
-				"Humanities",
-				"Social Sciences"
-			],
-			"replacements": {
-				"Specialty": "Turchin"
-			},
-			"specialization": "Turchin",
-			"difficulty": "iq/h",
-			"defaults": [
-				{
-					"type": "iq",
-					"modifier": -6
-				},
-				{
-					"type": "skill",
-					"name": {
-						"compare": "is",
-						"qualifier": "Religious Ritual"
-					},
-					"specialization": {
-						"compare": "is",
-						"qualifier": "@Specialty@"
-					},
-					"modifier": -4
-				}
-			],
-			"points": 1,
-			"defaulted_from": {
-				"type": "iq",
-				"modifier": -6,
-				"level": 8,
-				"adjusted_level": 8,
-				"points": -8
-			},
-			"calc": {
-				"level": 12,
-				"rsl": "IQ-2"
 			}
 		}
 	],
@@ -3540,7 +3743,7 @@
 		}
 	],
 	"created_date": "2026-08-14T14:10:32-03:00",
-	"modified_date": "2026-08-27T02:30:34-03:00",
+	"modified_date": "2026-09-02T23:22:30-03:00",
 	"calc": {
 		"swing": "1d",
 		"thrust": "1d-2",
